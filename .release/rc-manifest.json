@@ -1,16 +1,16 @@
 {
-  "version": "1.10.160",
+  "version": "1.10.161",
   "rc": 1,
-  "branch": "rc/1.10.160-rc.1",
-  "baseMaster": "5deaebdc46acd0fbd2f7dda15ffaacd17766d9e5",
+  "branch": "rc/1.10.161-rc.1",
+  "baseMaster": "96ee5a3ea463d0f43f3ffb020d8905795d156e86",
   "tasks": [
-    1765
+    1768
   ],
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "5deaebdc46acd0fbd2f7dda15ffaacd17766d9e5"
+    "ControleOnline/api-community": "96ee5a3ea463d0f43f3ffb020d8905795d156e86"
   },
   "validation": {
-    "rc1": "tasks 1.0.17: s\u00f3 muda o link_type do usu\u00e1rio da IA (erro visto no teste real)."
+    "rc1": "mcp 1.0.40: IA do atendimento identifica o contato, pr\u00e9-cadastro e consultas /mcp como o pr\u00f3prio contato (app-community#1768)."
   }
 }
