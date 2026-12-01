@@ -361,7 +361,8 @@ final class McpReadQueryProvider implements McpReadQueryProviderInterface
 
         foreach ($expressions as $dimension => $expression) {
             $select[] = $expression . ' AS ' . $dimension;
-            $queryBuilder->addGroupBy($expression);
+            // DQL only groups by a result variable, never by a function expression such as SUBSTRING().
+            $queryBuilder->addGroupBy($dimension);
         }
         $queryBuilder->select(implode(', ', $select));
         if (in_array($dataset, ['sales', 'orders', 'invoices'], true) && in_array('company_id', $groupBy, true)) {
