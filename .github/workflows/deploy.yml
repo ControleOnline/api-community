@@ -363,9 +363,10 @@ jobs:
                 echo "Using pre-provisioned shared permissions for $(id -un) and www-data"
               fi
             fi
-            if [ "${DEPLOY_OPERATION}" != "deploy-staging-appearance" ]; then
-              nohup "$PHP_BIN" bin/console tenant:messenger:consume async --domain="${MESSENGER_DOMAIN}" >> var/log/tenant-messenger-consume.log 2>&1 </dev/null &
-            fi
+            # No consumer is started here: the cron keeps one tenant:messenger:consume rotating through
+            # every tenant and it leaves by itself when composer installs a new version
+            # (app-community#1765). A --domain consumer started here blocked that worker, so the
+            # other tenants had no queue processing.
             if [ "${DEPLOY_OPERATION}" = "deploy-staging-appearance" ]; then
               APPEARANCE_REQUIRE_SCHEMA=1 APPEARANCE_REQUIRE_PACKAGE=1 "$PHP_BIN" "$APPEARANCE_INSPECTOR"
             fi
