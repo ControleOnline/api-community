@@ -1,16 +1,16 @@
 {
-  "version": "1.10.162",
+  "version": "1.10.163",
   "rc": 1,
-  "branch": "rc/1.10.162-rc.1",
-  "baseMaster": "24a637700548820d431bdaa58a788d51069a9d66",
+  "branch": "rc/1.10.163-rc.1",
+  "baseMaster": "c62de1b37991fa244854bc025a46919c3f7efc12",
   "tasks": [
     1768
   ],
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "24a637700548820d431bdaa58a788d51069a9d66"
+    "ControleOnline/api-community": "c62de1b37991fa244854bc025a46919c3f7efc12"
   },
   "validation": {
-    "rc1": "people 1.0.21 + mcp 1.0.41: escopo de empresas no worker segue o dom\u00ednio da empresa da IA (app-community#1768)."
+    "rc1": "mcp 1.0.42 + financial 1.0.11 + agrega\u00e7\u00e3o do /mcp por dia/m\u00eas: corre\u00e7\u00f5es do teste real da IA com dados (app-community#1768)."
   }
 }
