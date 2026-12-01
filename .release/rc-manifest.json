@@ -1,16 +1,16 @@
 {
-  "version": "1.10.161",
+  "version": "1.10.162",
   "rc": 1,
-  "branch": "rc/1.10.161-rc.1",
-  "baseMaster": "96ee5a3ea463d0f43f3ffb020d8905795d156e86",
+  "branch": "rc/1.10.162-rc.1",
+  "baseMaster": "24a637700548820d431bdaa58a788d51069a9d66",
   "tasks": [
     1768
   ],
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "96ee5a3ea463d0f43f3ffb020d8905795d156e86"
+    "ControleOnline/api-community": "24a637700548820d431bdaa58a788d51069a9d66"
   },
   "validation": {
-    "rc1": "mcp 1.0.40: IA do atendimento identifica o contato, pr\u00e9-cadastro e consultas /mcp como o pr\u00f3prio contato (app-community#1768)."
+    "rc1": "people 1.0.21 + mcp 1.0.41: escopo de empresas no worker segue o dom\u00ednio da empresa da IA (app-community#1768)."
   }
 }
