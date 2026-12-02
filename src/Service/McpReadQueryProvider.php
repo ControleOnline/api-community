@@ -177,7 +177,12 @@ final class McpReadQueryProvider implements McpReadQueryProviderInterface
                 ? 'ControleOnline\\Entity\\Product'
                 : $definition['class'];
             $securityAlias = $dataset === 'inventory' ? 'mcpProduct' : $alias;
-            $securityService->securityFilter($queryBuilder, $securityResourceClass, 'collection', $securityAlias);
+            // Super admin (unrestricted scope): no per-module "my companies" filter; the company scope below
+            // (every company of the commercial chain) still applies (app-community#1778).
+            $unrestricted = method_exists($this->companyScopeProvider, 'isUnrestricted') && $this->companyScopeProvider->isUnrestricted();
+            if (!$unrestricted) {
+                $securityService->securityFilter($queryBuilder, $securityResourceClass, 'collection', $securityAlias);
+            }
 
             if (in_array($dataset, ['sales', 'orders'], true)) {
                 $queryBuilder->andWhere('(IDENTITY(o.client) IN (:mcpCompanies) OR IDENTITY(o.provider) IN (:mcpCompanies))')

@@ -24,6 +24,7 @@ final class McpOperationalReadQueryProvider
         private readonly ?TokenStorageInterface $tokenStorage = null,
         private readonly ?LoggerInterface $logger = null,
         private readonly string $timezone = 'UTC',
+        private readonly ?McpCompanyScopeProviderInterface $companyScopeProvider = null,
     ) {
     }
 
@@ -82,8 +83,7 @@ final class McpOperationalReadQueryProvider
             ->setParameter('mcpDeviceConfigKey', 'devices')
             ->andWhere('IDENTITY(o.people) IN (:mcpCompanies)')
             ->setParameter('mcpCompanies', $companyIds);
-        $this->container->get('ControleOnline\\Service\\ConfigService')
-            ->securityFilter($qb, 'ControleOnline\\Entity\\Config', 'collection', 'o');
+        $this->secure('ControleOnline\\Service\\ConfigService', $qb, 'ControleOnline\\Entity\\Config', 'o');
         $this->filterCompany($qb, 'IDENTITY(o.people)', $companyId);
 
         if (($filters['aggregate'] ?? false) === true && in_array('company_id', $filters['group_by'] ?? [], true)) {
@@ -103,8 +103,7 @@ final class McpOperationalReadQueryProvider
             ->select(($filters['aggregate'] ?? false) ? 'COUNT(DISTINCT o.id) AS count' : 'mcpDevice.id AS device_id, mcpDevice.alias AS alias, o.type AS type, IDENTITY(o.people) AS company_id, mcpCompany.name AS company')
             ->andWhere('IDENTITY(o.people) IN (:mcpCompanies)')
             ->setParameter('mcpCompanies', $companyIds);
-        $this->container->get('ControleOnline\\Service\\DeviceConfigService')
-            ->securityFilter($qb, 'ControleOnline\\Entity\\DeviceConfig', 'collection', 'o');
+        $this->secure('ControleOnline\\Service\\DeviceConfigService', $qb, 'ControleOnline\\Entity\\DeviceConfig', 'o');
         $this->filterCompany($qb, 'IDENTITY(o.people)', $companyId);
 
         if (($filters['aggregate'] ?? false) === true) {
@@ -133,8 +132,7 @@ final class McpOperationalReadQueryProvider
             ->select(($filters['aggregate'] ?? false) ? 'COUNT(DISTINCT o.id) AS count' : 'o.id AS display_id, o.display AS display, o.displayType AS type, IDENTITY(o.company) AS company_id, mcpCompany.name AS company, mcpQueue.queue AS queue')
             ->andWhere('IDENTITY(o.company) IN (:mcpCompanies)')
             ->setParameter('mcpCompanies', $companyIds);
-        $this->container->get('ControleOnline\\Service\\DisplayService')
-            ->securityFilter($qb, 'ControleOnline\\Entity\\Display', 'collection', 'o');
+        $this->secure('ControleOnline\\Service\\DisplayService', $qb, 'ControleOnline\\Entity\\Display', 'o');
         $this->filterCompany($qb, 'IDENTITY(o.company)', $companyId);
 
         if (($filters['aggregate'] ?? false) === true) {
@@ -171,8 +169,7 @@ final class McpOperationalReadQueryProvider
             ->andWhere('(IDENTITY(mcpOrder.client) IN (:mcpCompanies) OR IDENTITY(mcpOrder.provider) IN (:mcpCompanies))')
             ->setParameter('mcpCompanies', $companyIds)
             ->andWhere('(mcpQueue.company IS NULL OR IDENTITY(mcpQueue.company) IN (:mcpCompanies))');
-        $this->container->get('ControleOnline\\Service\\OrderService')
-            ->securityFilter($qb, 'ControleOnline\\Entity\\Order', 'collection', 'mcpOrder');
+        $this->secure('ControleOnline\\Service\\OrderService', $qb, 'ControleOnline\\Entity\\Order', 'mcpOrder');
         $this->filterCompany($qb, '(IDENTITY(mcpOrder.client) = :mcpCompany OR IDENTITY(mcpOrder.provider) = :mcpCompany)', $companyId, true);
 
         foreach (['from' => '>=', 'to' => '<'] as $key => $operator) {
@@ -254,5 +251,15 @@ final class McpOperationalReadQueryProvider
             'result_count' => $count,
             'outcome' => $outcome,
         ]);
+    }
+
+    /** Per-module security filter; the super admin (unrestricted scope) skips it, the company scope still applies (app-community#1778). */
+    private function secure(string $service, object $qb, string $resourceClass, string $alias): void
+    {
+        $provider = $this->companyScopeProvider;
+        if ($provider !== null && method_exists($provider, 'isUnrestricted') && $provider->isUnrestricted()) {
+            return;
+        }
+        $this->container->get($service)->securityFilter($qb, $resourceClass, 'collection', $alias);
     }
 }
