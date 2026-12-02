@@ -1,16 +1,16 @@
 {
-  "version": "1.10.172",
+  "version": "1.10.173",
   "rc": 1,
-  "branch": "rc/1.10.172-rc.1",
-  "baseMaster": "13edca10cea24cb205d7ea9f2ec5ae535804dc94",
+  "branch": "rc/1.10.173-rc.1",
+  "baseMaster": "7aac1b24342e856397093931aa65cae35e3310a1",
   "tasks": [
-    1790
+    1766
   ],
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "13edca10cea24cb205d7ea9f2ec5ae535804dc94"
+    "ControleOnline/api-community": "7aac1b24342e856397093931aa65cae35e3310a1"
   },
   "validation": {
-    "rc1": "mcp 1.0.51: IA: GitHub e Paperclip com Guzzle (app-community#1790)."
+    "rc1": "integration 1.0.22: push dos chamados também no navegador (app-community#1766)."
   }
 }
