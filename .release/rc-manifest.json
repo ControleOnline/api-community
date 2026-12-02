@@ -1,16 +1,16 @@
 {
-  "version": "1.10.170",
+  "version": "1.10.171",
   "rc": 1,
-  "branch": "rc/1.10.170-rc.1",
-  "baseMaster": "9d24260a21e7e52590a6d8bcceade6fd7c21b119",
+  "branch": "rc/1.10.171-rc.1",
+  "baseMaster": "611c41940d433306d00797660e4cf59ed64bacff",
   "tasks": [
-    1781
+    1789
   ],
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "9d24260a21e7e52590a6d8bcceade6fd7c21b119"
+    "ControleOnline/api-community": "611c41940d433306d00797660e4cf59ed64bacff"
   },
   "validation": {
-    "rc1": "mcp 1.0.49: IA: ponte com o Paperclip para o super admin (app-community#1781)."
+    "rc1": "mcp 1.0.50: IA: super admin sem transferência e consulta das issues do GitHub (app-community#1789)."
   }
 }
