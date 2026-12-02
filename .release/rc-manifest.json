@@ -1,16 +1,16 @@
 {
-  "version": "1.10.166",
+  "version": "1.10.167",
   "rc": 1,
-  "branch": "rc/1.10.166-rc.1",
-  "baseMaster": "aceb6a3bc64158e9447dcce2d0c01eee3d4396d6",
+  "branch": "rc/1.10.167-rc.1",
+  "baseMaster": "bc7d7a144fac29fb3f90b494891a166b89c7f89b",
   "tasks": [
-    1774
+    1778
   ],
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "aceb6a3bc64158e9447dcce2d0c01eee3d4396d6"
+    "ControleOnline/api-community": "bc7d7a144fac29fb3f90b494891a166b89c7f89b"
   },
   "validation": {
-    "rc1": "contract 1.0.5: POST /contracts/{id}/pdf-file para enviar proposta/contrato no chamado comercial (app-community#1774)."
+    "rc1": "people 1.0.22 + mcp 1.0.45 + MCP read providers: super admin consulta qualquer empresa (app-community#1778)."
   }
 }
