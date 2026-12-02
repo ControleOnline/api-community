@@ -1,16 +1,16 @@
 {
-  "version": "1.10.171",
+  "version": "1.10.172",
   "rc": 1,
-  "branch": "rc/1.10.171-rc.1",
-  "baseMaster": "611c41940d433306d00797660e4cf59ed64bacff",
+  "branch": "rc/1.10.172-rc.1",
+  "baseMaster": "13edca10cea24cb205d7ea9f2ec5ae535804dc94",
   "tasks": [
-    1789
+    1790
   ],
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "611c41940d433306d00797660e4cf59ed64bacff"
+    "ControleOnline/api-community": "13edca10cea24cb205d7ea9f2ec5ae535804dc94"
   },
   "validation": {
-    "rc1": "mcp 1.0.50: IA: super admin sem transferência e consulta das issues do GitHub (app-community#1789)."
+    "rc1": "mcp 1.0.51: IA: GitHub e Paperclip com Guzzle (app-community#1790)."
   }
 }
