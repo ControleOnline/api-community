@@ -1,16 +1,16 @@
 {
-  "version": "1.10.167",
+  "version": "1.10.168",
   "rc": 1,
-  "branch": "rc/1.10.167-rc.1",
-  "baseMaster": "bc7d7a144fac29fb3f90b494891a166b89c7f89b",
+  "branch": "rc/1.10.168-rc.1",
+  "baseMaster": "94b93c4701d68433aa5f901ae02b4e019bc83580",
   "tasks": [
-    1778
+    1779
   ],
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "bc7d7a144fac29fb3f90b494891a166b89c7f89b"
+    "ControleOnline/api-community": "94b93c4701d68433aa5f901ae02b4e019bc83580"
   },
   "validation": {
-    "rc1": "people 1.0.22 + mcp 1.0.45 + MCP read providers: super admin consulta qualquer empresa (app-community#1778)."
+    "rc1": "mcp 1.0.47: super admin abre chamados para clientes e tasks no GitHub pela IA (app-community#1779)."
   }
 }
