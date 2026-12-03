@@ -1,16 +1,16 @@
 {
-  "version": "1.10.175",
+  "version": "1.10.176",
   "rc": 1,
-  "branch": "rc/1.10.175-rc.1",
-  "baseMaster": "cc00eaba9d3e443937faa55a78bafa9ab0057ea8",
+  "branch": "rc/1.10.176-rc.1",
+  "baseMaster": "b9dfe788c651f74b46063ef8b4dc3dbf1ba2be9f",
   "tasks": [
     1790
   ],
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "cc00eaba9d3e443937faa55a78bafa9ab0057ea8"
+    "ControleOnline/api-community": "b9dfe788c651f74b46063ef8b4dc3dbf1ba2be9f"
   },
   "validation": {
-    "rc1": "mcp 1.0.53, integration 1.0.23: Guzzle no cliente de IA e na transcrição (app-community#1790)."
+    "rc1": "accounting 1.0.4: NFS-e com Guzzle (app-community#1790)."
   }
 }
