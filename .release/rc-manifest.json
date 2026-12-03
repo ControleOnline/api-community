@@ -1,16 +1,16 @@
 {
-  "version": "1.10.176",
+  "version": "1.10.177",
   "rc": 1,
-  "branch": "rc/1.10.176-rc.1",
-  "baseMaster": "b9dfe788c651f74b46063ef8b4dc3dbf1ba2be9f",
+  "branch": "rc/1.10.177-rc.1",
+  "baseMaster": "e9bb64eba934ee3f13c64dcbc0398a1a70cecf2d",
   "tasks": [
-    1790
+    1797
   ],
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "b9dfe788c651f74b46063ef8b4dc3dbf1ba2be9f"
+    "ControleOnline/api-community": "e9bb64eba934ee3f13c64dcbc0398a1a70cecf2d"
   },
   "validation": {
-    "rc1": "accounting 1.0.4: NFS-e com Guzzle (app-community#1790)."
+    "rc1": "mcp 1.0.54: IA: uma resposta por rajada e um chamado por assunto (app-community#1797)."
   }
 }
