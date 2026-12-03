@@ -1,16 +1,16 @@
 {
-  "version": "1.10.181",
+  "version": "1.10.182",
   "rc": 1,
-  "branch": "rc/1.10.181-rc.1",
-  "baseMaster": "ee89025fd4a95c4171028e1b63661deaabd42eeb",
+  "branch": "rc/1.10.182-rc.1",
+  "baseMaster": "86747d2822a45251cd6c0d825a574d6b7af395da",
   "tasks": [
-    1798
+    1783
   ],
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "ee89025fd4a95c4171028e1b63661deaabd42eeb"
+    "ControleOnline/api-community": "86747d2822a45251cd6c0d825a574d6b7af395da"
   },
   "validation": {
-    "rc1": "deploy: cache cleanup no longer fails with the API serving traffic (app-community#1798)."
+    "rc1": "tasks 1.0.19, integration 1.0.25: tiques de entregue e lido nas mensagens do chamado (app-community#1783)."
   }
 }
