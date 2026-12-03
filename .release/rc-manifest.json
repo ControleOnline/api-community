@@ -1,16 +1,16 @@
 {
-  "version": "1.10.173",
+  "version": "1.10.174",
   "rc": 1,
-  "branch": "rc/1.10.173-rc.1",
-  "baseMaster": "7aac1b24342e856397093931aa65cae35e3310a1",
+  "branch": "rc/1.10.174-rc.1",
+  "baseMaster": "dc9a724e776cc76c1751ef895fac25af23984c85",
   "tasks": [
-    1766
+    1796
   ],
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "7aac1b24342e856397093931aa65cae35e3310a1"
+    "ControleOnline/api-community": "dc9a724e776cc76c1751ef895fac25af23984c85"
   },
   "validation": {
-    "rc1": "integration 1.0.22: push dos chamados também no navegador (app-community#1766)."
+    "rc1": "mcp 1.0.52: IA: issues em qualquer repositório da ControleOnline (app-community#1796)."
   }
 }
