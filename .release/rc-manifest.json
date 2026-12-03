@@ -1,16 +1,16 @@
 {
-  "version": "1.10.179",
+  "version": "1.10.180",
   "rc": 1,
-  "branch": "rc/1.10.179-rc.1",
-  "baseMaster": "8308521e4081b05b2636c5036b4e16ccbea2704d",
+  "branch": "rc/1.10.180-rc.1",
+  "baseMaster": "4687d1cb34389e87256fbbc2022a9dd1183e15eb",
   "tasks": [
     1797
   ],
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "8308521e4081b05b2636c5036b4e16ccbea2704d"
+    "ControleOnline/api-community": "4687d1cb34389e87256fbbc2022a9dd1183e15eb"
   },
   "validation": {
-    "rc1": "mcp 1.0.54: IA: uma resposta por rajada e um chamado por assunto (app-community#1797)."
+    "rc1": "mcp 1.0.55: IA: nome só na apresentação, cumprimento pelo primeiro nome (app-community#1797)."
   }
 }
