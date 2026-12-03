@@ -1,16 +1,16 @@
 {
-  "version": "1.10.174",
+  "version": "1.10.175",
   "rc": 1,
-  "branch": "rc/1.10.174-rc.1",
-  "baseMaster": "dc9a724e776cc76c1751ef895fac25af23984c85",
+  "branch": "rc/1.10.175-rc.1",
+  "baseMaster": "cc00eaba9d3e443937faa55a78bafa9ab0057ea8",
   "tasks": [
-    1796
+    1790
   ],
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "dc9a724e776cc76c1751ef895fac25af23984c85"
+    "ControleOnline/api-community": "cc00eaba9d3e443937faa55a78bafa9ab0057ea8"
   },
   "validation": {
-    "rc1": "mcp 1.0.52: IA: issues em qualquer repositório da ControleOnline (app-community#1796)."
+    "rc1": "mcp 1.0.53, integration 1.0.23: Guzzle no cliente de IA e na transcrição (app-community#1790)."
   }
 }
