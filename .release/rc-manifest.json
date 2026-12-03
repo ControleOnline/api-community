@@ -1,16 +1,16 @@
 {
-  "version": "1.10.180",
+  "version": "1.10.181",
   "rc": 1,
-  "branch": "rc/1.10.180-rc.1",
-  "baseMaster": "4687d1cb34389e87256fbbc2022a9dd1183e15eb",
+  "branch": "rc/1.10.181-rc.1",
+  "baseMaster": "ee89025fd4a95c4171028e1b63661deaabd42eeb",
   "tasks": [
-    1797
+    1798
   ],
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "4687d1cb34389e87256fbbc2022a9dd1183e15eb"
+    "ControleOnline/api-community": "ee89025fd4a95c4171028e1b63661deaabd42eeb"
   },
   "validation": {
-    "rc1": "mcp 1.0.55: IA: nome só na apresentação, cumprimento pelo primeiro nome (app-community#1797)."
+    "rc1": "deploy: cache cleanup no longer fails with the API serving traffic (app-community#1798)."
   }
 }

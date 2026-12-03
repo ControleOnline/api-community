@@ -218,15 +218,20 @@ jobs:
 
             # PHP workers keep writing to var/cache while it is deleted ("Directory not
             # empty"): move each entry aside atomically, then delete the moved copies.
+            # Success = every entry that existed before was moved aside. With the API serving
+            # traffic, a request recreates var/cache/prod right away with the new code, so
+            # "var/cache is empty" never holds (app-community#1798); cache:warmup follows.
             clear_symfony_cache() {
               for attempt in 1 2 3; do
+                moved_all=1
                 for entry in var/cache/*; do
                   [ -e "$entry" ] || continue
                   case "$entry" in *.stale.*) continue ;; esac
-                  mv "$entry" "$entry.stale.$$.$attempt" 2>/dev/null || true
+                  mv "$entry" "$entry.stale.$$.$attempt" 2>/dev/null || moved_all=0
                 done
                 rm -rf var/cache/*.stale.* 2>/dev/null || true
-                if [ -z "$(ls -A var/cache 2>/dev/null | grep -v '\.stale\.')" ]; then
+                if [ "$moved_all" = 1 ]; then
+                  "$PHP_BIN" bin/console cache:warmup --env=prod --no-debug >/dev/null 2>&1 || true
                   return 0
                 fi
                 sleep 2
