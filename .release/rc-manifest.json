@@ -1,16 +1,16 @@
 {
-  "version": "1.10.182",
+  "version": "1.10.183",
   "rc": 1,
-  "branch": "rc/1.10.182-rc.1",
-  "baseMaster": "86747d2822a45251cd6c0d825a574d6b7af395da",
+  "branch": "rc/1.10.183-rc.1",
+  "baseMaster": "05cef9995aee8dcf1eae4778408430f66595186a",
   "tasks": [
-    1783
+    1801
   ],
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "86747d2822a45251cd6c0d825a574d6b7af395da"
+    "ControleOnline/api-community": "05cef9995aee8dcf1eae4778408430f66595186a"
   },
   "validation": {
-    "rc1": "tasks 1.0.19, integration 1.0.25: tiques de entregue e lido nas mensagens do chamado (app-community#1783)."
+    "rc1": "multi-tenancy 1.0.4: migrations de tenant em um processo por banco (app-community#1801)."
   }
 }
