@@ -1,16 +1,16 @@
 {
-  "version": "1.10.178",
+  "version": "1.10.179",
   "rc": 1,
-  "branch": "rc/1.10.178-rc.1",
-  "baseMaster": "e9bb64eba934ee3f13c64dcbc0398a1a70cecf2d",
+  "branch": "rc/1.10.179-rc.1",
+  "baseMaster": "8308521e4081b05b2636c5036b4e16ccbea2704d",
   "tasks": [
-    1783
+    1797
   ],
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "e9bb64eba934ee3f13c64dcbc0398a1a70cecf2d"
+    "ControleOnline/api-community": "8308521e4081b05b2636c5036b4e16ccbea2704d"
   },
   "validation": {
-    "rc1": "integration 1.0.24: WhatsApp: lida e digitando enquanto a IA responde (app-community#1783)."
+    "rc1": "mcp 1.0.54: IA: uma resposta por rajada e um chamado por assunto (app-community#1797)."
   }
 }
