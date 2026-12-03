@@ -17,7 +17,7 @@
         "controleonline/financial": "1.0.11",
         "controleonline/integration": "1.0.23",
         "controleonline/logistic": "1.0.3",
-        "controleonline/mcp": "1.0.53",
+        "controleonline/mcp": "1.0.54",
         "controleonline/messages-sdk": "1.0.0",
         "controleonline/multi-tenancy": "1.0.3",
         "controleonline/orders": "1.0.14",
