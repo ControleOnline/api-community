@@ -10,7 +10,7 @@
         "api-platform/core": "^4.0",
         "beberlei/doctrineextensions": "^1.5",
         "composer/installers": "^2.2",
-        "controleonline/accounting": "1.0.3",
+        "controleonline/accounting": "1.0.4",
         "controleonline/common": "1.0.21",
         "controleonline/contract": "1.0.5",
         "controleonline/ead": "1.0.3",
