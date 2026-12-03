@@ -132,6 +132,12 @@ jobs:
           key: ${{ needs.configure.outputs.env == 'master' && secrets.CONTROLEONLINE || '' }}
           passphrase: ${{ needs.configure.outputs.env == 'staging' && secrets.STAGING_PASS || '' }}
           port: ${{ needs.configure.outputs.env == 'master' && secrets.PORT || 22 }}
+          # Production host policy blocks SSH on its public IP except from the dev
+          # server, so production deploys jump through dev (same DEV_* credentials).
+          proxy_host: ${{ needs.configure.outputs.env == 'master' && secrets.DEV_HOST || '' }}
+          proxy_username: ${{ needs.configure.outputs.env == 'master' && secrets.DEV_USER || '' }}
+          proxy_password: ${{ needs.configure.outputs.env == 'master' && secrets.DEV_PASS || '' }}
+          proxy_port: 22
           # set -e in the remote script preserves if/else and function control flow.
           # Per-line script_stop instrumentation breaks false conditional branches.
           envs: DEPLOY_BRANCH,REMOTE_PATH,MESSENGER_DOMAIN,BOOTSTRAP,SKIP_DB_MIGRATIONS,DEPLOY_OPERATION,APPEARANCE_SOURCE_SHA
@@ -210,8 +216,31 @@ jobs:
               fi
             fi
 
+            # PHP workers keep writing to var/cache while it is deleted ("Directory not
+            # empty"): move each entry aside atomically, then delete the moved copies.
+            # Success = every entry that existed before was moved aside. With the API serving
+            # traffic, a request recreates var/cache/prod right away with the new code, so
+            # "var/cache is empty" never holds (app-community#1798); cache:warmup follows.
+            clear_symfony_cache() {
+              for attempt in 1 2 3; do
+                moved_all=1
+                for entry in var/cache/*; do
+                  [ -e "$entry" ] || continue
+                  case "$entry" in *.stale.*) continue ;; esac
+                  mv "$entry" "$entry.stale.$$.$attempt" 2>/dev/null || moved_all=0
+                done
+                rm -rf var/cache/*.stale.* 2>/dev/null || true
+                if [ "$moved_all" = 1 ]; then
+                  "$PHP_BIN" bin/console cache:warmup --env=prod --no-debug >/dev/null 2>&1 || true
+                  return 0
+                fi
+                sleep 2
+              done
+              return 1
+            }
+
             if [ "${DEPLOY_OPERATION}" = "cache-recovery" ]; then
-              if rm -rf var/cache/* 2>/dev/null; then
+              if clear_symfony_cache; then
                 echo "Symfony cache removed"
               elif command -v sudo >/dev/null 2>&1 && sudo -n rm -rf var/cache/* 2>/dev/null; then
                 echo "Symfony cache removed with elevated permissions"
@@ -307,7 +336,7 @@ jobs:
             # Rebuild Symfony's compiled container for the current Composer packages.
             # The deploy user may not own cache files created by PHP-FPM; escalate
             # non-interactively or stop before serving a stale container.
-            if rm -rf var/cache/* 2>/dev/null; then
+            if clear_symfony_cache; then
               echo "Symfony cache cleanup completed"
             elif command -v sudo >/dev/null 2>&1 && sudo -n rm -rf var/cache/* 2>/dev/null; then
               echo "Symfony cache cleanup completed with elevated permissions"
@@ -321,8 +350,7 @@ jobs:
             if [ "${SKIP_DB_MIGRATIONS}" = "true" ] || [ "${SKIP_DB_MIGRATIONS}" = "TRUE" ] || [ "${SKIP_DB_MIGRATIONS}" = "True" ]; then
               echo "Database migrations intentionally skipped for this deploy ([skip-db-migrations]); no schema changes are included"
             else
-              "$PHP_BIN" bin/console doctrine:migrations:sync-metadata-storage --configuration=config/migrations/multi_tenancy.yaml --no-interaction
-              "$PHP_BIN" bin/console doctrine:migrations:migrate --configuration=config/migrations/multi_tenancy.yaml --no-interaction
+              # Deploys migrate tenant databases only; the tenancy registry is not migrated here.
               "$PHP_BIN" bin/console tenant:migrations:migrate --no-interaction
             fi
             echo "Database migration steps completed"
@@ -340,9 +368,10 @@ jobs:
                 echo "Using pre-provisioned shared permissions for $(id -un) and www-data"
               fi
             fi
-            if [ "${DEPLOY_OPERATION}" != "deploy-staging-appearance" ]; then
-              nohup "$PHP_BIN" bin/console tenant:messenger:consume async --domain="${MESSENGER_DOMAIN}" >> var/log/tenant-messenger-consume.log 2>&1 </dev/null &
-            fi
+            # No consumer is started here: the cron keeps one tenant:messenger:consume rotating through
+            # every tenant and it leaves by itself when composer installs a new version
+            # (app-community#1765). A --domain consumer started here blocked that worker, so the
+            # other tenants had no queue processing.
             if [ "${DEPLOY_OPERATION}" = "deploy-staging-appearance" ]; then
               APPEARANCE_REQUIRE_SCHEMA=1 APPEARANCE_REQUIRE_PACKAGE=1 "$PHP_BIN" "$APPEARANCE_INSPECTOR"
             fi

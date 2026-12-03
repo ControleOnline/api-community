@@ -1,17 +1,16 @@
 {
-  "version": "1.10.148",
+  "version": "1.10.183",
   "rc": 1,
-  "branch": "rc/1.10.148-rc.1",
-  "baseMaster": "080499189119c6bf724baeaf46bfd3a43857e04d",
+  "branch": "rc/1.10.183-rc.1",
+  "baseMaster": "05cef9995aee8dcf1eae4778408430f66595186a",
   "tasks": [
-    355
+    1801
   ],
-  "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "95a026694f4b5775e2e804221ee2dd5ef64c0720"
+    "ControleOnline/api-community": "05cef9995aee8dcf1eae4778408430f66595186a"
   },
   "validation": {
-    "rc1": "master (1.10.147-rc.1) + common 1.0.18: segredos em config sempre private (api-platform-common#71)."
+    "rc1": "multi-tenancy 1.0.4: migrations de tenant em um processo por banco (app-community#1801)."
   }
 }
