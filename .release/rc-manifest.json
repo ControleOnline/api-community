@@ -1,16 +1,16 @@
 {
-  "version": "1.10.183",
+  "version": "1.10.184",
   "rc": 1,
-  "branch": "rc/1.10.183-rc.1",
-  "baseMaster": "05cef9995aee8dcf1eae4778408430f66595186a",
+  "branch": "rc/1.10.184-rc.1",
+  "baseMaster": "d42a046cd3ace2c59e06587c72983536054a36f4",
   "tasks": [
-    1801
+    1805
   ],
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "05cef9995aee8dcf1eae4778408430f66595186a"
+    "ControleOnline/api-community": "f64b0268a386a6dbb31838313d7d0e2699b15fa6"
   },
   "validation": {
-    "rc1": "multi-tenancy 1.0.4: migrations de tenant em um processo por banco (app-community#1801)."
+    "rc1": "controleonline/mcp 1.0.56: base de conhecimento da empresa (MediaWiki/WordPress) para a IA (app-community#1805)."
   }
 }
