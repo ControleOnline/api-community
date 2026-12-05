@@ -1,16 +1,17 @@
 {
-  "version": "1.10.187",
+  "version": "1.10.188",
   "rc": 1,
-  "branch": "rc/1.10.187-rc.1",
-  "baseMaster": "2ea4e0cc657be96f8d450516b195305a4f191c17",
+  "branch": "rc/1.10.188-rc.1",
+  "baseMaster": "b8c958cd77882ec8e1a73c1f62975a015ca1b8fc",
   "tasks": [
-    1814
+    1816,
+    1818
   ],
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "52c4362ad57af66c3c20697fede5108484452b3a"
+    "ControleOnline/api-community": "1b48d977ad9390df60f4385d685e67ab18e8edf3"
   },
   "validation": {
-    "rc1": "Deploys da API Lave-Go removidos daqui; agora ficam em ControleOnline/lave-go-api (app-community#1814)."
+    "rc1": "mcp 1.0.60 (super admin: pedido = confirmação, sem issue duplicada, quebras de linha reais; marca human_handoff_at e rotina ai_handoff_review), common 1.0.22 (rotinas de manutenção de outros pacotes), tasks 1.0.20 (coluna tasks.human_handoff_at). Container validado com lint:container."
   }
 }
