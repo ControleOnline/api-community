@@ -1,16 +1,16 @@
 {
-  "version": "1.10.185",
+  "version": "1.10.186",
   "rc": 1,
-  "branch": "rc/1.10.185-rc.1",
-  "baseMaster": "a33b7dad2bb1abe51350f531ba24c69ef44a7d41",
+  "branch": "rc/1.10.186-rc.1",
+  "baseMaster": "8445360a3e966f70fe3605c0aa9eda5f93b9bae1",
   "tasks": [
     1805
   ],
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "a6fabf00fbdae830267b5be32862e4b05192a427"
+    "ControleOnline/api-community": "3958c9df63e66b4810e42740d1394454c53ef7ef"
   },
   "validation": {
-    "rc1": "controleonline/mcp 1.0.57: filtros das fontes de conhecimento e resposta garantida na última rodada da IA (app-community#1805)."
+    "rc1": "controleonline/mcp 1.0.59: link do artigo sempre na resposta da IA (app-community#1805)."
   }
 }
