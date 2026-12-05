@@ -1,16 +1,16 @@
 {
-  "version": "1.10.190",
+  "version": "1.10.191",
   "rc": 1,
-  "branch": "rc/1.10.190-rc.1",
-  "baseMaster": "6435b42108f3e6f524368f50466222ce73c4b24d",
+  "branch": "rc/1.10.191-rc.1",
+  "baseMaster": "600ffb0a76887c0b5652b3f036237c5ca287322f",
   "tasks": [
-    1810
+    1813
   ],
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "b7a7a25d7a67f0709f5051927ebb2eda5814d7e8"
+    "ControleOnline/api-community": "ac3151a0828047adf3bbfa69e7ff65957fbb0c16"
   },
   "validation": {
-    "rc1": "tasks 1.0.21 (#1810 identificação de quem respondeu, desligada por padrão; #1812 super admin sem menu de departamentos) e mcp 1.0.62 (#1822 links da base de conhecimento no formato da wiki). Container validado com lint:container."
+    "rc1": "tasks 1.0.22 + mcp 1.0.63 (#1813 triagem inteligente): chamado de IA/suporte fechado em até ticket-reopen-days (padrão 7) é reaberto sem menu; a IA da empresa escolhe o departamento antes do menu (ConversationClassifierInterface -> McpConversationClassifier); resolve_ticket encerra o que a IA resolveu. Container validado com lint:container e alias conferido em debug:container."
   }
 }
