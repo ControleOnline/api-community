@@ -1,16 +1,16 @@
 {
-  "version": "1.10.191",
+  "version": "1.10.192",
   "rc": 1,
-  "branch": "rc/1.10.191-rc.1",
-  "baseMaster": "600ffb0a76887c0b5652b3f036237c5ca287322f",
+  "branch": "rc/1.10.192-rc.1",
+  "baseMaster": "e3fbff74349b75eb24885a7cb7b4bef2e4a4879f",
   "tasks": [
-    1813
+    1799
   ],
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "ac3151a0828047adf3bbfa69e7ff65957fbb0c16"
+    "ControleOnline/api-community": "d35728bd03ab3fb92c72ce5feaac2f78a20b0e5f"
   },
   "validation": {
-    "rc1": "tasks 1.0.22 + mcp 1.0.63 (#1813 triagem inteligente): chamado de IA/suporte fechado em até ticket-reopen-days (padrão 7) é reaberto sem menu; a IA da empresa escolhe o departamento antes do menu (ConversationClassifierInterface -> McpConversationClassifier); resolve_ticket encerra o que a IA resolveu. Container validado com lint:container e alias conferido em debug:container."
+    "rc1": "tasks 1.0.23 + integration 1.0.26 (#1799): e-mails agrupados por fio (Message-ID em task_interaction.external_id, In-Reply-To/References), participantes de To/Cc entram no chamado e a resposta sai num único e-mail com Cc e o mesmo fio. Container validado com lint:container."
   }
 }
