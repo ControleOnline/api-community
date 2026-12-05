@@ -1,16 +1,18 @@
 {
-  "version": "1.10.194",
+  "version": "1.10.195",
   "rc": 1,
-  "branch": "rc/1.10.194-rc.1",
-  "baseMaster": "73c98e2f5d91c0240777268a0480903a07fb016e",
+  "branch": "rc/1.10.195-rc.1",
+  "baseMaster": "993787ee2a97f509a2214cc4015fa9b29b0902e7",
+  "baseTag": "v1.10.194",
   "tasks": [
-    1826
+    1828
   ],
+  "taskRepository": "ControleOnline/app-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "73c98e2f5d91c0240777268a0480903a07fb016e"
+    "ControleOnline/api-community": "4d9c3aeb66b195783383d2bc1e06d052a0c77181"
   },
   "validation": {
-    "rc1": "tasks 1.0.24, mcp 1.0.64: conversa no chamado certo e mensagens da própria empresa chegam à IA (#1826, #1827) (app-community#1826)."
+    "rc1": "Link do grupo de developers do WhatsApp restaurado no README (app-community#1828). Só documentação."
   }
 }
