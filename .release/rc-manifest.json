@@ -9,7 +9,7 @@
   ],
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "8042e55"
+    "ControleOnline/api-community": "8042e55920c9083ac281cf442c619abe255fb3e1"
   },
   "validation": {
     "rc1": "common 1.0.23: coluna config.context + migração com preenchimento; MauticService lê por contexto (app-community#1800)."
