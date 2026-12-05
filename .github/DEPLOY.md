@@ -33,7 +33,7 @@ GitHub **Environments** usados: `dev`, `staging`, `production` (protection rules
 
 1. Staging **não** usa secrets `DEV_*`.
 2. Cada deploy sincroniza **só** `origin/<branch>` no parent e nos submodules.
-3. **LaveGo** (whitelabel) fica fora deste fluxo — ver `deploy-api-lavego-*` / `deploy-apinew-*` (`workflow_dispatch`).
+3. **LaveGo** (whitelabel) fica fora deste fluxo: os deploys estão em `ControleOnline/lave-go-api` (app-community#1814).
 
 ## Secrets
 
