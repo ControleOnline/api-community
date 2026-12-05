@@ -1,7 +1,7 @@
 # Single deploy pipeline for dev / staging / master.
 # Step 1 (configure) resolves environment variables from the branch.
 # Step 2 (deploy) consumes those outputs — one process, no per-env copies.
-# LaveGo whitelabel remains separate (workflow_dispatch / branch xxx only).
+# LaveGo whitelabel deploys live in ControleOnline/lave-go-api (app-community#1814).
 name: Deploy
 
 on:

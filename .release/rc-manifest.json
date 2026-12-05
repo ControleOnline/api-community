@@ -1,17 +1,16 @@
 {
-  "version": "1.10.148",
+  "version": "1.10.186",
   "rc": 1,
-  "branch": "rc/1.10.148-rc.1",
-  "baseMaster": "080499189119c6bf724baeaf46bfd3a43857e04d",
+  "branch": "rc/1.10.186-rc.1",
+  "baseMaster": "8445360a3e966f70fe3605c0aa9eda5f93b9bae1",
   "tasks": [
-    355
+    1805
   ],
-  "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "95a026694f4b5775e2e804221ee2dd5ef64c0720"
+    "ControleOnline/api-community": "3958c9df63e66b4810e42740d1394454c53ef7ef"
   },
   "validation": {
-    "rc1": "master (1.10.147-rc.1) + common 1.0.18: segredos em config sempre private (api-platform-common#71)."
+    "rc1": "controleonline/mcp 1.0.59: link do artigo sempre na resposta da IA (app-community#1805)."
   }
 }
