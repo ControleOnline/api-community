@@ -1,16 +1,16 @@
 {
-  "version": "1.10.192",
+  "version": "1.10.194",
   "rc": 1,
-  "branch": "rc/1.10.192-rc.1",
-  "baseMaster": "e3fbff74349b75eb24885a7cb7b4bef2e4a4879f",
+  "branch": "rc/1.10.194-rc.1",
+  "baseMaster": "73c98e2f5d91c0240777268a0480903a07fb016e",
   "tasks": [
-    1799
+    1826
   ],
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "d35728bd03ab3fb92c72ce5feaac2f78a20b0e5f"
+    "ControleOnline/api-community": "73c98e2f5d91c0240777268a0480903a07fb016e"
   },
   "validation": {
-    "rc1": "tasks 1.0.23 + integration 1.0.26 (#1799): e-mails agrupados por fio (Message-ID em task_interaction.external_id, In-Reply-To/References), participantes de To/Cc entram no chamado e a resposta sai num único e-mail com Cc e o mesmo fio. Container validado com lint:container."
+    "rc1": "tasks 1.0.24, mcp 1.0.64: conversa no chamado certo e mensagens da própria empresa chegam à IA (#1826, #1827) (app-community#1826)."
   }
 }
