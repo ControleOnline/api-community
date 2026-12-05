@@ -1,17 +1,16 @@
 {
-  "version": "1.10.188",
+  "version": "1.10.189",
   "rc": 1,
-  "branch": "rc/1.10.188-rc.1",
-  "baseMaster": "b8c958cd77882ec8e1a73c1f62975a015ca1b8fc",
+  "branch": "rc/1.10.189-rc.1",
+  "baseMaster": "3babfa0a8054fe8c9793a71ef0e6850a42fedb80",
   "tasks": [
-    1816,
-    1818
+    1819
   ],
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "1b48d977ad9390df60f4385d685e67ab18e8edf3"
+    "ControleOnline/api-community": "3ea5be15a7132bc96afb8d3acccf5595426cb045"
   },
   "validation": {
-    "rc1": "mcp 1.0.60 (super admin: pedido = confirmação, sem issue duplicada, quebras de linha reais; marca human_handoff_at e rotina ai_handoff_review), common 1.0.22 (rotinas de manutenção de outros pacotes), tasks 1.0.20 (coluna tasks.human_handoff_at). Container validado com lint:container."
+    "rc1": "mcp 1.0.61: a IA abre tarefas no gerenciador escolhido pela empresa (GitHub, Jira, Trello ou Notion; config ai-ticket-manager + TICKET_*). Sem escolha continua o GitHub da plataforma. Container validado com lint:container."
   }
 }
