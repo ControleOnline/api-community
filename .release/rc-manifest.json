@@ -1,16 +1,16 @@
 {
-  "version": "1.10.184",
+  "version": "1.10.185",
   "rc": 1,
-  "branch": "rc/1.10.184-rc.1",
-  "baseMaster": "d42a046cd3ace2c59e06587c72983536054a36f4",
+  "branch": "rc/1.10.185-rc.1",
+  "baseMaster": "a33b7dad2bb1abe51350f531ba24c69ef44a7d41",
   "tasks": [
     1805
   ],
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "f64b0268a386a6dbb31838313d7d0e2699b15fa6"
+    "ControleOnline/api-community": "a6fabf00fbdae830267b5be32862e4b05192a427"
   },
   "validation": {
-    "rc1": "controleonline/mcp 1.0.56: base de conhecimento da empresa (MediaWiki/WordPress) para a IA (app-community#1805)."
+    "rc1": "controleonline/mcp 1.0.57: filtros das fontes de conhecimento e resposta garantida na última rodada da IA (app-community#1805)."
   }
 }
