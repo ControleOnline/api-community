@@ -15,6 +15,7 @@
         "controleonline/contract": "1.0.5",
         "controleonline/ead": "1.0.3",
         "controleonline/financial": "1.0.11",
+        "controleonline/healthcheck-sdk": "1.0.1",
         "controleonline/integration": "1.0.26",
         "controleonline/logistic": "1.0.3",
         "controleonline/mcp": "1.0.65",

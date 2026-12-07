@@ -1,16 +1,16 @@
 {
-  "version": "1.10.196",
+  "version": "1.10.197",
   "rc": 1,
-  "branch": "rc/1.10.196-rc.1",
-  "baseMaster": "2332a948af919f95931b9efc6b8a653338fa4b32",
+  "branch": "rc/1.10.197-rc.1",
+  "baseMaster": "063c93898d9b38e329f5fa4dea2ce77c61084dd6",
   "tasks": [
-    1829
+    1859
   ],
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "2332a948af919f95931b9efc6b8a653338fa4b32"
+    "ControleOnline/api-community": "c1032f2d905e678d4137ee7a84ea6cdc3fa6dfd5"
   },
   "validation": {
-    "rc1": "mcp 1.0.65: mcp 1.0.65: falha antes da resposta da IA avisa o cliente e chamado aberto em nome do cliente é atendido sem duplicar (#1829, #1830) (app-community#1829)."
+    "rc1": "controleonline/healthcheck-sdk 1.0.1: GET|HEAD /health no contrato do SDK e auto-registro nos monitores c3po/r2d2 (app-community#1859)."
   }
 }
