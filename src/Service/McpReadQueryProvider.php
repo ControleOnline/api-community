@@ -177,7 +177,12 @@ final class McpReadQueryProvider implements McpReadQueryProviderInterface
                 ? 'ControleOnline\\Entity\\Product'
                 : $definition['class'];
             $securityAlias = $dataset === 'inventory' ? 'mcpProduct' : $alias;
-            $securityService->securityFilter($queryBuilder, $securityResourceClass, 'collection', $securityAlias);
+            // Super admin (unrestricted scope): no per-module "my companies" filter; the company scope below
+            // (every company of the commercial chain) still applies (app-community#1778).
+            $unrestricted = method_exists($this->companyScopeProvider, 'isUnrestricted') && $this->companyScopeProvider->isUnrestricted();
+            if (!$unrestricted) {
+                $securityService->securityFilter($queryBuilder, $securityResourceClass, 'collection', $securityAlias);
+            }
 
             if (in_array($dataset, ['sales', 'orders'], true)) {
                 $queryBuilder->andWhere('(IDENTITY(o.client) IN (:mcpCompanies) OR IDENTITY(o.provider) IN (:mcpCompanies))')
@@ -361,7 +366,8 @@ final class McpReadQueryProvider implements McpReadQueryProviderInterface
 
         foreach ($expressions as $dimension => $expression) {
             $select[] = $expression . ' AS ' . $dimension;
-            $queryBuilder->addGroupBy($expression);
+            // DQL only groups by a result variable, never by a function expression such as SUBSTRING().
+            $queryBuilder->addGroupBy($dimension);
         }
         $queryBuilder->select(implode(', ', $select));
         if (in_array($dataset, ['sales', 'orders', 'invoices'], true) && in_array('company_id', $groupBy, true)) {

@@ -1,17 +1,16 @@
 {
-  "version": "1.10.148",
+  "version": "1.10.197",
   "rc": 1,
-  "branch": "rc/1.10.148-rc.1",
-  "baseMaster": "080499189119c6bf724baeaf46bfd3a43857e04d",
+  "branch": "rc/1.10.197-rc.1",
+  "baseMaster": "063c93898d9b38e329f5fa4dea2ce77c61084dd6",
   "tasks": [
-    355
+    1859
   ],
-  "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "95a026694f4b5775e2e804221ee2dd5ef64c0720"
+    "ControleOnline/api-community": "c1032f2d905e678d4137ee7a84ea6cdc3fa6dfd5"
   },
   "validation": {
-    "rc1": "master (1.10.147-rc.1) + common 1.0.18: segredos em config sempre private (api-platform-common#71)."
+    "rc1": "controleonline/healthcheck-sdk 1.0.1: GET|HEAD /health no contrato do SDK e auto-registro nos monitores c3po/r2d2 (app-community#1859)."
   }
 }
