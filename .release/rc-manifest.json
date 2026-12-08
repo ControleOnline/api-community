@@ -1,18 +1,18 @@
 {
-  "version": "1.10.198",
+  "version": "1.10.199",
   "rc": 1,
-  "branch": "rc/1.10.198-rc.1",
-  "baseMaster": "063c93898d9b38e329f5fa4dea2ce77c61084dd6",
-  "baseTag": "v1.10.196",
+  "branch": "rc/1.10.199-rc.1",
+  "baseMaster": "5001e2460689adbeccec108b141e809a945b2b91",
+  "baseTag": "v1.10.198",
   "tasks": [
-    19
+    130
   ],
-  "taskRepository": "ControleOnline/api-whisper",
+  "taskRepository": "ControleOnline/api-platform-integration",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "063c93898d9b38e329f5fa4dea2ce77c61084dd6"
+    "ControleOnline/api-community": "4c11bed468eb1d33a959f4d3fd6317a4ba8241c9"
   },
   "validation": {
-    "rc1": "integration 1.0.27 + mcp 1.0.66: IA responde por áudio (ControleOnline/api-whisper#19). Bump direto na RC; rc/1.10.197 (PR #515) segue separado."
+    "rc1": "people 1.0.23 + mcp 1.0.67: telefone, e-mail e documento como chaves (api-platform-integration#130). Bump direto na RC; staging segue com a rc/1.10.197 (PR #515) em homologação."
   }
 }
