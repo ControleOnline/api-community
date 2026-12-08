@@ -1,16 +1,18 @@
 {
-  "version": "1.10.196",
+  "version": "1.10.198",
   "rc": 1,
-  "branch": "rc/1.10.196-rc.1",
-  "baseMaster": "2332a948af919f95931b9efc6b8a653338fa4b32",
+  "branch": "rc/1.10.198-rc.1",
+  "baseMaster": "063c93898d9b38e329f5fa4dea2ce77c61084dd6",
+  "baseTag": "v1.10.196",
   "tasks": [
-    1829
+    19
   ],
+  "taskRepository": "ControleOnline/api-whisper",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "2332a948af919f95931b9efc6b8a653338fa4b32"
+    "ControleOnline/api-community": "063c93898d9b38e329f5fa4dea2ce77c61084dd6"
   },
   "validation": {
-    "rc1": "mcp 1.0.65: mcp 1.0.65: falha antes da resposta da IA avisa o cliente e chamado aberto em nome do cliente é atendido sem duplicar (#1829, #1830) (app-community#1829)."
+    "rc1": "integration 1.0.27 + mcp 1.0.66: IA responde por áudio (ControleOnline/api-whisper#19). Bump direto na RC; rc/1.10.197 (PR #515) segue separado."
   }
 }
