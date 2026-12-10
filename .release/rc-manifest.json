@@ -1,16 +1,16 @@
 {
-  "version": "1.10.206",
+  "version": "1.10.207",
   "rc": 1,
-  "branch": "rc/1.10.206-rc.1",
-  "baseMaster": "fc7374bced0f24806e5c9a9106a61c1ce1450a6d",
-  "baseTag": "v1.10.205",
+  "branch": "rc/1.10.207-rc.1",
+  "baseMaster": "47a9804d49e90820d31526ad9b57ed79f06ec837",
+  "baseTag": "v1.10.206",
   "tasks": [
     540
   ],
   "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "fc7374bced0f24806e5c9a9106a61c1ce1450a6d"
+    "ControleOnline/api-community": "efcfafa125f83fddffd0be435a1393c2d84abf40"
   },
   "validation": {
     "rc1": "healthcheck-sdk 1.1.1. Bump direto na RC; execução por ordem direta do dono."
