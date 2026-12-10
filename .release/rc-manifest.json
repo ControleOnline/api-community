@@ -1,18 +1,15 @@
 {
-  "version": "1.10.204",
+  "version": "1.10.205",
   "rc": 1,
-  "branch": "rc/1.10.204-rc.1",
-  "baseMaster": "378ada1438c68b3691e556ab135aadaaf0621b95",
-  "baseTag": "v1.10.203",
+  "branch": "rc/1.10.205-rc.1",
+  "baseMaster": "55dd6ed0a7f390a2b8279667182aaeca26e70a49",
+  "baseTag": "v1.10.204",
   "tasks": [
-    532
+    536
   ],
   "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "8450533a5aac32eeb7e91f0d20e38ed6c6a409f1"
-  },
-  "validation": {
-    "rc1": "Healthcheck SDK 1.1.0 (contrato 1.1, métricas do servidor). Execução por ordem direta do dono."
+    "ControleOnline/api-community": "8c9ffc34776bf6e2eccd7f7bc623400f0475d16c"
   }
 }
