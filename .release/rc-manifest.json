@@ -1,18 +1,18 @@
 {
-  "version": "1.10.200",
+  "version": "1.10.201",
   "rc": 1,
-  "branch": "rc/1.10.200-rc.1",
-  "baseMaster": "2bc8f963b3d23a52eb80c678ffb4c8a5de31b93c",
-  "baseTag": "v1.10.199",
+  "branch": "rc/1.10.201-rc.1",
+  "baseMaster": "04cafccfab1dfeedcc66ff9d08fe5c3c1cc4f751",
+  "baseTag": "v1.10.200",
   "tasks": [
-    136
+    523
   ],
-  "taskRepository": "ControleOnline/api-platform-integration",
+  "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "9a1daa9c9e8bf181f0697f30fad6694be32af4c9"
+    "ControleOnline/api-community": "a8c5fc195d7251f4e7e8d289dc1f2b85d04dca2e"
   },
   "validation": {
-    "rc1": "integration 1.0.28 (motor e gênero das vozes, api-platform-integration#136) e multi-tenancy 1.0.6 (servers.health_uri, multi-tenancy#22; tenant:migrate --required-domain, multi-tenancy#25). Bump direto na RC; execução por ordem direta do dono."
+    "rc1": "multi-tenancy 1.0.7 e accounting 1.0.5. Bump direto na RC; execução por ordem direta do dono."
   }
 }
