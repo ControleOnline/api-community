@@ -40,6 +40,7 @@ security:
 
     access_control:
         - { path: ^/$, roles: PUBLIC_ACCESS }
+        - { path: ^/health$, methods: [GET, HEAD], roles: PUBLIC_ACCESS }
         - { path: ^/docs$, roles: PUBLIC_ACCESS }
         - { path: ^/token$, roles: PUBLIC_ACCESS }
         - { path: ^/public/contacts$, methods: [POST], roles: PUBLIC_ACCESS }
