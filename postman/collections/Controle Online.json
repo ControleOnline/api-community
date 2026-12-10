@@ -1554,7 +1554,7 @@
               }
             ],
             "url": {
-              "raw": "https://api.controleonline.com/oauth/google/return?access_token=ya29.a0ARW5m74u_Eak7MEK67EpcH4LUTeiAjFiXkR-4sYNfXg2jcokFx3ySjoaNnfTOwckdzU-LVYK6O2Z3WxnHse3VqvFxWpcmdTzhMFgMvGJTgo2w7-waB_dApAVHfLQ3Kr2rOpT5bAAP-nnybny_i4auNoWYdk80D0GA8iOaCgYKAQwSARISFQHGX2MiBBX0Stlg56Iv5VzodabjKg0171",
+              "raw": "https://api.controleonline.com/oauth/google/return?access_token={{google_access_token}}",
               "protocol": "https",
               "host": [
                 "api",
@@ -1569,7 +1569,7 @@
               "query": [
                 {
                   "key": "access_token",
-                  "value": "ya29.a0ARW5m74u_Eak7MEK67EpcH4LUTeiAjFiXkR-4sYNfXg2jcokFx3ySjoaNnfTOwckdzU-LVYK6O2Z3WxnHse3VqvFxWpcmdTzhMFgMvGJTgo2w7-waB_dApAVHfLQ3Kr2rOpT5bAAP-nnybny_i4auNoWYdk80D0GA8iOaCgYKAQwSARISFQHGX2MiBBX0Stlg56Iv5VzodabjKg0171"
+                  "value": "{{google_access_token}}"
                 }
               ]
             }
