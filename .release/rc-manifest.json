@@ -1,18 +1,18 @@
 {
-  "version": "1.10.208",
+  "version": "1.10.209",
   "rc": 1,
-  "branch": "rc/1.10.208-rc.1",
-  "baseMaster": "727b4b718dcd6e1ef48c3fdaf48cce6962ee6f5b",
-  "baseTag": "v1.10.207",
+  "branch": "rc/1.10.209-rc.1",
+  "baseMaster": "63572ce31abff852c41590087d23184d1df3dd79",
+  "baseTag": "v1.10.208",
   "tasks": [
-    546
+    550
   ],
   "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "3ed5e64dc8dff3139e8c603472018da2200492f5"
+    "ControleOnline/api-community": "3108019c44623ac2958262332623363d6c40de80"
   },
   "validation": {
-    "rc1": "controleonline/mcp 1.0.70: IA só acessa o MCP. Bump direto na RC; execução por ordem direta do dono."
+    "rc1": "controleonline/mcp 1.0.72: tools MCP registradas. Bump direto na RC; execução por ordem direta do dono."
   }
 }
