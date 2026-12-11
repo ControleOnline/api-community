@@ -1,18 +1,18 @@
 {
-  "version": "1.10.209",
+  "version": "1.10.210",
   "rc": 1,
-  "branch": "rc/1.10.209-rc.1",
-  "baseMaster": "63572ce31abff852c41590087d23184d1df3dd79",
-  "baseTag": "v1.10.208",
+  "branch": "rc/1.10.210-rc.1",
+  "baseMaster": "c5e20af962642ad8e608f6695b9c5fd25b3e3e7a",
+  "baseTag": "v1.10.209",
   "tasks": [
-    550
+    553
   ],
   "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "3108019c44623ac2958262332623363d6c40de80"
+    "ControleOnline/api-community": "fba13c351ab6fde17fef35cfb9003d3dcac72c91"
   },
   "validation": {
-    "rc1": "controleonline/mcp 1.0.72: tools MCP registradas. Bump direto na RC; execução por ordem direta do dono."
+    "rc1": "mcp 1.0.73 e integration 1.0.29 (WhatsApp e IA). Bump direto na RC; execução por ordem direta do dono."
   }
 }
