@@ -430,8 +430,9 @@ jobs:
               echo "put -O / composer.json composer.lock .env"
               [ -f .env.local ] && echo "put -O / .env.local"
               echo "mkdir -p -f /var/cache /var/log"
+              # First load: there is no cache to invalidate yet.
               echo "set cmd:fail-exit no"
-              echo "mv /var/cache/prod /var/cache/prod.old-$SHA"
+              echo "mv /var/cache/prod /var/cache/prod.old-$SHA || echo no Symfony cache to invalidate"
             } > /tmp/ftp-mirror-$$.lftp
             lftp -f /tmp/ftp-mirror-$$.lftp
             rm -f /tmp/ftp-mirror-$$.lftp
