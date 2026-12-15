@@ -1,18 +1,18 @@
 {
-  "version": "1.10.223",
+  "version": "1.10.224",
   "rc": 1,
-  "branch": "rc/1.10.223-rc.1",
-  "baseMaster": "cc026b734c6addb983f0015935e07cd43b5be27e",
+  "branch": "rc/1.10.224-rc.1",
+  "baseMaster": "626daaa5239a8018de5ffc159e8180b895e5d150",
   "baseTag": "v1.10.211",
   "tasks": [
-    620
+    623
   ],
   "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "0c5af994ab720f8949113788bac5e86498de3152"
+    "ControleOnline/api-community": "b7162b5a1f0581f67e538ccbaf7516f0ea14912b"
   },
   "validation": {
-    "rc1": "controleonline/integration 1.0.38 (PR #621, ja no dev): rotina mercadolivre_orders_sync com limite proprio de 10 min (ControleOnline/api-platform-integration#170)."
+    "rc1": "controleonline/integration 1.0.39 (financeiro das vendas do Mercado Livre, ControleOnline/api-platform-integration#173) + controleonline/products 1.0.7 (compras estimadas e custos reais por CSV, ControleOnline/api-platform-products#32). Bump do task-623 aplicado sobre master (como no 1.10.223). baseline-checks vermelho pre-existente (igual ao #621)."
   }
 }
