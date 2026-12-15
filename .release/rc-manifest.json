@@ -1,18 +1,18 @@
 {
-  "version": "1.10.221",
+  "version": "1.10.222",
   "rc": 1,
-  "branch": "rc/1.10.221-rc.1",
-  "baseMaster": "8043e1a06dbfd98707a82d888c8c5b2372cb9c8f",
+  "branch": "rc/1.10.222-rc.1",
+  "baseMaster": "c270d278623409173b6b2b47d352749df8d46b95",
   "baseTag": "v1.10.211",
   "tasks": [
-    614
+    617
   ],
   "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "b110488ffbe3a4497c3880f5882e1985f1d691bd"
+    "ControleOnline/api-community": "b1c18b0f2ae296fd06a2c703d4d15b0b3b89c7b0"
   },
   "validation": {
-    "rc1": "controleonline/integration 1.0.36 (PR #615, ja no dev): stock/sync do Mercado Livre resolve o anuncio de cada produto (ControleOnline/api-platform-integration#164)."
+    "rc1": "controleonline/products 1.0.6 e controleonline/integration 1.0.37 (PR #618, ja no dev): auto gestao de estoque e preco por estoque, sugestao de compra por lucro/fornecedor, pedido de compra automatico (ControleOnline/api-platform-products#27) e automacao de preco + sugestao do Full do Mercado Livre (ControleOnline/api-platform-integration#167). Falhas do baseline-checks identicas as do #615."
   }
 }
