@@ -1,18 +1,18 @@
 {
-  "version": "1.10.218",
+  "version": "1.10.219",
   "rc": 1,
-  "branch": "rc/1.10.218-rc.1",
-  "baseMaster": "39eaec6af7b1789001665f808aef7cd655cca57a",
+  "branch": "rc/1.10.219-rc.1",
+  "baseMaster": "142a0955b6e9ccd92fa5b67e2443b6cc39af8e4e",
   "baseTag": "v1.10.211",
   "tasks": [
-    605
+    608
   ],
   "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "af6a58fda5b3697a8831660268610a8e7f6ffedb"
+    "ControleOnline/api-community": "4ad77cb8cdf6a3c0e2f512d8dfd3039ec179404b"
   },
   "validation": {
-    "rc1": "controleonline/integration 1.0.33 (PR #606, ja no dev): token do Mercado Livre expirado e renovado em 401 e a chamada repetida (ControleOnline/api-platform-integration#155)."
+    "rc1": "controleonline/integration 1.0.34 (PR #609, ja no dev): status completos dos pedidos do Mercado Livre, webhook de shipments, reimportacao idempotente e rotina mercadolivre_orders_sync (ControleOnline/api-platform-integration#158)."
   }
 }
