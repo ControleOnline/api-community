@@ -24,6 +24,15 @@ final class WebAppManifestTest extends TestCase
         self::assertNull(WebAppManifest::normalizeColor('var(--primary)'));
     }
 
+    public function testOnlySquareImagesOfAtLeast144pxAreInstallIcons(): void
+    {
+        self::assertSame('512x512', WebAppManifest::iconSizes([512, 512]));
+        self::assertSame('144x144', WebAppManifest::iconSizes([144, 144]));
+        self::assertNull(WebAppManifest::iconSizes([2915, 1092]));
+        self::assertNull(WebAppManifest::iconSizes([64, 64]));
+        self::assertNull(WebAppManifest::iconSizes(false));
+    }
+
     public function testManifestUsesDomainOriginThemeAndIcons(): void
     {
         $manifest = WebAppManifest::build('app.example.com', 'Example Company Store', (object) [

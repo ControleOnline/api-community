@@ -54,12 +54,14 @@ final class WebAppManifestAction
             $file = isset($url['id']) ? $this->manager->find(File::class, $url['id']) : null;
             if (!$file instanceof File || !$file->isPublic()) continue;
 
+            // Wide logos are not install icons: only a square image of at least 144px is used.
             $size = @getimagesizefromstring($file->getContent(true));
-            if (!is_array($size)) continue;
+            $sizes = WebAppManifest::iconSizes($size);
+            if ($sizes === null) continue;
 
             return [[
                 'src' => 'https://' . $request->getHttpHost() . '/' . rawurlencode($host) . '/files/' . $file->getId() . '/download',
-                'sizes' => $size[0] . 'x' . $size[1],
+                'sizes' => $sizes,
                 'type' => $size['mime'] ?? null,
             ]];
         }

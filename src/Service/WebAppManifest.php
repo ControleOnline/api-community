@@ -11,6 +11,7 @@ final class WebAppManifest
 {
     private const HOST_PATTERN = '/^(?=.{1,253}$)([a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?)(\.[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?)*(?::\d{1,5})?$/';
     private const SHORT_NAME_LIMIT = 12;
+    private const MIN_ICON_SIZE = 144;
 
     /** Lowercase host (with optional port) or null when the value is not a plain host name. */
     public static function normalizeHost(mixed $value): ?string
@@ -34,6 +35,17 @@ final class WebAppManifest
         }
         if (preg_match('/^#([0-9A-F]{6})(?:[0-9A-F]{2})?$/', $color, $m)) return '#' . $m[1];
         return null;
+    }
+
+    /**
+     * "WxH" when the image can be an install icon (square, at least 144px, as browsers require), else null.
+     * @param array{0?: int, 1?: int}|false|null $size result of getimagesize*()
+     */
+    public static function iconSizes(array|false|null $size): ?string
+    {
+        $width = (int) ($size[0] ?? 0);
+        $height = (int) ($size[1] ?? 0);
+        return $width >= self::MIN_ICON_SIZE && $width === $height ? $width . 'x' . $height : null;
     }
 
     public static function shortName(string $name): string
