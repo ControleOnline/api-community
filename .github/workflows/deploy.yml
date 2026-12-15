@@ -388,6 +388,57 @@ jobs:
           DEPLOY_OPERATION: ${{ needs.configure.outputs.operation }}
           APPEARANCE_SOURCE_SHA: ${{ github.sha }}
 
+      # Staging and dev APIs are served by shared web hosts reachable only over FTP; the
+      # application server above keeps the cron and the websocket. It mirrors the deployed
+      # tree (changed files only) to the web host, then renames var/cache/prod so the next
+      # request rebuilds the Symfony cache. bin/cleanup-stale-cache.sh, scheduled daily on
+      # the web host, removes the renamed caches. Skipped while the FTP secrets are unset.
+      - name: Mirror to web host over FTP
+        if: needs.configure.outputs.env != 'master' && needs.configure.outputs.operation == 'deploy'
+        uses: appleboy/ssh-action@v1.2.0
+        with:
+          host: ${{ needs.configure.outputs.env == 'dev' && secrets.DEV_HOST || secrets.STAGING_HOST }}
+          username: ${{ needs.configure.outputs.env == 'dev' && secrets.DEV_USER || secrets.STAGING_USER }}
+          password: ${{ needs.configure.outputs.env == 'dev' && secrets.DEV_PASS || secrets.STAGING_PASS }}
+          port: 22
+          command_timeout: 60m
+          envs: REMOTE_PATH,FTP_HOST,FTP_USER,LFTP_PASSWORD
+          script: |
+            set -eu
+            if [ -z "${FTP_HOST}" ] || [ -z "${FTP_USER}" ] || [ -z "${LFTP_PASSWORD}" ]; then
+              echo "Web host FTP secrets not set; mirror skipped"
+              exit 0
+            fi
+            command -v lftp >/dev/null || { echo "lftp is required on the application server" >&2; exit 1; }
+            cd "$REMOTE_PATH"
+            SHA="$(git rev-parse --short HEAD)"
+            # The web host keeps its own logs/, tmp/, .ssh/ and mail files: mirror only the
+            # application directories (with --delete inside them) and the root files.
+            {
+              echo "set ftp:ssl-allow yes; set ssl:verify-certificate no"
+              echo "set net:max-retries 3; set net:timeout 30; set cmd:fail-exit yes"
+              echo "set mirror:parallel-transfer-count 8"
+              echo "open --env-password -u $FTP_USER $FTP_HOST"
+              for dir in bin config migrations src templates translations vendor; do
+                [ -d "$dir" ] && echo "mirror --reverse --only-newer --delete --no-perms --exclude-glob .git/ $dir /$dir"
+              done
+              echo "mirror --reverse --only-newer --delete --no-perms --exclude-glob .well-known/ public /public_html"
+              echo "put -O / composer.json composer.lock .env"
+              [ -f .env.local ] && echo "put -O / .env.local"
+              echo "mkdir -p -f /var/cache /var/log"
+              # First load: there is no cache to invalidate yet.
+              echo "set cmd:fail-exit no"
+              echo "mv /var/cache/prod /var/cache/prod.old-$SHA || echo no Symfony cache to invalidate"
+            } > /tmp/ftp-mirror-$$.lftp
+            lftp -f /tmp/ftp-mirror-$$.lftp
+            rm -f /tmp/ftp-mirror-$$.lftp
+            echo "Web host mirrored: $SHA → $FTP_HOST (Symfony cache invalidated)"
+        env:
+          REMOTE_PATH: ${{ needs.configure.outputs.remote_path }}
+          FTP_HOST: ${{ needs.configure.outputs.env == 'dev' && secrets.DEV_FTP_HOST || secrets.STAGING_FTP_HOST }}
+          FTP_USER: ${{ needs.configure.outputs.env == 'dev' && secrets.DEV_FTP_USER || secrets.STAGING_FTP_USER }}
+          LFTP_PASSWORD: ${{ needs.configure.outputs.env == 'dev' && secrets.DEV_FTP_PASS || secrets.STAGING_FTP_PASS }}
+
   # ─── Step 3: tests ─────────────────────────────────────────────────────────
   tests:
     name: "3 · Tests"
