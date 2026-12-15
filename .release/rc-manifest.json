@@ -1,18 +1,18 @@
 {
-  "version": "1.10.216",
+  "version": "1.10.217",
   "rc": 1,
-  "branch": "rc/1.10.216-rc.1",
-  "baseMaster": "855337be5cea556f566258fd4a67e5462d6ffdcc",
+  "branch": "rc/1.10.217-rc.1",
+  "baseMaster": "ea00c35e4059d728efebb565155c750179dc7e1c",
   "baseTag": "v1.10.211",
   "tasks": [
-    598
+    602
   ],
   "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "1a70e720c922f76dc3ff0e3137bb028e1d18bc0e"
+    "ControleOnline/api-community": "939536cf479952be3792054be4f27424004a5081"
   },
   "validation": {
-    "rc1": "Manifesto web por dominio em GET /pwa/manifest.webmanifest?domain=... (PRs #599 e #600, ja no dev): nome/cores/icones por People do dominio, so imagem quadrada >=144px vira icone."
+    "rc1": "controleonline/integration 1.0.32 (PR #603, ja no dev): parseScanCode do Mercado Livre aceita QR Flex com aspas curvas ou sem aspas (ControleOnline/api-platform-integration#152)."
   }
 }
