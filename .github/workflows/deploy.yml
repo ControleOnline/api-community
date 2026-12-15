@@ -422,6 +422,7 @@ jobs:
               echo "set ftp:ssl-allow yes; set ssl:verify-certificate no"
               echo "set net:max-retries 3; set net:timeout 30; set cmd:fail-exit yes"
               echo "set mirror:parallel-transfer-count 8"
+              echo "open --env-password -u $FTP_USER $FTP_HOST"
               for dir in bin config migrations src templates translations vendor; do
                 [ -d "$dir" ] && echo "mirror --reverse --only-newer --delete --no-perms --exclude-glob .git/ $dir /$dir"
               done
@@ -432,7 +433,7 @@ jobs:
               echo "set cmd:fail-exit no"
               echo "mv /var/cache/prod /var/cache/prod.old-$SHA"
             } > /tmp/ftp-mirror-$$.lftp
-            lftp --env-password -u "$FTP_USER" "$FTP_HOST" -f /tmp/ftp-mirror-$$.lftp
+            lftp -f /tmp/ftp-mirror-$$.lftp
             rm -f /tmp/ftp-mirror-$$.lftp
             echo "Web host mirrored: $SHA → $FTP_HOST (Symfony cache invalidated)"
         env:
