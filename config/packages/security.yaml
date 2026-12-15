@@ -55,6 +55,7 @@ security:
         - { path: ^/mcp(?:/[^/]+)?$, methods: [OPTIONS], roles: PUBLIC_ACCESS }
         - { path: ^/oauth/authorize$, methods: [POST], roles: ROLE_HUMAN }
         - { path: ^/themes-colors.css$, roles: PUBLIC_ACCESS }
+        - { path: ^/pwa/manifest\.webmanifest$, methods: [GET], roles: PUBLIC_ACCESS }
         - { path: ^/languages$, roles: PUBLIC_ACCESS }
         - { path: ^/timezones$, roles: PUBLIC_ACCESS }
         - { path: ^/people/company/default$, roles: PUBLIC_ACCESS }
