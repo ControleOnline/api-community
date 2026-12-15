@@ -1,18 +1,18 @@
 {
-  "version": "1.10.219",
+  "version": "1.10.220",
   "rc": 1,
-  "branch": "rc/1.10.219-rc.1",
-  "baseMaster": "142a0955b6e9ccd92fa5b67e2443b6cc39af8e4e",
+  "branch": "rc/1.10.220-rc.1",
+  "baseMaster": "45e8d41319a62bfa7d5bfb8f186082e5f98a15ac",
   "baseTag": "v1.10.211",
   "tasks": [
-    608
+    611
   ],
   "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "4ad77cb8cdf6a3c0e2f512d8dfd3039ec179404b"
+    "ControleOnline/api-community": "ab92478127a8f1bbacf063b475c73d2e2f54d716"
   },
   "validation": {
-    "rc1": "controleonline/integration 1.0.34 (PR #609, ja no dev): status completos dos pedidos do Mercado Livre, webhook de shipments, reimportacao idempotente e rotina mercadolivre_orders_sync (ControleOnline/api-platform-integration#158)."
+    "rc1": "controleonline/integration 1.0.35 (PR #612, ja no dev): importacao de pedidos do Mercado Livre validada em producao com um pedido real (ControleOnline/api-platform-integration#161)."
   }
 }
