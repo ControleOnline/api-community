@@ -1,18 +1,18 @@
 {
-  "version": "1.10.211",
+  "version": "1.10.213",
   "rc": 1,
-  "branch": "rc/1.10.211-rc.1",
-  "baseMaster": "5556a256ebe04a08455fbed9b996be132bc20c08",
-  "baseTag": "v1.10.210",
+  "branch": "rc/1.10.213-rc.1",
+  "baseMaster": "97689da262a422b44dc1bc86630f4dfc8ebdd413",
+  "baseTag": "v1.10.211",
   "tasks": [
-    556
+    589
   ],
   "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "8b3f9642758339934303b56b7a777d7e5c720637"
+    "ControleOnline/api-community": "8199ffbd3d4878fb8a07aa168afd01546a653d87"
   },
   "validation": {
-    "rc1": "mcp 1.0.74 (testes do pacote). Bump direto na RC; execução por ordem direta do dono."
+    "rc1": "integration 1.0.30 (Mercado Livre #147). S\u00f3 a vers\u00e3o no composer.json; a 1.10.212 (staging) segue separada."
   }
 }
