@@ -1,18 +1,18 @@
 {
-  "version": "1.10.222",
+  "version": "1.10.223",
   "rc": 1,
-  "branch": "rc/1.10.222-rc.1",
-  "baseMaster": "c270d278623409173b6b2b47d352749df8d46b95",
+  "branch": "rc/1.10.223-rc.1",
+  "baseMaster": "cc026b734c6addb983f0015935e07cd43b5be27e",
   "baseTag": "v1.10.211",
   "tasks": [
-    617
+    620
   ],
   "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "b1c18b0f2ae296fd06a2c703d4d15b0b3b89c7b0"
+    "ControleOnline/api-community": "0c5af994ab720f8949113788bac5e86498de3152"
   },
   "validation": {
-    "rc1": "controleonline/products 1.0.6 e controleonline/integration 1.0.37 (PR #618, ja no dev): auto gestao de estoque e preco por estoque, sugestao de compra por lucro/fornecedor, pedido de compra automatico (ControleOnline/api-platform-products#27) e automacao de preco + sugestao do Full do Mercado Livre (ControleOnline/api-platform-integration#167). Falhas do baseline-checks identicas as do #615."
+    "rc1": "controleonline/integration 1.0.38 (PR #621, ja no dev): rotina mercadolivre_orders_sync com limite proprio de 10 min (ControleOnline/api-platform-integration#170)."
   }
 }
