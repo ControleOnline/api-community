@@ -41,6 +41,5 @@ Settings → Secrets and variables → Actions (repo ou org):
 
 - Dev: `DEV_HOST`, `DEV_USER`, `DEV_PASS`
 - Salto para produção: `PROD_PROXY_HOST`, `PROD_PROXY_USER`, `PROD_PROXY_KEY` (gateway SSH `ssh.controleonline.com`: único servidor de onde a produção aceita SSH)
-- Hospedagem web de staging e dev (só FTP): `STAGING_FTP_HOST`, `STAGING_FTP_USER`, `STAGING_FTP_PASS` e `DEV_FTP_HOST`, `DEV_FTP_USER`, `DEV_FTP_PASS`. Depois do deploy no servidor de aplicação (que mantém cron e websocket), o job espelha por FTP só os arquivos alterados (`bin`, `config`, `migrations`, `src`, `templates`, `translations`, `vendor`, `public` → `public_html` e os arquivos da raiz) e renomeia `var/cache/prod` para `var/cache/prod.old-<sha>`; a próxima requisição recria o cache. Na hospedagem, agende uma vez por dia `bin/cleanup-stale-cache.sh` para apagar os caches renomeados. Sem esses secrets, o espelhamento é pulado.
 - Staging: `STAGING_HOST`, `STAGING_USER`, `STAGING_KEY` (private key), `STAGING_PASS` (key passphrase)
 - Production: `API_HOST`, `USER`, `CONTROLEONLINE`, `PORT`
