@@ -1,18 +1,18 @@
 {
-  "version": "1.10.217",
+  "version": "1.10.218",
   "rc": 1,
-  "branch": "rc/1.10.217-rc.1",
-  "baseMaster": "ea00c35e4059d728efebb565155c750179dc7e1c",
+  "branch": "rc/1.10.218-rc.1",
+  "baseMaster": "39eaec6af7b1789001665f808aef7cd655cca57a",
   "baseTag": "v1.10.211",
   "tasks": [
-    602
+    605
   ],
   "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "939536cf479952be3792054be4f27424004a5081"
+    "ControleOnline/api-community": "af6a58fda5b3697a8831660268610a8e7f6ffedb"
   },
   "validation": {
-    "rc1": "controleonline/integration 1.0.32 (PR #603, ja no dev): parseScanCode do Mercado Livre aceita QR Flex com aspas curvas ou sem aspas (ControleOnline/api-platform-integration#152)."
+    "rc1": "controleonline/integration 1.0.33 (PR #606, ja no dev): token do Mercado Livre expirado e renovado em 401 e a chamada repetida (ControleOnline/api-platform-integration#155)."
   }
 }
