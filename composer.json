@@ -23,7 +23,7 @@
         "controleonline/multi-tenancy": "1.0.10",
         "controleonline/orders": "1.0.14",
         "controleonline/people": "1.0.23",
-        "controleonline/products": "1.0.5",
+        "controleonline/products": "1.0.6",
         "controleonline/queue": "1.0.4",
         "controleonline/report": "1.0.3",
         "controleonline/smoke-tests-playground": "1.0.3",
