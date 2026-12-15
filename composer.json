@@ -16,9 +16,13 @@
         "controleonline/ead": "1.0.3",
         "controleonline/financial": "1.0.11",
         "controleonline/healthcheck-sdk": "1.1.1",
+<<<<<<< HEAD
         "controleonline/integration": "1.0.29",
+=======
+        "controleonline/integration": "1.0.31",
+>>>>>>> 2b5f6a0 (chore(deps): integration 1.0.31 e mcp 1.0.75, Amazon e Shopee (#592))
         "controleonline/logistic": "1.0.3",
-        "controleonline/mcp": "1.0.74",
+        "controleonline/mcp": "1.0.75",
         "controleonline/messages-sdk": "1.0.0",
         "controleonline/multi-tenancy": "1.0.10",
         "controleonline/orders": "1.0.14",
