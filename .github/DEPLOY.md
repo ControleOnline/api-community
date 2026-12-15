@@ -40,5 +40,6 @@ GitHub **Environments** usados: `dev`, `staging`, `production` (protection rules
 Settings → Secrets and variables → Actions (repo ou org):
 
 - Dev: `DEV_HOST`, `DEV_USER`, `DEV_PASS`
+- Salto para produção: `PROD_PROXY_HOST`, `PROD_PROXY_USER`, `PROD_PROXY_KEY` (gateway SSH `ssh.controleonline.com`: único servidor de onde a produção aceita SSH)
 - Staging: `STAGING_HOST`, `STAGING_USER`, `STAGING_KEY` (private key), `STAGING_PASS` (key passphrase)
 - Production: `API_HOST`, `USER`, `CONTROLEONLINE`, `PORT`
