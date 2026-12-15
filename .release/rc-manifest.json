@@ -1,16 +1,18 @@
 {
-  "version": "1.10.197",
+  "version": "1.10.212",
   "rc": 1,
-  "branch": "rc/1.10.197-rc.1",
-  "baseMaster": "063c93898d9b38e329f5fa4dea2ce77c61084dd6",
+  "branch": "rc/1.10.212-rc.1",
+  "baseMaster": "97689da262a422b44dc1bc86630f4dfc8ebdd413",
   "tasks": [
-    1859
+    573,
+    578,
+    583
   ],
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "c1032f2d905e678d4137ee7a84ea6cdc3fa6dfd5"
+    "ControleOnline/api-community": "2b653590d5a2f737c3a33f853393454f75eb4c23"
   },
   "validation": {
-    "rc1": "controleonline/healthcheck-sdk 1.0.1: GET|HEAD /health no contrato do SDK e auto-registro nos monitores c3po/r2d2 (app-community#1859)."
+    "rc1": "Staging e dev passam a ser servidos por hospedagem web via FTP: espelhamento só dos arquivos alterados a partir do servidor de aplicação (#573), lftp com a conexão dentro do script (#578), .htaccess sem ProxyPassReverse e primeira carga sem cache (#583). Base = staging atual (1.10.197-rc.1)."
   }
 }
