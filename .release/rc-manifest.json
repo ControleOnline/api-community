@@ -1,18 +1,18 @@
 {
-  "version": "1.10.220",
+  "version": "1.10.221",
   "rc": 1,
-  "branch": "rc/1.10.220-rc.1",
-  "baseMaster": "45e8d41319a62bfa7d5bfb8f186082e5f98a15ac",
+  "branch": "rc/1.10.221-rc.1",
+  "baseMaster": "8043e1a06dbfd98707a82d888c8c5b2372cb9c8f",
   "baseTag": "v1.10.211",
   "tasks": [
-    611
+    614
   ],
   "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "ab92478127a8f1bbacf063b475c73d2e2f54d716"
+    "ControleOnline/api-community": "b110488ffbe3a4497c3880f5882e1985f1d691bd"
   },
   "validation": {
-    "rc1": "controleonline/integration 1.0.35 (PR #612, ja no dev): importacao de pedidos do Mercado Livre validada em producao com um pedido real (ControleOnline/api-platform-integration#161)."
+    "rc1": "controleonline/integration 1.0.36 (PR #615, ja no dev): stock/sync do Mercado Livre resolve o anuncio de cada produto (ControleOnline/api-platform-integration#164)."
   }
 }
