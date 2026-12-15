@@ -1,18 +1,18 @@
 {
-  "version": "1.10.224",
+  "version": "1.10.225",
   "rc": 1,
-  "branch": "rc/1.10.224-rc.1",
-  "baseMaster": "626daaa5239a8018de5ffc159e8180b895e5d150",
+  "branch": "rc/1.10.225-rc.1",
+  "baseMaster": "a5865a529c6fbfd871b887c7c1d694401b96d5e2",
   "baseTag": "v1.10.211",
   "tasks": [
-    623
+    628
   ],
   "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "b7162b5a1f0581f67e538ccbaf7516f0ea14912b"
+    "ControleOnline/api-community": "1fb79147a1768a9da40131c0c0b3c8e6132c36f6"
   },
   "validation": {
-    "rc1": "controleonline/integration 1.0.39 (financeiro das vendas do Mercado Livre, ControleOnline/api-platform-integration#173) + controleonline/products 1.0.7 (compras estimadas e custos reais por CSV, ControleOnline/api-platform-products#32). Bump do task-623 aplicado sobre master (como no 1.10.223). baseline-checks vermelho pre-existente (igual ao #621)."
+    "rc1": "controleonline/integration 1.0.40 (estoque inicial do ML em fila + baixa por venda, ControleOnline/api-platform-integration#175; fila comum de jobs das integrações, #176). Bump do task-628 aplicado sobre master (como no 1.10.224). baseline-checks vermelho pre-existente (igual ao #621)."
   }
 }
