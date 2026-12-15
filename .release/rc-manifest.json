@@ -1,19 +1,18 @@
 {
-  "version": "1.10.215",
+  "version": "1.10.216",
   "rc": 1,
-  "branch": "rc/1.10.215-rc.1",
-  "baseMaster": "29ea6709d5bf8b0bff4e213931c9663cd6aa9f35",
+  "branch": "rc/1.10.216-rc.1",
+  "baseMaster": "855337be5cea556f566258fd4a67e5462d6ffdcc",
   "baseTag": "v1.10.211",
   "tasks": [
-    596,
-    575
+    598
   ],
   "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "5614264dac94db4d245ae454b95d55a4efddd64f"
+    "ControleOnline/api-community": "1a70e720c922f76dc3ff0e3137bb028e1d18bc0e"
   },
   "validation": {
-    "rc1": "Remove tecnickcom/tcpdf (sem uso, bloqueado pelo advisory PKSA-2q83-1815-s24b em <7.0.0) para destravar o deploy de master; leva a 1.10.214 (integration 1.0.31 + mcp 1.0.75) para producao. Deploy de dev ja validado sem o pacote."
+    "rc1": "Manifesto web por dominio em GET /pwa/manifest.webmanifest?domain=... (PRs #599 e #600, ja no dev): nome/cores/icones por People do dominio, so imagem quadrada >=144px vira icone."
   }
 }
