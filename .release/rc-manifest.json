@@ -1,18 +1,19 @@
 {
-  "version": "1.10.253",
+  "version": "1.10.254",
   "rc": 1,
-  "branch": "rc/1.10.253-rc.1",
-  "baseMaster": "24125be3030b497a251c94ea4e4e57018693a658",
-  "baseTag": "v1.10.252",
+  "branch": "rc/1.10.254-rc.1",
+  "baseMaster": "6882c72f95ffd94b76e240e1b616d06a976ad6e9",
+  "baseTag": "v1.10.253",
   "tasks": [
-    732
+    736,
+    738
   ],
   "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "6efb6c8844ab1d54215ef9b293bf7151773c5a13"
+    "ControleOnline/api-community": "c16027966b93a5ee9ce51d7c4924f6d03184750b"
   },
   "validation": {
-    "rc1": "common 1.0.37 (rotina cleanup_old_tables)."
+    "rc1": "common 1.0.38 (api-platform-common#159, discoveryStatus respeita nome e contexto) e integration 1.0.57 (api-platform-integration#143, estoque ERP -> ML só com marketplace-stock-master = erp). PR checks: 1530 testes, mesmas 77 errors / 21 failures pré-existentes do master; os 10 testes novos passam."
   }
 }
