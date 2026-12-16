@@ -1,18 +1,18 @@
 {
-  "version": "1.10.248",
+  "version": "1.10.249",
   "rc": 1,
-  "branch": "rc/1.10.248-rc.1",
-  "baseMaster": "ffc10fe6215b13ff6f5c9b7c70d74eed3da44ce4",
-  "baseTag": "v1.10.247",
+  "branch": "rc/1.10.249-rc.1",
+  "baseMaster": "b39369ce1658960d3c885291254980246844c243",
+  "baseTag": "v1.10.248",
   "tasks": [
-    712
+    716
   ],
   "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "fe5d4eabf5860b150282bc8fd371709719c75fc2"
+    "ControleOnline/api-community": "73deabd17c197c234525f835fb27f0fe0b39bf3d"
   },
   "validation": {
-    "rc1": "controleonline/common 1.0.34 (api-platform-common#143): app:cron:status --output."
+    "rc1": "common 1.0.35, users 1.0.13, products 1.0.11, multi-tenancy 1.0.11: erros CRITICAL do prod.log (People.enabled, configKey, vitrine duplicada, tenant inexistente)."
   }
 }
