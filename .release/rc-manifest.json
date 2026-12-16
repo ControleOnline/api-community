@@ -1,18 +1,18 @@
 {
-  "version": "1.10.233",
+  "version": "1.10.234",
   "rc": 1,
-  "branch": "rc/1.10.233-rc.1",
-  "baseMaster": "ad3502aa754c46b04d9305258aa43e799dbf6cef",
+  "branch": "rc/1.10.234-rc.1",
+  "baseMaster": "28f7265849d93f84030482806dd39fb949f42e7f",
   "baseTag": "v1.10.211",
   "tasks": [
-    652
+    655
   ],
   "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "a9a94de3da3c54f815e8e9c6fbafa9ef526333a0"
+    "ControleOnline/api-community": "cd212e4db785d8262245c2bc26b8ae2af153c6a9"
   },
   "validation": {
-    "rc1": "controleonline/integration 1.0.48 (desconectar Mercado Livre, ControleOnline/api-platform-integration#200)."
+    "rc1": "controleonline/integration 1.0.49 (#203: billing ML busca de novo details incompletos). Bump do task-655 aplicado sobre master. baseline-checks vermelho pre-existente."
   }
 }
