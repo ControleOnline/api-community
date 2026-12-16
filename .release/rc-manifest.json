@@ -1,18 +1,18 @@
 {
-  "version": "1.10.258",
+  "version": "1.10.259",
   "rc": 1,
-  "branch": "rc/1.10.258-rc.1",
-  "baseMaster": "3aca2c4a95cb845d11419e168eb722b739319fcf",
-  "baseTag": "v1.10.257",
+  "branch": "rc/1.10.259-rc.1",
+  "baseMaster": "7374c219408875cd786ac732a5f9bf43a3768273",
+  "baseTag": "v1.10.258",
   "tasks": [
-    758
+    754
   ],
   "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "6f54d0c93ad22e95764afde3bd376822f707381d"
+    "ControleOnline/api-community": "95c382615e83714dc8765facfc39a6800e2390fa"
   },
   "validation": {
-    "rc1": "accounting 1.0.6 (próximo número da NF-e/NFC-e configurável; MAX(configurado, último emitido na série + 1)). baseline-checks com as falhas pré-existentes (77 erros / 21 falhas iguais ao baseline; +4 testes novos passando)."
+    "rc1": "Base = master 1.10.258. Delta: #754 integration 1.0.61 (taxas do ML na fila ml_fees_sync, rotina mercadolivre_fees_sync, Flex próprio, embalagem, custos por produto)."
   }
 }
