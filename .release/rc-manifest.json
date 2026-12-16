@@ -1,18 +1,18 @@
 {
-  "version": "1.10.246",
+  "version": "1.10.247",
   "rc": 1,
-  "branch": "rc/1.10.246-rc.1",
-  "baseMaster": "84c99c66d91ac5c3829417edf5af07f591e1790a",
-  "baseTag": "v1.10.245",
+  "branch": "rc/1.10.247-rc.1",
+  "baseMaster": "d4ead9da350e58f9970aa3d83f8799285ae2ff70",
+  "baseTag": "v1.10.246",
   "tasks": [
-    704
+    708
   ],
   "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "25e87f094b559f7148815279a2ddc422bb81f070"
+    "ControleOnline/api-community": "76ca21e0cb3be6e12e3cd8f8eed59a000a82e038"
   },
   "validation": {
-    "rc1": "controleonline/common 1.0.32 + integration 1.0.53 (api-platform-common#135, api-platform-integration#216): eventos de pedido agrupados em jobs em lote."
+    "rc1": "controleonline/common 1.0.33 + integration 1.0.54 (api-platform-common#139, api-platform-integration#220/#221): reconciliacao ML sem regravar pedidos; push de gerente resumido em lote."
   }
 }
