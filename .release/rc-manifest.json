@@ -2,17 +2,17 @@
   "version": "1.10.242",
   "rc": 1,
   "branch": "rc/1.10.242-rc.1",
-  "baseMaster": "0051b9e74add763116dfe852b6ce908a049dc87c",
+  "baseMaster": "bfd19067f7f3b327a93e1542081ed5b68624186d",
   "baseTag": "v1.10.241",
   "tasks": [
-    689
+    693
   ],
   "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "16a2b401e1e136e5936b062ce06113ef93a24c98"
+    "ControleOnline/api-community": "3275c18d00de1e1cd740a46e9652e2892c646eea"
   },
   "validation": {
-    "rc1": "P0: controleonline/common 1.0.30 (api-platform-common#122: uma execucao por base do tenant, lock por base, tenant:queue:status)."
+    "rc1": "controleonline/products 1.0.10 e integration 1.0.51 (auto-manage-price-enabled: desliga só a parte de preço da auto gestão). Bump do task aplicado sobre master."
   }
 }
