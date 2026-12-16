@@ -1,18 +1,18 @@
 {
-  "version": "1.10.232",
+  "version": "1.10.233",
   "rc": 1,
-  "branch": "rc/1.10.232-rc.1",
-  "baseMaster": "1df5122fb8229a4a6ada46c844cb7bb9d4109921",
+  "branch": "rc/1.10.233-rc.1",
+  "baseMaster": "ad3502aa754c46b04d9305258aa43e799dbf6cef",
   "baseTag": "v1.10.211",
   "tasks": [
-    649
+    652
   ],
   "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "37e0768f96132bfe0fdca2b1ffdf3ed8aff5f1a2"
+    "ControleOnline/api-community": "a9a94de3da3c54f815e8e9c6fbafa9ef526333a0"
   },
   "validation": {
-    "rc1": "controleonline/integration 1.0.47 (estoque inicial do ML por local, ControleOnline/api-platform-integration#197). Bump do task-649 sobre master."
+    "rc1": "controleonline/integration 1.0.48 (desconectar Mercado Livre, ControleOnline/api-platform-integration#200)."
   }
 }
