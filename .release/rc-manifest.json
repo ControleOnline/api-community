@@ -1,18 +1,19 @@
 {
-  "version": "1.10.255",
+  "version": "1.10.256",
   "rc": 1,
-  "branch": "rc/1.10.255-rc.1",
-  "baseMaster": "f3db7ccd0c04797b1621279f828df4edc836c5c4",
-  "baseTag": "v1.10.254",
+  "branch": "rc/1.10.256-rc.1",
+  "baseMaster": "e1a5f6de617bb4be939dfa3b2970ea3e491cb14a",
+  "baseTag": "v1.10.255",
   "tasks": [
-    742
+    746,
+    748
   ],
   "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "5927ab352ca04ac7fd0c031475ba913d6abbc350"
+    "ControleOnline/api-community": "6cefb2c43bebe5c2f01ec9cfb088bb0f9362f961"
   },
   "validation": {
-    "rc1": "products 1.0.12 (custo estimado, rascunhos sem fornecedor, piso do preço; migration de produto) + integration 1.0.58 (piso/prévia/snapshot da automação de preço do ML). baseline-checks com as mesmas falhas pré-existentes do 1.10.254."
+    "rc1": "integration 1.0.59 (conferência ML: pack com vários pedidos, bip de cancelado/enviado, vendas aguardando NF-e/liberação) + 1.0.60 (opção por empresa de imprimir a DANFE com a etiqueta, padrão desligado). baseline-checks com as mesmas 77 falhas pré-existentes do 1.10.255."
   }
 }
