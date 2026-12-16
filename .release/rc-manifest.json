@@ -1,18 +1,18 @@
 {
-  "version": "1.10.263",
+  "version": "1.10.264",
   "rc": 1,
-  "branch": "rc/1.10.263-rc.1",
-  "baseMaster": "dd5b436589845bf9b96414b7a20dc81ad546891c",
+  "branch": "rc/1.10.264-rc.1",
+  "baseMaster": "e6bda767bcfb0f12dc637a16562efa8a2c15b9fe",
   "baseTag": "v1.10.262",
   "tasks": [
-    776
+    780
   ],
   "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "cf7151dc5cc3001288d65df48e3c33dce437590c"
+    "ControleOnline/api-community": "fe38423d0b8e93a9806262059dd82c8af61870aa"
   },
   "validation": {
-    "rc1": "integration 1.0.63 (anúncio sem automação sobe até o mínimo)."
+    "rc1": "Base = master 1.10.263. Delta: #780 users 1.0.14 (senha sem checagem de vazamento; decisão do dono 2026-12-16)."
   }
 }
