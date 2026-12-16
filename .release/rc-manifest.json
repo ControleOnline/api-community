@@ -1,18 +1,18 @@
 {
-  "version": "1.10.260",
+  "version": "1.10.261",
   "rc": 1,
-  "branch": "rc/1.10.260-rc.1",
-  "baseMaster": "34707cdb1042f6b495d114415ad05ba5e248c132",
-  "baseTag": "v1.10.258",
+  "branch": "rc/1.10.261-rc.1",
+  "baseMaster": "9e70b285bb7b57ea1481f2ec8b2ea25593c0caa1",
+  "baseTag": "v1.10.260",
   "tasks": [
-    764
+    768
   ],
   "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "d28122715efef8288723bc41226239458a47ec8a"
+    "ControleOnline/api-community": "6908abcd0e95c79abaed26189646522092e0836a"
   },
   "validation": {
-    "rc1": "products 1.0.15 (maior taxa entre anúncio e histórico). Base = master 1.10.259 (RC sem tag ainda)."
+    "rc1": "Base = master 1.10.260. Delta: #768 integration 1.0.62 (taxas do ML: lote do multiget dividido quando falha; tarifa fixa e frete por item completados com o que as vendas pagaram)."
   }
 }
