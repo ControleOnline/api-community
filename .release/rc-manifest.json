@@ -1,18 +1,18 @@
 {
-  "version": "1.10.251",
+  "version": "1.10.252",
   "rc": 1,
-  "branch": "rc/1.10.251-rc.1",
-  "baseMaster": "4920d7915a26af98ec8394c5ebd81fdc1c52a303",
-  "baseTag": "v1.10.250",
+  "branch": "rc/1.10.252-rc.1",
+  "baseMaster": "09a26d7ff10c0187407f045dc01731c36338ca71",
+  "baseTag": "v1.10.251",
   "tasks": [
-    724
+    728
   ],
   "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "3077698c590d22e29a945ce02f35e5c11184c9fa"
+    "ControleOnline/api-community": "dde084755d810d74244e2d5766b052aca31b2cf7"
   },
   "validation": {
-    "rc1": "common 1.0.36 (tenant:domain:add) + integration 1.0.55 (integration:table:utf8mb4)."
+    "rc1": "integration 1.0.56 (backup do integration:table:utf8mb4 em lotes de 500)."
   }
 }
