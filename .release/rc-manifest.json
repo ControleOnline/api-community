@@ -1,18 +1,18 @@
 {
-  "version": "1.10.277",
+  "version": "1.10.278",
   "rc": 1,
-  "branch": "rc/1.10.277-rc.1",
-  "baseMaster": "c405ebc6276f6e14e98bb83b6b2577698b10f422",
-  "baseTag": "v1.10.275",
+  "branch": "rc/1.10.278-rc.1",
+  "baseMaster": "2a3db5b7385fe7f781058851d9c4e57b3a70231b",
+  "baseTag": "v1.10.277",
   "tasks": [
-    821
+    826
   ],
   "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "b1fb10f41cc353b3dc7b51faf51946406aa5cddc"
+    "ControleOnline/api-community": "9f5fbda6f176162892b3a8638aed943db4dee0bd"
   },
   "validation": {
-    "rc1": "integration 1.0.74 (inclui 1.0.73 da rc/1.10.276)."
+    "rc1": "integration 1.0.75 (integration#305: CFOP 6108/6107 para não contribuinte, PIS/COFINS CST 07, --sync-issuer). baseline-checks com as falhas pré-existentes."
   }
 }
