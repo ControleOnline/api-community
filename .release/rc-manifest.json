@@ -1,18 +1,18 @@
 {
-  "version": "1.10.257",
+  "version": "1.10.258",
   "rc": 1,
-  "branch": "rc/1.10.257-rc.1",
-  "baseMaster": "e1cc5405a156baca8830879e3dad1ac829cbc002",
-  "baseTag": "v1.10.256",
+  "branch": "rc/1.10.258-rc.1",
+  "baseMaster": "3aca2c4a95cb845d11419e168eb722b739319fcf",
+  "baseTag": "v1.10.257",
   "tasks": [
-    752
+    758
   ],
   "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "85dfb865754da23affde9f4097c25a73a7a63696"
+    "ControleOnline/api-community": "6f54d0c93ad22e95764afde3bd376822f707381d"
   },
   "validation": {
-    "rc1": "products 1.0.14 (taxa do ML em comissão + fixo; taxas baixadas do ML por anúncio, Flex próprio e embalagem). baseline-checks com as falhas pré-existentes."
+    "rc1": "accounting 1.0.6 (próximo número da NF-e/NFC-e configurável; MAX(configurado, último emitido na série + 1)). baseline-checks com as falhas pré-existentes (77 erros / 21 falhas iguais ao baseline; +4 testes novos passando)."
   }
 }
