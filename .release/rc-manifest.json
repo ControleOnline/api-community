@@ -1,18 +1,18 @@
 {
-  "version": "1.10.247",
+  "version": "1.10.248",
   "rc": 1,
-  "branch": "rc/1.10.247-rc.1",
-  "baseMaster": "d4ead9da350e58f9970aa3d83f8799285ae2ff70",
-  "baseTag": "v1.10.246",
+  "branch": "rc/1.10.248-rc.1",
+  "baseMaster": "ffc10fe6215b13ff6f5c9b7c70d74eed3da44ce4",
+  "baseTag": "v1.10.247",
   "tasks": [
-    708
+    712
   ],
   "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "76ca21e0cb3be6e12e3cd8f8eed59a000a82e038"
+    "ControleOnline/api-community": "fe5d4eabf5860b150282bc8fd371709719c75fc2"
   },
   "validation": {
-    "rc1": "controleonline/common 1.0.33 + integration 1.0.54 (api-platform-common#139, api-platform-integration#220/#221): reconciliacao ML sem regravar pedidos; push de gerente resumido em lote."
+    "rc1": "controleonline/common 1.0.34 (api-platform-common#143): app:cron:status --output."
   }
 }
