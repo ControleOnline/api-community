@@ -1,18 +1,18 @@
 {
-  "version": "1.10.228",
+  "version": "1.10.229",
   "rc": 1,
-  "branch": "rc/1.10.228-rc.1",
-  "baseMaster": "0bdfe831d4c54829cc248b5c8d28095d442f54a0",
+  "branch": "rc/1.10.229-rc.1",
+  "baseMaster": "d4ad61c375634c6fe4de113c3e668889c200775c",
   "baseTag": "v1.10.211",
   "tasks": [
-    637
+    640
   ],
   "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "5dbdc71dbc91d4f6b933488f43689e9a82f41416"
+    "ControleOnline/api-community": "ad00a8d5f4d07587e8b02f4dbb26f70a908cf3ef"
   },
   "validation": {
-    "rc1": "controleonline/integration 1.0.43 (fila de jobs: parametros lidos e status concluido exato, ControleOnline/api-platform-integration#186). Bump do task-637 aplicado sobre master. baseline-checks vermelho pre-existente."
+    "rc1": "controleonline/integration 1.0.44 (#189: billing ML paginado em 12 períodos e espaçado em 5 req/min). Bump do task-640 aplicado sobre master. baseline-checks vermelho pre-existente."
   }
 }
