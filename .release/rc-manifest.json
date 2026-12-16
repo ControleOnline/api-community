@@ -1,18 +1,18 @@
 {
-  "version": "1.10.266",
+  "version": "1.10.267",
   "rc": 1,
-  "branch": "rc/1.10.266-rc.1",
-  "baseMaster": "2e32dcf98a2ba4f939897ac66e349e65368406cd",
-  "baseTag": "v1.10.265",
+  "branch": "rc/1.10.267-rc.1",
+  "baseMaster": "b7cbcd5ca282de313c1f4b32f723db34dd8d5310",
+  "baseTag": "v1.10.266",
   "tasks": [
-    788
+    792
   ],
   "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "cb5ff223af68e43ccc9ccfcb83ddc19ef696548e"
+    "ControleOnline/api-community": "bf8727416b44576491a02c1ee2c70c4a0fdf03ba"
   },
   "validation": {
-    "rc1": "integration 1.0.65 (push de chamado novo + notification:push:test)."
+    "rc1": "integration 1.0.66 (notification:push:test com aparelhos)."
   }
 }
