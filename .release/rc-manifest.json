@@ -1,18 +1,18 @@
 {
-  "version": "1.10.252",
+  "version": "1.10.253",
   "rc": 1,
-  "branch": "rc/1.10.252-rc.1",
-  "baseMaster": "09a26d7ff10c0187407f045dc01731c36338ca71",
-  "baseTag": "v1.10.251",
+  "branch": "rc/1.10.253-rc.1",
+  "baseMaster": "24125be3030b497a251c94ea4e4e57018693a658",
+  "baseTag": "v1.10.252",
   "tasks": [
-    728
+    732
   ],
   "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "dde084755d810d74244e2d5766b052aca31b2cf7"
+    "ControleOnline/api-community": "6efb6c8844ab1d54215ef9b293bf7151773c5a13"
   },
   "validation": {
-    "rc1": "integration 1.0.56 (backup do integration:table:utf8mb4 em lotes de 500)."
+    "rc1": "common 1.0.37 (rotina cleanup_old_tables)."
   }
 }
