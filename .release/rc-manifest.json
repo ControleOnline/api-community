@@ -1,18 +1,18 @@
 {
-  "version": "1.10.231",
+  "version": "1.10.232",
   "rc": 1,
-  "branch": "rc/1.10.231-rc.1",
-  "baseMaster": "16347de6f07320085f637efa8582813f644b9ce5",
+  "branch": "rc/1.10.232-rc.1",
+  "baseMaster": "1df5122fb8229a4a6ada46c844cb7bb9d4109921",
   "baseTag": "v1.10.211",
   "tasks": [
-    646
+    649
   ],
   "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "9b50628a94482742b517ac08b2a9c2eef063d1f8"
+    "ControleOnline/api-community": "37e0768f96132bfe0fdca2b1ffdf3ed8aff5f1a2"
   },
   "validation": {
-    "rc1": "controleonline/integration 1.0.46 (#192: billing ML reconecta antes de cada chamada). Bump do task-646 aplicado sobre master. baseline-checks vermelho pre-existente."
+    "rc1": "controleonline/integration 1.0.47 (estoque inicial do ML por local, ControleOnline/api-platform-integration#197). Bump do task-649 sobre master."
   }
 }
