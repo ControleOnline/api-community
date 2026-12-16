@@ -1,18 +1,18 @@
 {
-  "version": "1.10.286",
+  "version": "1.10.287",
   "rc": 1,
-  "branch": "rc/1.10.286-rc.1",
-  "baseMaster": "e1bd41fabbbca01057886ac43fc6afa0d04dbdd4",
-  "baseTag": "v1.10.285",
+  "branch": "rc/1.10.287-rc.1",
+  "baseMaster": "ff17df5550f769f37bb66b6b0c097c2af1301e71",
+  "baseTag": "v1.10.286",
   "tasks": [
-    859
+    863
   ],
   "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "595dc3c19507f9adb24ada81667ae1aa367b249c"
+    "ControleOnline/api-community": "68dadc4ef36dc9b871e56fe3bb32daeecea0c65a"
   },
   "validation": {
-    "rc1": "integration 1.0.83 (integration#340: --list e --auto no mercadolivre:nfe:emit). baseline-checks com as falhas pré-existentes."
+    "rc1": "ver PR da task"
   }
 }
