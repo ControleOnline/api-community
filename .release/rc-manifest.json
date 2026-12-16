@@ -1,18 +1,19 @@
 {
-  "version": "1.10.234",
-  "rc": 1,
-  "branch": "rc/1.10.234-rc.1",
-  "baseMaster": "28f7265849d93f84030482806dd39fb949f42e7f",
+  "version": "1.10.235",
+  "rc": 2,
+  "branch": "rc/1.10.235-rc.2",
+  "baseMaster": "b1d2a7dc9bef7b9d1f736f5ab384ff43af321e57",
   "baseTag": "v1.10.211",
   "tasks": [
-    655
+    658
   ],
   "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "cd212e4db785d8262245c2bc26b8ae2af153c6a9"
+    "ControleOnline/api-community": "6ad99af3f9f76cb689fdb81978676b9080763cd0"
   },
   "validation": {
-    "rc1": "controleonline/integration 1.0.49 (#203: billing ML busca de novo details incompletos). Bump do task-655 aplicado sobre master. baseline-checks vermelho pre-existente."
+    "rc1": "PR para staging conflitava (staging divergente desde 1.10.212).",
+    "rc2": "controleonline/common 1.0.24 (api-platform-common#98). Nasce do master com merge -s ours da staging (arvore = master) + bump do task-658, para a staging receber exatamente o snapshot da RC."
   }
 }
