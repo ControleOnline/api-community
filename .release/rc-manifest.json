@@ -1,11 +1,11 @@
 {
-  "version": "1.10.261",
+  "version": "1.10.262",
   "rc": 1,
-  "branch": "rc/1.10.261-rc.1",
-  "baseMaster": "9e70b285bb7b57ea1481f2ec8b2ea25593c0caa1",
-  "baseTag": "v1.10.260",
+  "branch": "rc/1.10.262-rc.1",
+  "baseMaster": "f5169d2e2265525933f0b0a5f74806fa005f32b3",
+  "baseTag": "v1.10.261",
   "tasks": [
-    768
+    766
   ],
   "taskRepository": "ControleOnline/api-community",
   "frozen": true,
@@ -13,6 +13,6 @@
     "ControleOnline/api-community": "6908abcd0e95c79abaed26189646522092e0836a"
   },
   "validation": {
-    "rc1": "Base = master 1.10.260. Delta: #768 integration 1.0.62 (taxas do ML: lote do multiget dividido quando falha; tarifa fixa e frete por item completados com o que as vendas pagaram)."
+    "rc1": "Base = master 1.10.261. Delta: #766 accounting 1.0.7 (fiscal:certificate:check e GET /invoice_taxes/certificate-check: titular, CNPJ, validade, senha e status da SEFAZ, sem segredos)."
   }
 }
