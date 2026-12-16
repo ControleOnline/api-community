@@ -1,18 +1,18 @@
 {
-  "version": "1.10.241",
+  "version": "1.10.242",
   "rc": 1,
-  "branch": "rc/1.10.241-rc.1",
-  "baseMaster": "f2a2de78cfdb068f546b8705ce67633a394550bf",
-  "baseTag": "v1.10.240",
+  "branch": "rc/1.10.242-rc.1",
+  "baseMaster": "0051b9e74add763116dfe852b6ce908a049dc87c",
+  "baseTag": "v1.10.241",
   "tasks": [
-    685
+    689
   ],
   "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "d83accbabcd9b75654bb6e534cf125ab0f68b719"
+    "ControleOnline/api-community": "16a2b401e1e136e5936b062ce06113ef93a24c98"
   },
   "validation": {
-    "rc1": "controleonline/common 1.0.29 (api-platform-common#114: restaura o que a RC 1.0.20 apagou da v1.0.19). baseline-checks do PR #686: sem falha nova fora do FileDownloadRouteTest restaurado (só teste); corrige MarketplaceExtraDataReadTest (2) e AddressServiceTest."
+    "rc1": "P0: controleonline/common 1.0.30 (api-platform-common#122: uma execucao por base do tenant, lock por base, tenant:queue:status)."
   }
 }
