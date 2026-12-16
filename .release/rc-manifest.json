@@ -1,18 +1,18 @@
 {
-  "version": "1.10.210",
+  "version": "1.10.237",
   "rc": 1,
-  "branch": "rc/1.10.210-rc.1",
-  "baseMaster": "c5e20af962642ad8e608f6695b9c5fd25b3e3e7a",
-  "baseTag": "v1.10.209",
+  "branch": "rc/1.10.237-rc.1",
+  "baseMaster": "68073d4d19cf0a88a059e1d053cde6fc115d512a",
+  "baseTag": "v1.10.236",
   "tasks": [
-    553
+    669
   ],
   "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "fba13c351ab6fde17fef35cfb9003d3dcac72c91"
+    "ControleOnline/api-community": "aab775c5614e701e044f8d5b2975f652eb7d1b82"
   },
   "validation": {
-    "rc1": "mcp 1.0.73 e integration 1.0.29 (WhatsApp e IA). Bump direto na RC; execução por ordem direta do dono."
+    "rc1": "controleonline/integration 1.0.50 (api-platform-integration#206: vários anúncios do ML por produto, comandos mercadolivre:products:merge-duplicates e mercadolivre:stock:job). Bump do task-669 aplicado sobre master."
   }
 }
