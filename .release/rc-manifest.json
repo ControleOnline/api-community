@@ -1,18 +1,18 @@
 {
-  "version": "1.10.269",
+  "version": "1.10.273",
   "rc": 1,
-  "branch": "rc/1.10.269-rc.1",
-  "baseMaster": "8e84f3c8328871417be3d3f424413254c4b8001c",
-  "baseTag": "v1.10.268",
+  "branch": "rc/1.10.273-rc.1",
+  "baseMaster": "ba2e429d2dcb530bb2843a974eb693c44e0f4284",
+  "baseTag": "v1.10.269",
   "tasks": [
-    800
+    802
   ],
   "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "00de872ff09bbb47271785e300f99c0acae6b53c"
+    "ControleOnline/api-community": "d7053977c5f1361b58153280b49cc833e476a149"
   },
   "validation": {
-    "rc1": "integration 1.0.69 (#284: migração que liga display-label-print-enabled nos dispositivos que já usam a conferência do ML, com backup em device_configs_backup_20261216). baseline-checks com as mesmas 77 falhas pré-existentes."
+    "rc1": "ver PR da task"
   }
 }
