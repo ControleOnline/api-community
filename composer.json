@@ -30,7 +30,7 @@
         "controleonline/spc-sdk": "1.0.0",
         "controleonline/tasks": "1.0.24",
         "controleonline/users": "1.0.12",
-        "controleonline/websocket-server": "1.0.5",
+        "controleonline/websocket-server": "1.0.6",
         "controleonline/whatsapp-sdk": "1.0.2",
         "ctodobom/api-inter": "dev-master",
         "doctrine/doctrine-bundle": "^3.3",
