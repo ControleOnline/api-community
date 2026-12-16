@@ -1,18 +1,18 @@
 {
-  "version": "1.10.237",
+  "version": "1.10.238",
   "rc": 1,
-  "branch": "rc/1.10.237-rc.1",
-  "baseMaster": "68073d4d19cf0a88a059e1d053cde6fc115d512a",
-  "baseTag": "v1.10.236",
+  "branch": "rc/1.10.238-rc.1",
+  "baseMaster": "bcfcec2319f4154c095c8c2a3ca72d37a3f7d0b7",
+  "baseTag": "v1.10.237",
   "tasks": [
-    669
+    668
   ],
   "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "aab775c5614e701e044f8d5b2975f652eb7d1b82"
+    "ControleOnline/api-community": "b857f7a71d7aa32c525c39bfa19331802fa77265"
   },
   "validation": {
-    "rc1": "controleonline/integration 1.0.50 (api-platform-integration#206: vários anúncios do ML por produto, comandos mercadolivre:products:merge-duplicates e mercadolivre:stock:job). Bump do task-669 aplicado sobre master."
+    "rc1": "HOTFIX controleonline/common 1.0.26 (api-platform-common#104): resolvePublicShopCompanyId volta a ser público; corrige GET /product-showcases/catalog 500 em produção desde 28/11. Bump do task-668 aplicado sobre master."
   }
 }
