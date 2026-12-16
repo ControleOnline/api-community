@@ -1,18 +1,18 @@
 {
-  "version": "1.10.245",
+  "version": "1.10.246",
   "rc": 1,
-  "branch": "rc/1.10.245-rc.1",
-  "baseMaster": "67ccf2139dc0c340bad9cd55de23ad05bab89d5d",
-  "baseTag": "v1.10.244",
+  "branch": "rc/1.10.246-rc.1",
+  "baseMaster": "84c99c66d91ac5c3829417edf5af07f591e1790a",
+  "baseTag": "v1.10.245",
   "tasks": [
-    700
+    704
   ],
   "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "a6f9fcfc9f7e6a13f8034f63b78bcc476ccaab39"
+    "ControleOnline/api-community": "25e87f094b559f7148815279a2ddc422bb81f070"
   },
   "validation": {
-    "rc1": "controleonline/websocket-server 1.0.6 (api-platform-websocket-server#11: entrega a fila Websocket de cada tenant; reinicia apos deploy)."
+    "rc1": "controleonline/common 1.0.32 + integration 1.0.53 (api-platform-common#135, api-platform-integration#216): eventos de pedido agrupados em jobs em lote."
   }
 }
