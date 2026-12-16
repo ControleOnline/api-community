@@ -1,18 +1,18 @@
 {
-  "version": "1.10.273",
+  "version": "1.10.274",
   "rc": 1,
-  "branch": "rc/1.10.273-rc.1",
-  "baseMaster": "ba2e429d2dcb530bb2843a974eb693c44e0f4284",
-  "baseTag": "v1.10.269",
+  "branch": "rc/1.10.274-rc.1",
+  "baseMaster": "948c12a3bdd06bcbc2cc205f78a9d9df4d1bdc86",
+  "baseTag": "v1.10.273",
   "tasks": [
-    802
+    806
   ],
   "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "d7053977c5f1361b58153280b49cc833e476a149"
+    "ControleOnline/api-community": "aac39b5a1dbdd379f9ededbca03d16e433a1a48e"
   },
   "validation": {
-    "rc1": "ver PR da task"
+    "rc1": "accounting 1.0.8 (accounting#60: NF-e de venda modelo 55, fiscal:certificate:check no tenant) e integration 1.0.71 (integration#148: NF-e automática do ML). Bump da task-806 aplicado sobre master 1.10.273. baseline-checks com as falhas pré-existentes."
   }
 }
