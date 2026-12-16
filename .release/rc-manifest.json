@@ -10,7 +10,7 @@
   "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "49e5ca55e4a2633043a561600b455043327896ef"
+    "ControleOnline/api-community": "9f5fbda6f176162892b3a8638aed943db4dee0bd"
   },
   "validation": {
     "rc1": "integration 1.0.75 (integration#305: CFOP 6108/6107 para não contribuinte, PIS/COFINS CST 07, --sync-issuer). baseline-checks com as falhas pré-existentes."
