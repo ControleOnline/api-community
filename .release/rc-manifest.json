@@ -1,19 +1,18 @@
 {
-  "version": "1.10.235",
-  "rc": 2,
-  "branch": "rc/1.10.235-rc.2",
-  "baseMaster": "b1d2a7dc9bef7b9d1f736f5ab384ff43af321e57",
-  "baseTag": "v1.10.211",
+  "version": "1.10.236",
+  "rc": 1,
+  "branch": "rc/1.10.236-rc.1",
+  "baseMaster": "f5855ddc36248fd522cd7e759def830f510ea715",
+  "baseTag": "v1.10.235",
   "tasks": [
-    658
+    664
   ],
   "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "6ad99af3f9f76cb689fdb81978676b9080763cd0"
+    "ControleOnline/api-community": "ecdb7f3b86b6bc6ca0f262742051f400fcace252"
   },
   "validation": {
-    "rc1": "PR para staging conflitava (staging divergente desde 1.10.212).",
-    "rc2": "controleonline/common 1.0.24 (api-platform-common#98). Nasce do master com merge -s ours da staging (arvore = master) + bump do task-658, para a staging receber exatamente o snapshot da RC."
+    "rc1": "controleonline/common 1.0.25 (api-platform-common#102: app:cron:run cobre todos os tenants; --domain roda um; pool limitado). Bump do task-664 aplicado sobre master."
   }
 }
