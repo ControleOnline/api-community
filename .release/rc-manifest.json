@@ -1,19 +1,18 @@
 {
-  "version": "1.10.256",
+  "version": "1.10.257",
   "rc": 1,
-  "branch": "rc/1.10.256-rc.1",
-  "baseMaster": "e1a5f6de617bb4be939dfa3b2970ea3e491cb14a",
-  "baseTag": "v1.10.255",
+  "branch": "rc/1.10.257-rc.1",
+  "baseMaster": "e1cc5405a156baca8830879e3dad1ac829cbc002",
+  "baseTag": "v1.10.256",
   "tasks": [
-    746,
-    748
+    752
   ],
   "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "6cefb2c43bebe5c2f01ec9cfb088bb0f9362f961"
+    "ControleOnline/api-community": "85dfb865754da23affde9f4097c25a73a7a63696"
   },
   "validation": {
-    "rc1": "integration 1.0.59 (conferência ML: pack com vários pedidos, bip de cancelado/enviado, vendas aguardando NF-e/liberação) + 1.0.60 (opção por empresa de imprimir a DANFE com a etiqueta, padrão desligado). baseline-checks com as mesmas 77 falhas pré-existentes do 1.10.255."
+    "rc1": "products 1.0.14 (taxa do ML em comissão + fixo; taxas baixadas do ML por anúncio, Flex próprio e embalagem). baseline-checks com as falhas pré-existentes."
   }
 }
