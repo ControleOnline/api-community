@@ -1,18 +1,18 @@
 {
-  "version": "1.10.283",
+  "version": "1.10.284",
   "rc": 1,
-  "branch": "rc/1.10.283-rc.1",
-  "baseMaster": "ba909740f2a01957fd7cc011fe6beae8377485df",
-  "baseTag": "v1.10.282",
+  "branch": "rc/1.10.284-rc.1",
+  "baseMaster": "15763d2d9d42b661bcbc76c67990dce2afc6cb87",
+  "baseTag": "v1.10.283",
   "tasks": [
-    847
+    851
   ],
   "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "a8145c256ce8a7d6e5f30481e684f42be3ce1d7e"
+    "ControleOnline/api-community": "e4205c357c69d184a5c12e2dfb3fe6468b19cec9"
   },
   "validation": {
-    "rc1": "integration 1.0.80 (integration#328: dados fiscais do ML em lista/variação e --fiscal). baseline-checks com as falhas pré-existentes."
+    "rc1": "ver PR da task"
   }
 }
