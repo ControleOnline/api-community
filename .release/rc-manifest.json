@@ -1,18 +1,18 @@
 {
-  "version": "1.10.242",
+  "version": "1.10.244",
   "rc": 1,
-  "branch": "rc/1.10.242-rc.1",
-  "baseMaster": "0051b9e74add763116dfe852b6ce908a049dc87c",
-  "baseTag": "v1.10.241",
+  "branch": "rc/1.10.244-rc.1",
+  "baseMaster": "29550b4a74405ea925bbf04965a77ac1a58248b5",
+  "baseTag": "v1.10.243",
   "tasks": [
-    689
+    696
   ],
   "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "16a2b401e1e136e5936b062ce06113ef93a24c98"
+    "ControleOnline/api-community": "d2fd0b89e2c27eecd48d2cfb8ab3d6612c7f49da"
   },
   "validation": {
-    "rc1": "P0: controleonline/common 1.0.30 (api-platform-common#122: uma execucao por base do tenant, lock por base, tenant:queue:status)."
+    "rc1": "controleonline/common 1.0.31 (#127 rastro por tenant, #129 limpeza efemera por padrao, #131 modo persistente) e integration 1.0.52 (#212 integration:ephemeral:cleanup)."
   }
 }
