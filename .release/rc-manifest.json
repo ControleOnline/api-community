@@ -1,18 +1,18 @@
 {
-  "version": "1.10.240",
+  "version": "1.10.241",
   "rc": 1,
-  "branch": "rc/1.10.240-rc.1",
-  "baseMaster": "cab2cfc6aa085622f154e42f29c73862eb06f582",
-  "baseTag": "v1.10.239",
+  "branch": "rc/1.10.241-rc.1",
+  "baseMaster": "f2a2de78cfdb068f546b8705ce67633a394550bf",
+  "baseTag": "v1.10.240",
   "tasks": [
-    681
+    685
   ],
   "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "b5b5e8fca24af603a3aa1857f18652827757c53c"
+    "ControleOnline/api-community": "d83accbabcd9b75654bb6e534cf125ab0f68b719"
   },
   "validation": {
-    "rc1": "P0: controleonline/common 1.0.28 (api-platform-common#115: app:cron:run abortava no UPDATE de cron_jobs com usuario central so leitura)."
+    "rc1": "controleonline/common 1.0.29 (api-platform-common#114: restaura o que a RC 1.0.20 apagou da v1.0.19). baseline-checks do PR #686: sem falha nova fora do FileDownloadRouteTest restaurado (só teste); corrige MarketplaceExtraDataReadTest (2) e AddressServiceTest."
   }
 }
