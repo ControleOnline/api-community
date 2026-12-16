@@ -1,18 +1,18 @@
 {
-  "version": "1.10.249",
+  "version": "1.10.250",
   "rc": 1,
-  "branch": "rc/1.10.249-rc.1",
-  "baseMaster": "b39369ce1658960d3c885291254980246844c243",
-  "baseTag": "v1.10.248",
+  "branch": "rc/1.10.250-rc.1",
+  "baseMaster": "2c214b0416b1a850511c3a5d46070aac2a021441",
+  "baseTag": "v1.10.249",
   "tasks": [
-    716
+    720
   ],
   "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "73deabd17c197c234525f835fb27f0fe0b39bf3d"
+    "ControleOnline/api-community": "05d28ef228887b981cd25ff64b62f3488ded7413"
   },
   "validation": {
-    "rc1": "common 1.0.35, users 1.0.13, products 1.0.11, multi-tenancy 1.0.11: erros CRITICAL do prod.log (People.enabled, configKey, vitrine duplicada, tenant inexistente)."
+    "rc1": "P0: multi-tenancy 1.0.12 (TenantNotFoundException sem construtor; 1.10.249 quebrou o container)."
   }
 }
