@@ -1,18 +1,18 @@
 {
-  "version": "1.10.239",
+  "version": "1.10.240",
   "rc": 1,
-  "branch": "rc/1.10.239-rc.1",
-  "baseMaster": "6d04fcd64111b38cbcaf8ede6252df8f48e8268d",
-  "baseTag": "v1.10.238",
+  "branch": "rc/1.10.240-rc.1",
+  "baseMaster": "cab2cfc6aa085622f154e42f29c73862eb06f582",
+  "baseTag": "v1.10.239",
   "tasks": [
-    673
+    681
   ],
   "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "b7ce12e80b58db3b8186bdfc3294646b2075d24a"
+    "ControleOnline/api-community": "b5b5e8fca24af603a3aa1857f18652827757c53c"
   },
   "validation": {
-    "rc1": "controleonline/common 1.0.27 (api-platform-common#108: app:cron:status e rastro por tenant). Master ja estava no common 1.0.26; bump do task-673 aplicado sobre master."
+    "rc1": "P0: controleonline/common 1.0.28 (api-platform-common#115: app:cron:run abortava no UPDATE de cron_jobs com usuario central so leitura)."
   }
 }
