@@ -1,18 +1,18 @@
 {
-  "version": "1.10.280",
+  "version": "1.10.281",
   "rc": 1,
-  "branch": "rc/1.10.280-rc.1",
-  "baseMaster": "03289aba7c68e9bcef186cc2f8ff7aff5ac4c497",
-  "baseTag": "v1.10.279",
+  "branch": "rc/1.10.281-rc.1",
+  "baseMaster": "bebe8ea499004fced0ab2318ab7caaff7e30c355",
+  "baseTag": "v1.10.280",
   "tasks": [
-    835
+    838
   ],
   "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "3bed72eb59488b26cbd78c665db95fbe75d9143a"
+    "ControleOnline/api-community": "a98bb359533d867c96d4ff83fa38d3e0b8f8b061"
   },
   "validation": {
-    "rc1": "integration 1.0.77 (migração de textos pt-BR do cache de etiquetas e da conferência por produtos). baseline-checks com as falhas pré-existentes."
+    "rc1": "integration 1.0.78 (integration#317: --sync-issuer cria o país Brasil e a UF que faltam na base do tenant). Refeita sobre o master 1.10.280. baseline-checks com as falhas pré-existentes."
   }
 }
