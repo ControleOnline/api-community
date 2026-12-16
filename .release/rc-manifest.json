@@ -1,18 +1,18 @@
 {
-  "version": "1.10.284",
+  "version": "1.10.285",
   "rc": 1,
-  "branch": "rc/1.10.284-rc.1",
-  "baseMaster": "15763d2d9d42b661bcbc76c67990dce2afc6cb87",
-  "baseTag": "v1.10.283",
+  "branch": "rc/1.10.285-rc.1",
+  "baseMaster": "1440a08756334130f90f8242cff4e43190913c45",
+  "baseTag": "v1.10.284",
   "tasks": [
-    851
+    855
   ],
   "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "e4205c357c69d184a5c12e2dfb3fe6468b19cec9"
+    "ControleOnline/api-community": "4cfda1b1265eefd9f347e5944139884ba361f2d9"
   },
   "validation": {
-    "rc1": "ver PR da task"
+    "rc1": "integration 1.0.82 (integration#336: cancela a NF-e do ERP quando o ML recusa a importação). baseline-checks com as falhas pré-existentes."
   }
 }
