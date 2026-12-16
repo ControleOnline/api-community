@@ -1,18 +1,18 @@
 {
-  "version": "1.10.229",
+  "version": "1.10.230",
   "rc": 1,
-  "branch": "rc/1.10.229-rc.1",
-  "baseMaster": "d4ad61c375634c6fe4de113c3e668889c200775c",
+  "branch": "rc/1.10.230-rc.1",
+  "baseMaster": "d0b76639d19a39048fecdce4b17ade4c77453c8e",
   "baseTag": "v1.10.211",
   "tasks": [
-    640
+    643
   ],
   "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "ad00a8d5f4d07587e8b02f4dbb26f70a908cf3ef"
+    "ControleOnline/api-community": "10f37590dd3147ceb8f44bdfa047ff5dfdbb6463"
   },
   "validation": {
-    "rc1": "controleonline/integration 1.0.44 (#189: billing ML paginado em 12 períodos e espaçado em 5 req/min). Bump do task-640 aplicado sobre master. baseline-checks vermelho pre-existente."
+    "rc1": "controleonline/integration 1.0.45 (#192: billing ML reconecta ao MySQL após chamadas espaçadas). Bump do task-643 aplicado sobre master. baseline-checks vermelho pre-existente."
   }
 }
