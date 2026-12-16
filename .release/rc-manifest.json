@@ -1,18 +1,18 @@
 {
-  "version": "1.10.236",
+  "version": "1.10.238",
   "rc": 1,
-  "branch": "rc/1.10.236-rc.1",
-  "baseMaster": "f5855ddc36248fd522cd7e759def830f510ea715",
-  "baseTag": "v1.10.235",
+  "branch": "rc/1.10.238-rc.1",
+  "baseMaster": "bcfcec2319f4154c095c8c2a3ca72d37a3f7d0b7",
+  "baseTag": "v1.10.237",
   "tasks": [
-    664
+    668
   ],
   "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "ecdb7f3b86b6bc6ca0f262742051f400fcace252"
+    "ControleOnline/api-community": "b857f7a71d7aa32c525c39bfa19331802fa77265"
   },
   "validation": {
-    "rc1": "controleonline/common 1.0.25 (api-platform-common#102: app:cron:run cobre todos os tenants; --domain roda um; pool limitado). Bump do task-664 aplicado sobre master."
+    "rc1": "HOTFIX controleonline/common 1.0.26 (api-platform-common#104): resolvePublicShopCompanyId volta a ser público; corrige GET /product-showcases/catalog 500 em produção desde 28/11. Bump do task-668 aplicado sobre master."
   }
 }
