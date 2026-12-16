@@ -1,18 +1,18 @@
 {
-  "version": "1.10.242",
+  "version": "1.10.244",
   "rc": 1,
-  "branch": "rc/1.10.242-rc.1",
-  "baseMaster": "bfd19067f7f3b327a93e1542081ed5b68624186d",
-  "baseTag": "v1.10.241",
+  "branch": "rc/1.10.244-rc.1",
+  "baseMaster": "29550b4a74405ea925bbf04965a77ac1a58248b5",
+  "baseTag": "v1.10.243",
   "tasks": [
-    693
+    696
   ],
   "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "3275c18d00de1e1cd740a46e9652e2892c646eea"
+    "ControleOnline/api-community": "d2fd0b89e2c27eecd48d2cfb8ab3d6612c7f49da"
   },
   "validation": {
-    "rc1": "controleonline/products 1.0.10 e integration 1.0.51 (auto-manage-price-enabled: desliga só a parte de preço da auto gestão). Bump do task aplicado sobre master."
+    "rc1": "controleonline/common 1.0.31 (#127 rastro por tenant, #129 limpeza efemera por padrao, #131 modo persistente) e integration 1.0.52 (#212 integration:ephemeral:cleanup)."
   }
 }
