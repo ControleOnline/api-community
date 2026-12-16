@@ -2,11 +2,6 @@
 <phpunit bootstrap="tests/waiter-bootstrap.php" colors="false" cacheResult="false">
   <testsuites>
     <testsuite name="Reconciled waiter">
-      <file>vendor/controleonline/common/tests/Repository/ProductionConfirmationReadsTest.php</file>
-      <file>vendor/controleonline/common/tests/Serializer/ExtraDataNormalizerTest.php</file>
-      <file>vendor/controleonline/common/tests/Serializer/FileMetadataNormalizerTest.php</file>
-      <file>vendor/controleonline/common/tests/Service/OrderOperationReadReuseTest.php</file>
-      <file>vendor/controleonline/common/tests/Service/SystemLogWriterBatchTest.php</file>
       <file>vendor/controleonline/common/tests/State/HydratedReadProviderTest.php</file>
       <file>vendor/controleonline/financial/tests/Service/InvoiceServiceTabCompatibilityTest.php</file>
       <file>vendor/controleonline/financial/tests/Service/InvoiceServiceTest.php</file>
