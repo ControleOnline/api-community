@@ -1,18 +1,18 @@
 {
-  "version": "1.10.259",
+  "version": "1.10.260",
   "rc": 1,
-  "branch": "rc/1.10.259-rc.1",
-  "baseMaster": "7374c219408875cd786ac732a5f9bf43a3768273",
+  "branch": "rc/1.10.260-rc.1",
+  "baseMaster": "34707cdb1042f6b495d114415ad05ba5e248c132",
   "baseTag": "v1.10.258",
   "tasks": [
-    754
+    764
   ],
   "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "95c382615e83714dc8765facfc39a6800e2390fa"
+    "ControleOnline/api-community": "d28122715efef8288723bc41226239458a47ec8a"
   },
   "validation": {
-    "rc1": "Base = master 1.10.258. Delta: #754 integration 1.0.61 (taxas do ML na fila ml_fees_sync, rotina mercadolivre_fees_sync, Flex próprio, embalagem, custos por produto)."
+    "rc1": "products 1.0.15 (maior taxa entre anúncio e histórico). Base = master 1.10.259 (RC sem tag ainda)."
   }
 }
