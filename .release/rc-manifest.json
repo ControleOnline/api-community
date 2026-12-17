@@ -1,21 +1,18 @@
 {
-  "version": "1.10.289",
-  "rc": 2,
-  "branch": "rc/1.10.289-rc.2",
-  "baseMaster": "b85aba7b8db5d14fac3df1356a00d084d9791491",
-  "baseTag": "v1.10.287",
+  "version": "1.10.290",
+  "rc": 1,
+  "branch": "rc/1.10.290-rc.1",
+  "baseMaster": "343f5d9865ffb10e31546d187fc4e8393339329c",
+  "baseTag": "v1.10.289",
   "tasks": [
-    867,
-    871,
-    875
+    879
   ],
   "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "0edaa442f58ef528dce31c73c7afa63874801dce"
+    "ControleOnline/api-community": "4b5af90524982362a5585e019690c9015af0b0d3"
   },
   "validation": {
-    "rc1": "Substitui a 1.10.288: products 1.0.17 (#867) + ícone quadrado do PWA por domínio (#871). Suíte: 4 testes novos passam; mesmas 77 erros/21 falhas da base.",
-    "rc2": "rc.1 + integration 1.0.85 (#875, push dos contatos da aba /ia)."
+    "rc1": "common 1.0.39 (#879). 19 testes novos passam; falhas iguais às da base."
   }
 }
