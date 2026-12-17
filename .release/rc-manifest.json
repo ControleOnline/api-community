@@ -1,18 +1,20 @@
 {
-  "version": "1.10.291",
+  "version": "1.10.292",
   "rc": 1,
-  "branch": "rc/1.10.291-rc.1",
-  "baseMaster": "14ba0e5e6c29e9df72db9c9f3fe622fc0e1bb8d8",
-  "baseTag": "v1.10.290",
+  "branch": "rc/1.10.292-rc.1",
+  "baseMaster": "36a8a1d9e9246f362095e37c4d174915cba79588",
+  "baseTag": "v1.10.291",
   "tasks": [
-    883
+    887,
+    573
   ],
   "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "4ca22289ea1a0b02ff1db9ad16f7e14d801f9381"
+    "ControleOnline/api-community": "bb71a870b2a9867e7ef3fea190f2f1c05ee90061",
+    "ControleOnline/api-platform-orders": "d56f6ef3bd646ef951a74980b88144f342c22810"
   },
   "validation": {
-    "rc1": "mcp 1.0.76 (#883). 24 testes novos passam; falhas iguais às da base."
+    "rc1": "orders 1.0.15 (#887) e espelho FTP de staging (#573). Suite: 1667 testes, 77 erros e 21 falhas, os mesmos da 1.10.291 (1654 testes)."
   }
 }
