@@ -1,18 +1,18 @@
 {
-  "version": "1.10.290",
+  "version": "1.10.291",
   "rc": 1,
-  "branch": "rc/1.10.290-rc.1",
-  "baseMaster": "343f5d9865ffb10e31546d187fc4e8393339329c",
-  "baseTag": "v1.10.289",
+  "branch": "rc/1.10.291-rc.1",
+  "baseMaster": "14ba0e5e6c29e9df72db9c9f3fe622fc0e1bb8d8",
+  "baseTag": "v1.10.290",
   "tasks": [
-    879
+    883
   ],
   "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "4b5af90524982362a5585e019690c9015af0b0d3"
+    "ControleOnline/api-community": "4ca22289ea1a0b02ff1db9ad16f7e14d801f9381"
   },
   "validation": {
-    "rc1": "common 1.0.39 (#879). 19 testes novos passam; falhas iguais às da base."
+    "rc1": "mcp 1.0.76 (#883). 24 testes novos passam; falhas iguais às da base."
   }
 }
