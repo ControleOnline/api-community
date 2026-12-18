@@ -60,7 +60,7 @@ jobs:
             dev)
               ENV=dev; BRANCH=dev
               REMOTE_PATH=/var/www/api-community-dev
-              MESSENGER_DOMAIN=d.controleonline.com
+              MESSENGER_DOMAIN=dd.controleonline.com
               AUTH_MODE=password; BOOTSTRAP=true; GH_ENV=dev
               ;;
             staging)
@@ -120,9 +120,6 @@ jobs:
               test -n "${{ secrets.API_HOST }}" || { echo "Missing API_HOST"; exit 1; }
               test -n "${{ secrets.USER }}" || { echo "Missing USER"; exit 1; }
               test -n "${{ secrets.CONTROLEONLINE }}" || { echo "Missing CONTROLEONLINE (SSH key)"; exit 1; }
-              test -n "${{ secrets.PROD_PROXY_HOST }}" || { echo "Missing PROD_PROXY_HOST (jump server)"; exit 1; }
-              test -n "${{ secrets.PROD_PROXY_USER }}" || { echo "Missing PROD_PROXY_USER"; exit 1; }
-              test -n "${{ secrets.PROD_PROXY_KEY }}" || { echo "Missing PROD_PROXY_KEY (SSH key)"; exit 1; }
               ;;
           esac
 
@@ -135,12 +132,11 @@ jobs:
           key: ${{ needs.configure.outputs.env == 'master' && secrets.CONTROLEONLINE || '' }}
           passphrase: ${{ needs.configure.outputs.env == 'staging' && secrets.STAGING_PASS || '' }}
           port: ${{ needs.configure.outputs.env == 'master' && secrets.PORT || 22 }}
-          # Production host policy blocks SSH on its public IP except from one
-          # allowed jump server, so production deploys go through PROD_PROXY_*.
-          # The jump server is the SSH gateway, independent of the app servers.
-          proxy_host: ${{ needs.configure.outputs.env == 'master' && secrets.PROD_PROXY_HOST || '' }}
-          proxy_username: ${{ needs.configure.outputs.env == 'master' && secrets.PROD_PROXY_USER || '' }}
-          proxy_key: ${{ needs.configure.outputs.env == 'master' && secrets.PROD_PROXY_KEY || '' }}
+          # Production host policy blocks SSH on its public IP except from the dev
+          # server, so production deploys jump through dev (same DEV_* credentials).
+          proxy_host: ${{ needs.configure.outputs.env == 'master' && secrets.DEV_HOST || '' }}
+          proxy_username: ${{ needs.configure.outputs.env == 'master' && secrets.DEV_USER || '' }}
+          proxy_password: ${{ needs.configure.outputs.env == 'master' && secrets.DEV_PASS || '' }}
           proxy_port: 22
           # set -e in the remote script preserves if/else and function control flow.
           # Per-line script_stop instrumentation breaks false conditional branches.
@@ -418,6 +414,7 @@ jobs:
             SHA="$(git rev-parse --short HEAD)"
             # The web host keeps its own logs/, tmp/, .ssh/ and mail files: mirror only the
             # application directories (with --delete inside them) and the root files.
+            # Its .htaccess stays: the one in this branch has ProxyPassReverse, refused by that Apache (#583).
             {
               echo "set ftp:ssl-allow yes; set ssl:verify-certificate no"
               echo "set net:max-retries 3; set net:timeout 30; set cmd:fail-exit yes"
@@ -426,7 +423,7 @@ jobs:
               for dir in bin config migrations src templates translations vendor; do
                 [ -d "$dir" ] && echo "mirror --reverse --only-newer --delete --no-perms --exclude-glob .git/ $dir /$dir"
               done
-              echo "mirror --reverse --only-newer --delete --no-perms --exclude-glob .well-known/ public /public_html"
+              echo "mirror --reverse --only-newer --delete --no-perms --exclude-glob .well-known/ --exclude-glob .htaccess public /public_html"
               echo "put -O / composer.json composer.lock .env"
               [ -f .env.local ] && echo "put -O / .env.local"
               echo "mkdir -p -f /var/cache /var/log"

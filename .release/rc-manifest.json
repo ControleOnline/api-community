@@ -1,18 +1,19 @@
 {
-  "version": "1.10.237",
+  "version": "1.10.295",
   "rc": 1,
-  "branch": "rc/1.10.237-rc.1",
-  "baseMaster": "68073d4d19cf0a88a059e1d053cde6fc115d512a",
-  "baseTag": "v1.10.236",
+  "branch": "rc/1.10.295-rc.1",
+  "baseMaster": "78e7d3f9a328bf9ca40d685e1e42a343233ceb32",
+  "baseTag": "v1.10.293",
   "tasks": [
-    669
+    897,
+    901
   ],
   "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "aab775c5614e701e044f8d5b2975f652eb7d1b82"
+    "ControleOnline/api-community": "dfaa6c2b30c16f6576e4c44417abce7e9bf406b4"
   },
   "validation": {
-    "rc1": "controleonline/integration 1.0.50 (api-platform-integration#206: vários anúncios do ML por produto, comandos mercadolivre:products:merge-duplicates e mercadolivre:stock:job). Bump do task-669 aplicado sobre master."
+    "rc1": "integration 1.0.88: preferências e teste de notificações da pessoa (ui-common#243), sobre a 1.10.294 (integration 1.0.87)."
   }
 }
