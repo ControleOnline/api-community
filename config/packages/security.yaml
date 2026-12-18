@@ -60,6 +60,8 @@ security:
         - { path: ^/[^/]+/files/.*$, roles: PUBLIC_ACCESS }
         - { path: ^/webhook/, roles: PUBLIC_ACCESS }
         - { path: ^/oauth/, roles: PUBLIC_ACCESS }
+        # Trello app (api-platform-mcp#166): authenticated by the signed OAuth state / X-Trello-Webhook signature.
+        - { path: ^/integrations/trello/(oauth/callback|webhook)$, roles: PUBLIC_ACCESS }
         - { path: ^/pix$, roles: PUBLIC_ACCESS }
         - { path: ^/bitcoin$, roles: PUBLIC_ACCESS }
         - { path: ^/debug$, roles: PUBLIC_ACCESS }
