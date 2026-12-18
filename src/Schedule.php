@@ -36,6 +36,10 @@ class Schedule implements ScheduleProviderInterface
             ->stateful($this->schedulerCache)
             ->processOnlyLastMissedRun(true);
 
+        // Server metrics read by /health (controleonline/healthcheck-sdk): collected here at most once a
+        // minute, never per request. The command skips the collection while the snapshot is fresh.
+        $schedule->add(RecurringMessage::every('1 minute', new RunCommandMessage('healthcheck:metrics --no-interaction')));
+
         foreach ($this->cronJobService->getConfiguredJobs() as $job) {
             if (
                 !($job['enabled'] ?? false)

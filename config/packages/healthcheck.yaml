@@ -1,0 +1,8 @@
+# Healthcheck for the monitors (c3po, r2d2). Self-registration only happens when HEALTHCHECK_MONITORS,
+# HEALTHCHECK_TOKEN, HEALTHCHECK_URL and HEALTHCHECK_CLIENT are set in the server's .env.local.
+healthcheck:
+    version: '%env(default::HEALTHCHECK_VERSION)%'
+    metrics: true                  # snapshot var/healthcheck-metrics.json, refreshed every minute by App\Schedule
+    # Disk and log folders shown by /health: optional healthcheck.json in the project root (SDK wiki "Configuracao").
+    doctrine_connections: [default]
+    register_on_terminate: true

@@ -65,28 +65,26 @@ class MauticService
     if (isset($this->clients[$providerId]))
       return $this->clients[$providerId];
 
-    $configs = $this->em->getRepository(Config::class)->findBy(['people' => $provider]);
-    if (count($configs) == 0)
+    // Mautic credentials are the company's "mautic" config context (app-community#1800);
+    // the repository still falls back to the legacy "mautic-" key prefix.
+    $configs = $this->em->getRepository(Config::class)->getMauticConfigByPeople($provider);
+    if (empty($configs))
       throw new \Exception(
         sprintf('Company config data for "%s" was not found', $provider->getName())
       );
 
-    $username = array_filter($configs, function($c) { return $c->getConfigKey() == 'mautic-basic-auth-user';     });
-    $password = array_filter($configs, function($c) { return $c->getConfigKey() == 'mautic-basic-auth-password'; });
-    $endpoint = array_filter($configs, function($c) { return $c->getConfigKey() == 'mautic-url';                 });
+    $username = $configs['mautic-basic-auth-user'] ?? null;
+    $password = $configs['mautic-basic-auth-password'] ?? null;
+    $endpoint = $configs['mautic-url'] ?? null;
 
-    if (empty($username))
+    if ($username === null)
       throw new \Exception('Mautic client username config not found');
 
-    if (empty($password))
+    if ($password === null)
       throw new \Exception('Mautic client password config not found');
 
-    if (empty($endpoint))
+    if ($endpoint === null)
       throw new \Exception('Mautic client endpoint config not found');
-
-    $username = current($username)->getConfigValue();
-    $password = current($password)->getConfigValue();
-    $endpoint = current($endpoint)->getConfigValue();
 
     return $this->clients[$providerId] = ['username' => $username, 'password' => $password, 'endpoint' => $endpoint];
   }

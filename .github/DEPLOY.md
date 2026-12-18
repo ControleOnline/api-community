@@ -13,6 +13,12 @@
 - `push` em `dev` | `staging` | `master`
 - `workflow_dispatch` com escolha do target
 
+Para investigar falhas HTTP 500 em produção, execute manualmente `Deploy` com
+target `master` e operação `inspect-prod-errors`. A operação é somente leitura,
+consulta os últimos 1.000 registros de `var/log/prod.log` e mostra até 40 erros
+sem imprimir o contexto completo da requisição; parâmetros OAuth são mascarados.
+Ela não executa deploy, migrations ou PHPUnit.
+
 ## Config por ambiente (step 1)
 
 | env | branch | remote path | messenger domain | auth | secrets |
@@ -27,12 +33,13 @@ GitHub **Environments** usados: `dev`, `staging`, `production` (protection rules
 
 1. Staging **não** usa secrets `DEV_*`.
 2. Cada deploy sincroniza **só** `origin/<branch>` no parent e nos submodules.
-3. **LaveGo** (whitelabel) fica fora deste fluxo — ver `deploy-api-lavego-*` / `deploy-apinew-*` (`workflow_dispatch`).
+3. **LaveGo** (whitelabel) fica fora deste fluxo: os deploys estão em `ControleOnline/lave-go-api` (app-community#1814).
 
 ## Secrets
 
 Settings → Secrets and variables → Actions (repo ou org):
 
 - Dev: `DEV_HOST`, `DEV_USER`, `DEV_PASS`
+- Salto para produção: `PROD_PROXY_HOST`, `PROD_PROXY_USER`, `PROD_PROXY_KEY` (gateway SSH `ssh.controleonline.com`: único servidor de onde a produção aceita SSH)
 - Staging: `STAGING_HOST`, `STAGING_USER`, `STAGING_KEY` (private key), `STAGING_PASS` (key passphrase)
 - Production: `API_HOST`, `USER`, `CONTROLEONLINE`, `PORT`
