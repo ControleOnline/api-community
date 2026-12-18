@@ -1,21 +1,19 @@
 {
-  "version": "1.10.293",
-  "rc": 2,
-  "branch": "rc/1.10.293-rc.2",
-  "baseMaster": "34816423c8d0cdaec86f0e2b5f0bdb6307790abd",
-  "baseTag": "v1.10.292",
+  "version": "1.10.295",
+  "rc": 1,
+  "branch": "rc/1.10.295-rc.1",
+  "baseMaster": "78e7d3f9a328bf9ca40d685e1e42a343233ceb32",
+  "baseTag": "v1.10.293",
   "tasks": [
-    891
+    897,
+    901
   ],
   "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "13dc93a28d3ff5680d8a354218e399281c5831a6",
-    "ControleOnline/api-platform-orders": "34e35a1d977b2a7e2061d00a21f4a50c548ede1c",
-    "ControleOnline/api-platform-integration": "1cae0a2b1d0c0de554bfc7c0cbd62de334014592"
+    "ControleOnline/api-community": "dfaa6c2b30c16f6576e4c44417abce7e9bf406b4"
   },
   "validation": {
-    "rc1": "Descartada: SHA malformado no manifesto; não chegou a staging.",
-    "rc2": "orders 1.0.16 e integration 1.0.86 (#891). Suite: 1674 testes, 77 erros e 21 falhas, os mesmos da 1.10.292 (1667 testes)."
+    "rc1": "integration 1.0.88: preferências e teste de notificações da pessoa (ui-common#243), sobre a 1.10.294 (integration 1.0.87)."
   }
 }
