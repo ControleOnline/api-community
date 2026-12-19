@@ -1,20 +1,19 @@
 {
-  "version": "1.10.316",
+  "version": "1.10.317",
   "rc": 1,
-  "branch": "rc/1.10.316-rc.1",
-  "baseMaster": "c592ba3a53174d7efa04657aff652d01bcc43036",
-  "baseTag": "v1.10.312",
+  "branch": "rc/1.10.317-rc.1",
+  "baseMaster": "5086751130bab928939d63c7d73c194ea5eddd1c",
+  "baseTag": "v1.10.316",
   "tasks": [
-    399
+    535
   ],
-  "taskRepository": "ControleOnline/api-platform-integration",
+  "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "f8d320153e382356506660a15d1d657c5dbd172a",
-    "ControleOnline/api-platform-integration": "abef0e59a6f84a7d4897efb7213b7da54b0cc6a0",
-    "ControleOnline/api-platform-mcp": "d2a61cdb25cf4171885d517753ad4bbad9ea2ec3"
+    "ControleOnline/api-community": "4336ebd3083fbd5351ed750bb3c2fb60f939a0a4",
+    "ControleOnline/api-platform-multi-tenancy": "06ef11d108f9d09d51db9360d580fc9323ac8313"
   },
   "validation": {
-    "rc1": "Bump controleonline/integration 1.0.95 -> 1.0.96 + controleonline/mcp 1.0.82 -> 1.0.83 sobre master 1.10.315: tools MCP mercadolivre_get_item_clips e mercadolivre_upload_item_clip (api-platform-integration#399; integration PRs #400/#401/#402 tag v1.0.96, mcp PRs #240/#241/#242 tag v1.0.83). PR dev #973: source-policy verde, baseline-checks com o mesmo conjunto de falhas pre-existentes do #969 (83 erros), nenhuma falha nova. So bump composer.json."
+    "rc1": "Bump controleonline/multi-tenancy 1.0.12 -> 1.0.13-rc.1 sobre master 1.10.316: tenant:install:pending segue com aviso quando ALTER e negado e falha com exit 1 quando UPDATE e negado; remove TenantInstallScheduleProvider (cron_jobs e o disparo canonico). multi-tenancy rc/1.0.13-rc.1 = master 372cac9 + 3d3c7f1 + manifesto (tag v1.0.13-rc.1). QA e Security aceitos. So bump composer.json."
   }
 }
