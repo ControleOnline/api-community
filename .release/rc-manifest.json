@@ -1,18 +1,18 @@
 {
-  "version": "1.10.307",
+  "version": "1.10.309",
   "rc": 1,
-  "branch": "rc/1.10.307-rc.1",
+  "branch": "rc/1.10.309-rc.1",
   "baseMaster": "ddb71fa2d00844b6f44ab10325764c35f9fa2e57",
   "baseTag": "v1.10.306",
   "tasks": [
-    948
+    955
   ],
   "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "b9702af356bc94fa6b353ee964f764b185d3b051"
+    "ControleOnline/api-community": "72bbd8c1f03ac27c4abf910e1a45f3c294159545"
   },
   "validation": {
-    "rc1": "Bump controleonline/integration 1.0.93 -> 1.0.94 (api-platform-integration#365: PUT /notifications/preferences nao retorna mais 500 SQLSTATE 1406). So bump composer.json. PR #949 mergeado em dev (source-policy verde, baseline pre-existente 77E/21F). Packagist v1.0.94 conferido."
+    "rc1": "Bump controleonline/integration 1.0.94 -> 1.0.95 (api-platform-integration#390: iFood KEEPALIVE rapido, registro recebimento webhooks iFood/99, GET /webhook/health/{ifood,99food}). Sobre staging 1.10.307 (#948). PR #956 mergeado em dev (source-policy verde, baseline pre-existente 77E/21F). Tag integration v1.0.95 conferida."
   }
 }
