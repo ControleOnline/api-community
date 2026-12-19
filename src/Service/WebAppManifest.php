@@ -57,7 +57,7 @@ final class WebAppManifest
 
     /**
      * @param array<string, mixed>|object|null $colors theme colors of the domain
-     * @param list<array{src: string, sizes?: string, type?: string}> $icons
+     * @param list<array{src: string, sizes?: string, type?: string, purpose?: string}> $icons
      */
     public static function build(string $host, string $name, array|object|null $colors, array $icons): array
     {
@@ -82,7 +82,7 @@ final class WebAppManifest
                 'src' => $icon['src'],
                 'sizes' => $icon['sizes'] ?? 'any',
                 'type' => $icon['type'] ?? null,
-                'purpose' => 'any',
+                'purpose' => $icon['purpose'] ?? 'any',
             ], static fn($value) => $value !== null && $value !== ''), $icons)),
         ];
     }
