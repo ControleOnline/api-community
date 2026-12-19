@@ -1,18 +1,18 @@
 {
-  "version": "1.10.304",
+  "version": "1.10.305",
   "rc": 1,
-  "branch": "rc/1.10.304-rc.1",
-  "baseMaster": "9d638e9fb8864045ff449cc253e4c3753e4777c4",
-  "baseTag": "v1.10.303",
+  "branch": "rc/1.10.305-rc.1",
+  "baseMaster": "7dcdbeaea460cae6d45384f55efd49f3b052c78d",
+  "baseTag": "v1.10.304",
   "tasks": [
-    935
+    391
   ],
-  "taskRepository": "ControleOnline/api-community",
+  "taskRepository": "ControleOnline/api-platform-integration",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "d7a08c210fa8f70367cddbb7b46b51f5125456b1"
+    "ControleOnline/api-community": "2a5564792bde21a952a0386e6957734ea045fa0f"
   },
   "validation": {
-    "rc1": "Hotfix producao: queue 1.0.7 republish (Packagist 1.0.6 reference errada). PR #941 mergeado em dev (source-policy verde, baseline pre-existente 77E/21F). lint:container local OK."
+    "rc1": "Hotfix producao integration#391: SET NAMES utf8mb4 no init command (options 1002) vence init_connect SET NAMES utf8 do MariaDB; coluna integration.body ja utf8mb4 desde 16/12. Reproduzido em producao transacional com rollback (utf8mb3 erro 1366, utf8mb4 grava emoji). PR #945 mergeado em dev (source-policy verde, baseline pre-existente). Backup fresco integration-control2_erp-20261219-123742-issue391.jsonl.gz verificado."
   }
 }
