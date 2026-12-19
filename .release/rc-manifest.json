@@ -1,20 +1,18 @@
 {
-  "version": "1.10.316",
+  "version": "1.10.306",
   "rc": 1,
-  "branch": "rc/1.10.316-rc.1",
-  "baseMaster": "c592ba3a53174d7efa04657aff652d01bcc43036",
-  "baseTag": "v1.10.312",
+  "branch": "rc/1.10.306-rc.1",
+  "baseMaster": "7dcdbeaea460cae6d45384f55efd49f3b052c78d",
+  "baseTag": "v1.10.304",
   "tasks": [
-    399
+    935
   ],
-  "taskRepository": "ControleOnline/api-platform-integration",
+  "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "f8d320153e382356506660a15d1d657c5dbd172a",
-    "ControleOnline/api-platform-integration": "abef0e59a6f84a7d4897efb7213b7da54b0cc6a0",
-    "ControleOnline/api-platform-mcp": "d2a61cdb25cf4171885d517753ad4bbad9ea2ec3"
+    "ControleOnline/api-community": "ead763ddd2d8dca6d39f75ed394f949bfd014701"
   },
   "validation": {
-    "rc1": "Bump controleonline/integration 1.0.95 -> 1.0.96 + controleonline/mcp 1.0.82 -> 1.0.83 sobre master 1.10.315: tools MCP mercadolivre_get_item_clips e mercadolivre_upload_item_clip (api-platform-integration#399; integration PRs #400/#401/#402 tag v1.0.96, mcp PRs #240/#241/#242 tag v1.0.83). PR dev #973: source-policy verde, baseline-checks com o mesmo conjunto de falhas pre-existentes do #969 (83 erros), nenhuma falha nova. So bump composer.json."
+    "rc1": "Hotfix queue 1.0.8 migracao matriz seed orfao (#935). PR #947 dev."
   }
 }
