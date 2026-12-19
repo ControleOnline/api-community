@@ -1,18 +1,18 @@
 {
-  "version": "1.10.296",
+  "version": "1.10.299",
   "rc": 1,
-  "branch": "rc/1.10.296-rc.1",
-  "baseMaster": "c1742c157db0d1fb8599588224e41fd97d215ec7",
-  "baseTag": "v1.10.295",
+  "branch": "rc/1.10.299-rc.1",
+  "baseMaster": "05310f51e2a09ca60e9bd040db5da654ca2ecbb1",
+  "baseTag": "v1.10.296",
   "tasks": [
-    907
+    922
   ],
   "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "aba51e56251ea0cc1a2af17931e89bf5755222a8"
+    "ControleOnline/api-community": "e0ad9bb1ee36260d5d9fecf48e8a587d508c4764"
   },
   "validation": {
-    "rc1": "common 1.0.40, integration 1.0.89, mcp 1.0.77, tasks 1.0.25: api-platform-mcp#214 (IA encerra/reassume chamado, push de escalonamento), sobre a 1.10.295. Suite backend: mesmas 77 errors/21 failures pre-existentes de dev (pacote people), 9 testes novos ok."
+    "rc1": "users 1.0.15, mcp 1.0.80, integration 1.0.91: api-platform-mcp#230 (refresh_token/mcp:write + tools Mercado Livre de escrita), sobre a 1.10.296. Canário dev (PR #923): users/integration instalados e migração aditiva Version20261219100000 SUCESSO em todos os tenants. Suite backend: mesmas falhas pré-existentes de master (77 errors/21 failures)."
   }
 }
