@@ -14,9 +14,20 @@ final class WebAppIcon
     private const LOGO_RATIO = 0.78;
     private const MAX_SOURCE_PIXELS = 40_000_000;
 
-    public static function render(?string $logo, string $name, string $themeColor, ?string $font = null): string
+    /** Sizes the manifest advertises (Chrome requires 192 and 512). */
+    public const SIZES = [192, 512];
+    /** Maskable icons keep the artwork inside the 80% safe circle of the adaptive-icon masks. */
+    private const MASKABLE_RATIO = 0.56;
+
+    public static function normalizeSize(mixed $value): int
     {
-        $canvas = imagecreatetruecolor(self::SIZE, self::SIZE);
+        return in_array((int) $value, self::SIZES, true) ? (int) $value : self::SIZE;
+    }
+
+    public static function render(?string $logo, string $name, string $themeColor, ?string $font = null, int $size = self::SIZE, bool $maskable = false): string
+    {
+        $canvas = imagecreatetruecolor($size, $size);
+        $ratio = $maskable ? self::MASKABLE_RATIO : self::LOGO_RATIO;
         $source = self::decode($logo);
         if ($source) {
             // A white logo would vanish on white: it goes on the theme color.
@@ -24,15 +35,15 @@ final class WebAppIcon
             self::fill($canvas, $background);
             $width = imagesx($source);
             $height = imagesy($source);
-            $scale = self::SIZE * self::LOGO_RATIO / max($width, $height);
+            $scale = $size * $ratio / max($width, $height);
             $targetWidth = max(1, (int) round($width * $scale));
             $targetHeight = max(1, (int) round($height * $scale));
             imagealphablending($canvas, true);
             imagecopyresampled(
                 $canvas,
                 $source,
-                intdiv(self::SIZE - $targetWidth, 2),
-                intdiv(self::SIZE - $targetHeight, 2),
+                intdiv($size - $targetWidth, 2),
+                intdiv($size - $targetHeight, 2),
                 0,
                 0,
                 $targetWidth,
@@ -42,7 +53,7 @@ final class WebAppIcon
             );
         } else {
             self::fill($canvas, self::darkEnough($themeColor));
-            self::initial($canvas, $name, $font);
+            self::initial($canvas, $name, $font, $size, $maskable);
         }
 
         ob_start();
@@ -90,16 +101,16 @@ final class WebAppIcon
         return self::luminance(...self::rgb($color)) > 0.85 ? '#1F2937' : $color;
     }
 
-    private static function initial(\GdImage $canvas, string $name, ?string $font): void
+    private static function initial(\GdImage $canvas, string $name, ?string $font, int $size, bool $maskable): void
     {
         $letter = preg_match('/[\p{L}\p{N}]/u', $name, $match) ? mb_strtoupper($match[0]) : '';
         if ($letter === '' || $font === null || !is_file($font)) return;
         $white = imagecolorallocate($canvas, 255, 255, 255);
-        $fontSize = self::SIZE * 0.42;
+        $fontSize = $size * ($maskable ? 0.3 : 0.42);
         $box = imagettfbbox($fontSize, 0, $font, $letter);
         if (!$box) return;
-        $x = (int) round((self::SIZE - ($box[2] - $box[0])) / 2 - $box[0]);
-        $y = (int) round((self::SIZE - ($box[1] - $box[7])) / 2 - $box[7]);
+        $x = (int) round(($size - ($box[2] - $box[0])) / 2 - $box[0]);
+        $y = (int) round(($size - ($box[1] - $box[7])) / 2 - $box[7]);
         imagettftext($canvas, $fontSize, 0, $x, $y, $white, $font, $letter);
     }
 
