@@ -10,7 +10,7 @@
   "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "12b33569eea7570ba60466f582110e8d380a5f99"
+    "ControleOnline/api-community": "44c3186e47f4f0d24732ad95572837a47a4a2143"
   },
   "validation": {
     "rc1": "users 1.0.18: api-platform-users#87 (Origin externo agent.meta.ai/claude.ai em discovery/DCR retornava 404 Tenant not found; OAuthTenantRequestListener fixa app-domain), sobre a 1.10.301. So bump de composer.json. PR #934 em dev: source-policy verde, baseline-checks 77 errors/21 failures pre-existentes, sem falha nova. E2E completo pos-deploy obrigatorio (#933, api-platform-mcp#230)."
