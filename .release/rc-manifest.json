@@ -1,16 +1,16 @@
 {
   "version": "1.10.298",
-  "rc": 1,
-  "branch": "rc/1.10.298-rc.1",
+  "rc": 2,
+  "branch": "rc/1.10.298-rc.2",
   "baseMaster": "05310f51e2a09ca60e9bd040db5da654ca2ecbb1",
   "baseTag": "v1.10.296",
   "tasks": [1768],
   "taskRepository": "ControleOnline/app-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "faffba7644f2e8d2b5fd5f357ad2929c915f114a",
-    "ControleOnline/api-platform-mcp": "b92f36b171f8ff52d6abc5dd47875cab807933da"
+    "ControleOnline/api-community": "0fc347758d4759680a80faa8351613a0e383f0e0",
+    "ControleOnline/api-platform-mcp": "771d5c1b2e68b6c920028728a69c8a3ea800397c"
   },
-  "modules": {"controleonline/mcp": "1.0.79-rc.1"},
-  "validation": {"rc1": "App support identity only. Symfony test container booted. MCP services: 151 tests, 653 assertions."}
+  "modules": {"controleonline/mcp": "1.0.79-rc.2"},
+  "validation": {"rc2": "App support identity only. Symfony test container booted. MCP services: 152 tests, 662 assertions."}
 }
