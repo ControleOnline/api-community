@@ -1,18 +1,19 @@
 {
-  "version": "1.10.312",
+  "version": "1.10.313",
   "rc": 1,
-  "branch": "rc/1.10.312-rc.1",
-  "baseMaster": "0484d83c9b541b720a75567dffddb23f2731a3f6",
-  "baseTag": "v1.10.310",
+  "branch": "rc/1.10.313-rc.1",
+  "baseMaster": "1408a751e3b868af741637de6ad8d5ab3d87d0b4",
+  "baseTag": "v1.10.312",
   "tasks": [
-    948
+    237
   ],
-  "taskRepository": "ControleOnline/api-community",
+  "taskRepository": "ControleOnline/api-platform-mcp",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "506df0f3f9392898cd5aa1d22e40273a9a34f674"
+    "ControleOnline/api-community": "e5cd8a673eda9fb7619757e7097e6e89b6e99c68",
+    "ControleOnline/api-platform-mcp": "89bd2a96d2dae792a4892b5a66db26b86b71501e"
   },
   "validation": {
-    "rc1": "Bump controleonline/integration 1.0.93 -> 1.0.95 sobre master 1.10.310: inclui 1.0.94 (api-platform-integration#365, PUT /notifications/preferences sem 500 SQLSTATE 1406) e 1.0.95 (#390). Substitui a promocao conflitante da RC 1.10.309. So bump composer.json; baseline pre-existente 77E/21F."
+    "rc1": "Bump controleonline/mcp 1.0.81 -> 1.0.82 sobre master 1.10.312: mercadolivre_create_item aceita family_name sem title e remove title com family_name (api-platform-mcp#237, PR #238 dev, RC mcp 1.0.82). McpMercadoLivreToolsTest 14/14. So bump composer.json."
   }
 }
