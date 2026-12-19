@@ -1,18 +1,18 @@
 {
-  "version": "1.10.301",
+  "version": "1.10.302",
   "rc": 1,
-  "branch": "rc/1.10.301-rc.1",
-  "baseMaster": "358654823d560d66d63d46521dd94760eca40da8",
-  "baseTag": "v1.10.300",
+  "branch": "rc/1.10.302-rc.1",
+  "baseMaster": "2350b63d19522c751f53c3911234b7d38d9e9074",
+  "baseTag": "v1.10.301",
   "tasks": [
-    925
+    933
   ],
   "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "e621616cee40192e0bae072210e359a5cf22789a"
+    "ControleOnline/api-community": "44c3186e47f4f0d24732ad95572837a47a4a2143"
   },
   "validation": {
-    "rc1": "integration 1.0.92: api-platform-integration#381 (Separação ML sem Full — PickingRules::isFullProduct, MarketplacePickingService::lines() filtra original/canônico Full, MercadoLivreService grava logistic_type/inventory_id), sobre a 1.10.300 (users 1.0.17 mantido). Só bump de composer.json. Commit da task e621616 (cherry-pick de a03127d sobre master) fast-forward na RC. CI PR #930: source-policy verde; baseline-checks com as falhas pré-existentes (77 errors/21 failures, sem Picking)."
+    "rc1": "users 1.0.18: api-platform-users#87 (Origin externo agent.meta.ai/claude.ai em discovery/DCR retornava 404 Tenant not found; OAuthTenantRequestListener fixa app-domain), sobre a 1.10.301. So bump de composer.json. PR #934 em dev: source-policy verde, baseline-checks 77 errors/21 failures pre-existentes, sem falha nova. E2E completo pos-deploy obrigatorio (#933, api-platform-mcp#230)."
   }
 }
