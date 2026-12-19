@@ -1,19 +1,16 @@
 {
-  "version": "1.10.314",
+  "version": "1.10.319",
   "rc": 1,
-  "branch": "rc/1.10.314-rc.1",
-  "baseMaster": "5471284f8dfc9b41422e0cb495962cb929c1dfca",
-  "baseTag": "v1.10.312",
-  "tasks": [
-    49
-  ],
-  "taskRepository": "ControleOnline/api-platform-common",
+  "branch": "rc/1.10.319-rc.1",
+  "baseMaster": "5086751130bab928939d63c7d73c194ea5eddd1c",
+  "baseTag": "v1.10.316",
+  "tasks": [1768],
+  "taskRepository": "ControleOnline/app-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "d33346818ade873274fa36b6cabfd9096960227c",
-    "ControleOnline/api-platform-common": "93d72a7a23ea944a8bd7b375749c6f711b04d500"
+    "ControleOnline/api-community": "61b0847970bea2e7e184d89cba72209aba2ae404",
+    "ControleOnline/api-platform-mcp": "f4323b496a6e834a9299f5abe3edc385a9816cd5"
   },
-  "validation": {
-    "rc1": "Bump controleonline/common 1.0.40 -> 1.0.41-rc.1 sobre master (merge rc/1.10.313-rc.1): DomainService resolve tenant por /mcp/{appDomain} e /mcp -> mainDomain (api-platform-common#49, RC common rc/1.0.41-rc.1, QA+Security accepted). So bump composer.json."
-  }
+  "modules": {"controleonline/mcp": "1.0.84-rc.1"},
+  "validation": {"rc1": "App support identity only. Symfony test container booted. 196 tests including local simulations, 1033 assertions."}
 }
