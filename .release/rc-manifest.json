@@ -1,22 +1,16 @@
 {
-  "version": "1.10.297",
+  "version": "1.10.298",
   "rc": 1,
-  "branch": "rc/1.10.297-rc.1",
+  "branch": "rc/1.10.298-rc.1",
   "baseMaster": "05310f51e2a09ca60e9bd040db5da654ca2ecbb1",
   "baseTag": "v1.10.296",
-  "tasks": [
-    549
-  ],
-  "taskRepository": "ControleOnline/api-community",
+  "tasks": [1768],
+  "taskRepository": "ControleOnline/app-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "bc2f8f942fff2573ef62466d529cbeb49e040685",
-    "ControleOnline/api-platform-mcp": "e7ca5cd59d7dabe8235ddf9fc1b18a6d0544bc99"
+    "ControleOnline/api-community": "faffba7644f2e8d2b5fd5f357ad2929c915f114a",
+    "ControleOnline/api-platform-mcp": "b92f36b171f8ff52d6abc5dd47875cab807933da"
   },
-  "modules": {
-    "controleonline/mcp": "1.0.78-rc.1"
-  },
-  "validation": {
-    "rc1": "api-community#549: mcp 1.0.78-rc.1 (rc/1.0.78-rc.1@e7ca5cd = task-549@a3cf52b sobre mcp master 48fc613) sobre a 1.10.296. Cada endpoint da API vira tool MCP (api_list + api_*); mutacoes desligadas por padrao (api_write_enabled false) e bloqueadas no chat da IA."
-  }
+  "modules": {"controleonline/mcp": "1.0.79-rc.1"},
+  "validation": {"rc1": "App support identity only. Symfony test container booted. MCP services: 151 tests, 653 assertions."}
 }
