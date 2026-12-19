@@ -1,18 +1,18 @@
 {
-  "version": "1.10.300",
+  "version": "1.10.301",
   "rc": 1,
-  "branch": "rc/1.10.300-rc.1",
-  "baseMaster": "0b4940559b7fb5c36ac75b704294fc713a498b22",
-  "baseTag": "v1.10.299",
+  "branch": "rc/1.10.301-rc.1",
+  "baseMaster": "358654823d560d66d63d46521dd94760eca40da8",
+  "baseTag": "v1.10.300",
   "tasks": [
-    926
+    925
   ],
   "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "cf53e8a67e422858e9151981bbf4b06ddcf8cfd8"
+    "ControleOnline/api-community": "e621616cee40192e0bae072210e359a5cf22789a"
   },
   "validation": {
-    "rc1": "users 1.0.17: api-platform-mcp#230 (Connect OAuth MCP: DCR RFC 7591 sem client_name, erros do authorize via redirect_uri verificado, code preso ao tenant), sobre a 1.10.299. PR #927 em dev: container boot OK, suíte backend sem falha nova vs baseline (98 falhas = conjunto pré-existente menos 1)."
+    "rc1": "integration 1.0.92: api-platform-integration#381 (Separação ML sem Full — PickingRules::isFullProduct, MarketplacePickingService::lines() filtra original/canônico Full, MercadoLivreService grava logistic_type/inventory_id), sobre a 1.10.300 (users 1.0.17 mantido). Só bump de composer.json. Commit da task e621616 (cherry-pick de a03127d sobre master) fast-forward na RC. CI PR #930: source-policy verde; baseline-checks com as falhas pré-existentes (77 errors/21 failures, sem Picking)."
   }
 }
