@@ -1,18 +1,18 @@
 {
-  "version": "1.10.310",
+  "version": "1.10.312",
   "rc": 1,
-  "branch": "rc/1.10.310-rc.1",
-  "baseMaster": "ddb71fa2d00844b6f44ab10325764c35f9fa2e57",
-  "baseTag": "v1.10.306",
+  "branch": "rc/1.10.312-rc.1",
+  "baseMaster": "0484d83c9b541b720a75567dffddb23f2731a3f6",
+  "baseTag": "v1.10.310",
   "tasks": [
-    391
+    948
   ],
-  "taskRepository": "ControleOnline/api-platform-integration",
+  "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "e7fa74387ce350813d3c3a63bca85536afb61153"
+    "ControleOnline/api-community": "506df0f3f9392898cd5aa1d22e40273a9a34f674"
   },
   "validation": {
-    "rc1": "Hotfix producao integration#391: SET NAMES utf8mb4 no init command (options 1002) vence init_connect SET NAMES utf8 do MariaDB; coluna integration.body ja utf8mb4 desde 16/12. Reproduzido em producao transacional com rollback (utf8mb3 erro 1366, utf8mb4 grava emoji). PR #945 mergeado em dev (source-policy verde, baseline pre-existente). Backup fresco integration-control2_erp-20261219-123742-issue391.jsonl.gz verificado."
+    "rc1": "Bump controleonline/integration 1.0.93 -> 1.0.95 sobre master 1.10.310: inclui 1.0.94 (api-platform-integration#365, PUT /notifications/preferences sem 500 SQLSTATE 1406) e 1.0.95 (#390). Substitui a promocao conflitante da RC 1.10.309. So bump composer.json; baseline pre-existente 77E/21F."
   }
 }
