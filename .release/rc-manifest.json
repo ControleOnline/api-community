@@ -1,18 +1,18 @@
 {
-  "version": "1.10.237",
+  "version": "1.10.299",
   "rc": 1,
-  "branch": "rc/1.10.237-rc.1",
-  "baseMaster": "68073d4d19cf0a88a059e1d053cde6fc115d512a",
-  "baseTag": "v1.10.236",
+  "branch": "rc/1.10.299-rc.1",
+  "baseMaster": "05310f51e2a09ca60e9bd040db5da654ca2ecbb1",
+  "baseTag": "v1.10.296",
   "tasks": [
-    669
+    922
   ],
   "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "aab775c5614e701e044f8d5b2975f652eb7d1b82"
+    "ControleOnline/api-community": "e0ad9bb1ee36260d5d9fecf48e8a587d508c4764"
   },
   "validation": {
-    "rc1": "controleonline/integration 1.0.50 (api-platform-integration#206: vários anúncios do ML por produto, comandos mercadolivre:products:merge-duplicates e mercadolivre:stock:job). Bump do task-669 aplicado sobre master."
+    "rc1": "users 1.0.15, mcp 1.0.80, integration 1.0.91: api-platform-mcp#230 (refresh_token/mcp:write + tools Mercado Livre de escrita), sobre a 1.10.296. Canário dev (PR #923): users/integration instalados e migração aditiva Version20261219100000 SUCESSO em todos os tenants. Suite backend: mesmas falhas pré-existentes de master (77 errors/21 failures)."
   }
 }
