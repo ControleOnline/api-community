@@ -1,18 +1,18 @@
 {
-  "version": "1.10.304",
+  "version": "1.10.306",
   "rc": 1,
-  "branch": "rc/1.10.304-rc.1",
-  "baseMaster": "9d638e9fb8864045ff449cc253e4c3753e4777c4",
-  "baseTag": "v1.10.303",
+  "branch": "rc/1.10.306-rc.1",
+  "baseMaster": "7dcdbeaea460cae6d45384f55efd49f3b052c78d",
+  "baseTag": "v1.10.304",
   "tasks": [
     935
   ],
   "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "d7a08c210fa8f70367cddbb7b46b51f5125456b1"
+    "ControleOnline/api-community": "ead763ddd2d8dca6d39f75ed394f949bfd014701"
   },
   "validation": {
-    "rc1": "Hotfix producao: queue 1.0.7 republish (Packagist 1.0.6 reference errada). PR #941 mergeado em dev (source-policy verde, baseline pre-existente 77E/21F). lint:container local OK."
+    "rc1": "Hotfix queue 1.0.8 migracao matriz seed orfao (#935). PR #947 dev."
   }
 }
