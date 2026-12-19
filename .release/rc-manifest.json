@@ -1,18 +1,18 @@
 {
-  "version": "1.10.306",
+  "version": "1.10.308",
   "rc": 1,
-  "branch": "rc/1.10.306-rc.1",
-  "baseMaster": "7dcdbeaea460cae6d45384f55efd49f3b052c78d",
-  "baseTag": "v1.10.304",
+  "branch": "rc/1.10.308-rc.1",
+  "baseMaster": "ddb71fa2d00844b6f44ab10325764c35f9fa2e57",
+  "baseTag": "v1.10.306",
   "tasks": [
-    935
+    391
   ],
-  "taskRepository": "ControleOnline/api-community",
+  "taskRepository": "ControleOnline/api-platform-integration",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "ead763ddd2d8dca6d39f75ed394f949bfd014701"
+    "ControleOnline/api-community": "143dc0a71441d4cb4ec5112e749006f85a779cc4"
   },
   "validation": {
-    "rc1": "Hotfix queue 1.0.8 migracao matriz seed orfao (#935). PR #947 dev."
+    "rc1": "Hotfix producao integration#391: SET NAMES utf8mb4 no init command (options 1002) vence init_connect SET NAMES utf8 do MariaDB; coluna integration.body ja utf8mb4 desde 16/12. Reproduzido em producao transacional com rollback (utf8mb3 erro 1366, utf8mb4 grava emoji). PR #945 mergeado em dev (source-policy verde, baseline pre-existente). Backup fresco integration-control2_erp-20261219-123742-issue391.jsonl.gz verificado."
   }
 }
