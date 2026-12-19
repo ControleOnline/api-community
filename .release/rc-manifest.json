@@ -1,16 +1,18 @@
 {
-  "version": "1.10.298",
-  "rc": 2,
-  "branch": "rc/1.10.298-rc.2",
-  "baseMaster": "05310f51e2a09ca60e9bd040db5da654ca2ecbb1",
-  "baseTag": "v1.10.296",
-  "tasks": [1768],
-  "taskRepository": "ControleOnline/app-community",
+  "version": "1.10.301",
+  "rc": 1,
+  "branch": "rc/1.10.301-rc.1",
+  "baseMaster": "358654823d560d66d63d46521dd94760eca40da8",
+  "baseTag": "v1.10.300",
+  "tasks": [
+    925
+  ],
+  "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "0fc347758d4759680a80faa8351613a0e383f0e0",
-    "ControleOnline/api-platform-mcp": "771d5c1b2e68b6c920028728a69c8a3ea800397c"
+    "ControleOnline/api-community": "e621616cee40192e0bae072210e359a5cf22789a"
   },
-  "modules": {"controleonline/mcp": "1.0.79-rc.2"},
-  "validation": {"rc2": "App support identity only. Symfony test container booted. MCP services: 152 tests, 662 assertions."}
+  "validation": {
+    "rc1": "integration 1.0.92: api-platform-integration#381 (Separação ML sem Full — PickingRules::isFullProduct, MarketplacePickingService::lines() filtra original/canônico Full, MercadoLivreService grava logistic_type/inventory_id), sobre a 1.10.300 (users 1.0.17 mantido). Só bump de composer.json. Commit da task e621616 (cherry-pick de a03127d sobre master) fast-forward na RC. CI PR #930: source-policy verde; baseline-checks com as falhas pré-existentes (77 errors/21 failures, sem Picking)."
+  }
 }
