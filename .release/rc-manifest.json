@@ -1,19 +1,19 @@
 {
-  "version": "1.10.313",
+  "version": "1.10.315",
   "rc": 1,
-  "branch": "rc/1.10.313-rc.1",
-  "baseMaster": "1408a751e3b868af741637de6ad8d5ab3d87d0b4",
+  "branch": "rc/1.10.315-rc.1",
+  "baseMaster": "5471284f8dfc9b41422e0cb495962cb929c1dfca",
   "baseTag": "v1.10.312",
   "tasks": [
-    237
+    90
   ],
-  "taskRepository": "ControleOnline/api-platform-mcp",
+  "taskRepository": "ControleOnline/api-platform-users",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "e5cd8a673eda9fb7619757e7097e6e89b6e99c68",
-    "ControleOnline/api-platform-mcp": "89bd2a96d2dae792a4892b5a66db26b86b71501e"
+    "ControleOnline/api-community": "a52faef46f7da08028da2c4e0d4329ce645aa5bd",
+    "ControleOnline/api-platform-users": "4ae8149d0b50e8a32e3bcbc66a2ec026a8f57fe4"
   },
   "validation": {
-    "rc1": "Bump controleonline/mcp 1.0.81 -> 1.0.82 sobre master 1.10.312: mercadolivre_create_item aceita family_name sem title e remove title com family_name (api-platform-mcp#237, PR #238 dev, RC mcp 1.0.82). McpMercadoLivreToolsTest 14/14. So bump composer.json."
+    "rc1": "Bump controleonline/users 1.0.18 -> 1.0.19 sobre master 1.10.313: /oauth/*/return nunca responde 500 nem vaza detalhe (Request::get() removido no Symfony 8 substituido; entrada malformada -> 400 generico; falha do provider -> 401 generico), login social legitimo preservado (api-platform-users#90, PRs users #91/#92, release v1.0.19, PHPUnit users 155 OK). So bump composer.json. Numero 1.10.314 reservado pela RC de api-platform-common#49."
   }
 }
