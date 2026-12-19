@@ -1,19 +1,19 @@
 {
-  "version": "1.10.313",
+  "version": "1.10.314",
   "rc": 1,
-  "branch": "rc/1.10.313-rc.1",
-  "baseMaster": "1408a751e3b868af741637de6ad8d5ab3d87d0b4",
+  "branch": "rc/1.10.314-rc.1",
+  "baseMaster": "5471284f8dfc9b41422e0cb495962cb929c1dfca",
   "baseTag": "v1.10.312",
   "tasks": [
-    237
+    49
   ],
-  "taskRepository": "ControleOnline/api-platform-mcp",
+  "taskRepository": "ControleOnline/api-platform-common",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "e5cd8a673eda9fb7619757e7097e6e89b6e99c68",
-    "ControleOnline/api-platform-mcp": "89bd2a96d2dae792a4892b5a66db26b86b71501e"
+    "ControleOnline/api-community": "d33346818ade873274fa36b6cabfd9096960227c",
+    "ControleOnline/api-platform-common": "93d72a7a23ea944a8bd7b375749c6f711b04d500"
   },
   "validation": {
-    "rc1": "Bump controleonline/mcp 1.0.81 -> 1.0.82 sobre master 1.10.312: mercadolivre_create_item aceita family_name sem title e remove title com family_name (api-platform-mcp#237, PR #238 dev, RC mcp 1.0.82). McpMercadoLivreToolsTest 14/14. So bump composer.json."
+    "rc1": "Bump controleonline/common 1.0.40 -> 1.0.41-rc.1 sobre master (merge rc/1.10.313-rc.1): DomainService resolve tenant por /mcp/{appDomain} e /mcp -> mainDomain (api-platform-common#49, RC common rc/1.0.41-rc.1, QA+Security accepted). So bump composer.json."
   }
 }
