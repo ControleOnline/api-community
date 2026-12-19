@@ -76,6 +76,8 @@ final class WebAppManifestAction
             $name,
             $theme,
             $this->projectDir . '/vendor/dompdf/dompdf/lib/fonts/DejaVuSans-Bold.ttf',
+            WebAppIcon::normalizeSize($request->query->get('size')),
+            $request->query->getBoolean('maskable'),
         );
 
         $response = new Response($png, Response::HTTP_OK, ['Content-Type' => 'image/png']);
@@ -91,7 +93,28 @@ final class WebAppManifestAction
         return $file instanceof File && $file->isPublic() ? $file : null;
     }
 
+    /** Main icon plus the 192x192 and maskable 512x512 entries Chrome/Android require to offer the install. */
     private function icons(People $company, string $host, Request $request): array
+    {
+        $icons = $this->mainIcons($company, $host, $request);
+        $version = $icons[0]['version'];
+        $icons = array_map(static fn(array $icon) => array_diff_key($icon, ['version' => 1]), $icons);
+        $generated = static fn(int $size, bool $maskable) => [
+            'src' => 'https://' . $request->getHttpHost() . '/pwa/icon.png?' . http_build_query(array_filter([
+                'domain' => $host,
+                'v' => $version,
+                'size' => $size,
+                'maskable' => $maskable ? 1 : null,
+            ])),
+            'sizes' => $size . 'x' . $size,
+            'type' => 'image/png',
+            'purpose' => $maskable ? 'maskable' : 'any',
+        ];
+
+        return [...$icons, $generated(192, false), $generated(512, true)];
+    }
+
+    private function mainIcons(People $company, string $host, Request $request): array
     {
         $version = 'initial';
         foreach (['icon', 'logo'] as $mediaType) {
@@ -108,6 +131,7 @@ final class WebAppManifestAction
                 'src' => 'https://' . $request->getHttpHost() . '/' . rawurlencode($host) . '/files/' . $file->getId() . '/download',
                 'sizes' => $sizes,
                 'type' => $size['mime'] ?? null,
+                'version' => $version,
             ]];
         }
 
@@ -116,6 +140,7 @@ final class WebAppManifestAction
             'src' => 'https://' . $request->getHttpHost() . '/pwa/icon.png?' . http_build_query(['domain' => $host, 'v' => $version]),
             'sizes' => WebAppIcon::SIZE . 'x' . WebAppIcon::SIZE,
             'type' => 'image/png',
+            'version' => $version,
         ]];
     }
 }
