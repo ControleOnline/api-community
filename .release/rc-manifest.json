@@ -1,18 +1,18 @@
 {
-  "version": "1.10.302",
+  "version": "1.10.303",
   "rc": 1,
-  "branch": "rc/1.10.302-rc.1",
-  "baseMaster": "2350b63d19522c751f53c3911234b7d38d9e9074",
-  "baseTag": "v1.10.301",
+  "branch": "rc/1.10.303-rc.1",
+  "baseMaster": "54e195878800f8ccbcf1c8a2deef30e59b7aa2d7",
+  "baseTag": "v1.10.302",
   "tasks": [
-    933
+    935
   ],
   "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "44c3186e47f4f0d24732ad95572837a47a4a2143"
+    "ControleOnline/api-community": "12b6faf4a51940ce9b02f99c9bda076badaca9e3"
   },
   "validation": {
-    "rc1": "users 1.0.18: api-platform-users#87 (Origin externo agent.meta.ai/claude.ai em discovery/DCR retornava 404 Tenant not found; OAuthTenantRequestListener fixa app-domain), sobre a 1.10.301. So bump de composer.json. PR #934 em dev: source-policy verde, baseline-checks 77 errors/21 failures pre-existentes, sem falha nova. E2E completo pos-deploy obrigatorio (#933, api-platform-mcp#230)."
+    "rc1": "Matriz deposito x display x integracao (queue#24): queue 1.0.6, integration 1.0.93, orders 1.0.17. So bump composer.json. PR #937 mergeado em dev (source-policy verde, baseline pre-existente)."
   }
 }
