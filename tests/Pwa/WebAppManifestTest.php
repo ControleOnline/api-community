@@ -64,4 +64,13 @@ final class WebAppManifestTest extends TestCase
         self::assertSame('#FFFFFF', $manifest['background_color']);
         self::assertSame([], $manifest['icons']);
     }
+
+    public function testIconPurposeIsKeptWhenGiven(): void
+    {
+        $manifest = WebAppManifest::build('erp.example.com', 'Example', null, [
+            ['src' => 'https://a/i.png', 'sizes' => '192x192', 'type' => 'image/png'],
+            ['src' => 'https://a/m.png', 'sizes' => '512x512', 'type' => 'image/png', 'purpose' => 'maskable'],
+        ]);
+        self::assertSame(['any', 'maskable'], array_column($manifest['icons'], 'purpose'));
+    }
 }
