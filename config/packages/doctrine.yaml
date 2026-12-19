@@ -15,7 +15,7 @@ doctrine:
         mapping_types:
             enum: string
         options:
-            1002: 'SET NAMES utf8mb4 COLLATE utf8mb4_unicode_ci;SET sql_mode=(SELECT REPLACE(@@sql_mode, "ONLY_FULL_GROUP_BY", ""));SET TRANSACTION ISOLATION LEVEL READ COMMITTED;'
+            1002: 'SET sql_mode=(SELECT REPLACE(@@sql_mode, "ONLY_FULL_GROUP_BY", ""));SET TRANSACTION ISOLATION LEVEL READ COMMITTED;'
 
     orm:
         dql:
