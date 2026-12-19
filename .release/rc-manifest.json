@@ -1,18 +1,19 @@
 {
-  "version": "1.10.310",
-  "rc": 1,
-  "branch": "rc/1.10.310-rc.1",
-  "baseMaster": "ddb71fa2d00844b6f44ab10325764c35f9fa2e57",
-  "baseTag": "v1.10.306",
+  "version": "1.10.311",
+  "rc": 3,
+  "branch": "rc/1.10.311-rc.3",
+  "baseMaster": "0484d83c9b541b720a75567dffddb23f2731a3f6",
+  "baseTag": "v1.10.310",
   "tasks": [
-    391
+    549,
+    955
   ],
-  "taskRepository": "ControleOnline/api-platform-integration",
+  "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "e7fa74387ce350813d3c3a63bca85536afb61153"
+    "ControleOnline/api-community": "b604a3c22ca6e56897d30031df786f7d6234ecc3"
   },
   "validation": {
-    "rc1": "Hotfix producao integration#391: SET NAMES utf8mb4 no init command (options 1002) vence init_connect SET NAMES utf8 do MariaDB; coluna integration.body ja utf8mb4 desde 16/12. Reproduzido em producao transacional com rollback (utf8mb3 erro 1366, utf8mb4 grava emoji). PR #945 mergeado em dev (source-policy verde, baseline pre-existente). Backup fresco integration-control2_erp-20261219-123742-issue391.jsonl.gz verificado."
+    "rc3": "mcp 1.0.81 api_list+etiquetas ML sobre master 0484d83 (310), com staging 309 (integration 1.0.95, #955) mergeado para homologacao conjunta; composer auto-merge integration 1.0.95+mcp 1.0.81+queue 1.0.8. PR #954 dev, lint:container OK."
   }
 }
