@@ -1,63 +1,27 @@
 {
-  "version": "1.10.321",
+  "version": "1.10.322",
   "rc": 1,
-  "branch": "rc/1.10.321-rc.1",
+  "branch": "rc/1.10.322-rc.1",
   "baseMaster": "5086751130bab928939d63c7d73c194ea5eddd1c",
   "baseTag": "v1.10.316",
   "tasks": [
-    49,
-    905,
-    166,
-    1768,
-    375
+    375,
+    911
   ],
+  "taskRepository": "ControleOnline/api-community",
   "taskRepositories": {
-    "49": "ControleOnline/api-platform-common",
-    "905": "ControleOnline/api-community",
-    "166": "ControleOnline/api-platform-mcp",
-    "1768": "ControleOnline/app-community",
-    "375": "ControleOnline/api-platform-integration"
+    "375": "ControleOnline/api-platform-integration",
+    "911": "ControleOnline/api-community"
   },
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "6171191a114bae770c460e19afe9cdb16a46024c",
-    "ControleOnline/api-platform-common": "93d72a7a23ea944a8bd7b375749c6f711b04d500",
-    "ControleOnline/api-platform-mcp": "70087acede069a3129e1e1c4f754586ec259b7d9",
+    "ControleOnline/api-community": "14b17c3f1821e37d958cd74f1abdf0624211de40",
     "ControleOnline/api-platform-integration": "fd18b2fe7ce3af2d6a708cf1c6b409f98a7c8f32"
   },
   "modules": {
-    "controleonline/common": "1.0.41-rc.1",
-    "controleonline/mcp": "1.0.85-rc.1",
     "controleonline/integration": "1.0.97"
   },
-  "integration": [
-    {
-      "task": 49,
-      "commit": "b65f19f22ea1bcdc4b2c41356a2e6c9bd42fb7a4",
-      "delta": "composer controleonline/common 1.0.40 -> 1.0.41-rc.1 (frozen common RC rc/1.0.41-rc.1 @93d72a7)"
-    },
-    {
-      "task": 905,
-      "commit": "9703824febf8cd9279f88516fe0c1a6df8897584",
-      "delta": "config/packages/security.yaml public Trello OAuth callback/webhook (cherry-pick ffee2bc from rc/1.10.318-rc.1)"
-    },
-    {
-      "task": "166+1768",
-      "commit": "fddc1c658793d1bc34b1221ea6f7615644f4c49f",
-      "delta": "composer controleonline/mcp 1.0.83 -> 1.0.85-rc.1 (mcp RC rc/1.0.85-rc.1 with #1768 + #166)"
-    },
-    {
-      "task": 375,
-      "commit": "6171191a114bae770c460e19afe9cdb16a46024c",
-      "delta": "composer controleonline/integration 1.0.96 -> 1.0.97 (preserved from rc/1.10.320-rc.1)"
-    }
-  ],
-  "supersedes": [
-    "rc/1.10.320-rc.1",
-    "rc/1.10.318-rc.1",
-    "rc/1.10.314-rc.1"
-  ],
   "validation": {
-    "rc1": "CTO order 2026-12-19 20:10 -03: single homologation RC for api-platform-common#49, api-community#905, api-platform-mcp#166, app-community#1768, preserving api-platform-integration#375. composer update --dry-run resolves common v1.0.41-rc.1, mcp v1.0.85-rc.1, integration v1.0.97. force_deploy not used."
+    "rc1": "Liberada para produção pelo Luiz Kim em 19/12 (dono da rc/1.10.321-rc.1, que sai de staging e depois é recongelada sobre o novo master). #375: integration 1.0.97 (PUT/DELETE /notifications/push-token, GET /notifications/push-status); push confirmado em staging no aparelho do Kim em 19/12. #911 (cherry-pick de 49634fd7): manifest PWA com ícones 192x192 e maskable 512x512, par de ui-common#244 / app-community#2072 (app RC 1.10.285). Sem pacotes em versão rc."
   }
 }
