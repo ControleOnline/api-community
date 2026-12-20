@@ -1,29 +1,26 @@
 {
-  "version": "1.10.325",
+  "version": "1.10.326",
   "rc": 1,
-  "branch": "rc/1.10.325-rc.1",
+  "branch": "rc/1.10.326-rc.1",
   "baseMaster": "139927bc5b9ef6ea34887184885524f63313a863",
+  "baseStaging": "103ead08abfb35163a90039f048810e71f7a33bb",
   "baseTag": "v1.10.324",
   "tasks": [
-    518,
-    1768,
-    166
+    55
   ],
-  "taskRepository": "ControleOnline/api-community",
-  "taskRepositories": {
-    "518": "ControleOnline/api-community",
-    "1768": "ControleOnline/app-community",
-    "166": "ControleOnline/api-platform-mcp"
-  },
+  "taskRepository": "ControleOnline/ui-ppc",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "139927bc5b9ef6ea34887184885524f63313a863",
+    "ControleOnline/api-community": "7b8005f76ce3db9577910969eb13c6a036265b82",
+    "ControleOnline/api-platform-integration": "13eb049ea8c955ff6d40879bba61f351633db85c",
     "ControleOnline/api-platform-mcp": "ba7a54b0a810eed54e0b5cb8e99b822bcd01565f"
   },
   "modules": {
+    "controleonline/integration": "1.0.99-rc.1",
     "controleonline/mcp": "1.0.86-rc.1"
   },
+  "preserves": "rc/1.10.325-rc.1",
   "validation": {
-    "rc1": "Composed on master 1.10.324. Only composer.json changes: controleonline/mcp 1.0.83 -> 1.0.86-rc.1 (rc/1.0.86-rc.1 = mcp master v1.0.85 + cherry-pick b4c5cb2, per-step latency log for api-community#518; QA and Security accepted). The pin also brings into api-community the mcp 1.0.84/1.0.85 deltas of app-community#1768 and api-platform-mcp#166, published in mcp v1.0.85 but never pinned in api-community master (master was still on mcp 1.0.83), so they are listed in tasks for homologation. api-community#905 (Trello callback/webhook firewall) is NOT in master nor in this RC."
+    "rc1": "On top of staging (rc/1.10.325-rc.1: api-community#518, app-community#1768, api-platform-mcp#166 preserved, mcp 1.0.86-rc.1). Only composer.json changes: controleonline/integration 1.0.98-rc.1 -> 1.0.99-rc.1 (integration rc/1.0.99-rc.1 = master v1.0.98 + cherry-pick d25d066e, migration Version20261220100000 with the 32 revised pt-BR display/routing texts of ui-ppc#55). Tag on Packagist. App side: app-community rc/1.10.287-rc.1. force_deploy: not used."
   }
 }
