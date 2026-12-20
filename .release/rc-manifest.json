@@ -1,20 +1,27 @@
 {
-  "version": "1.10.316",
+  "version": "1.10.322",
   "rc": 1,
-  "branch": "rc/1.10.316-rc.1",
-  "baseMaster": "c592ba3a53174d7efa04657aff652d01bcc43036",
-  "baseTag": "v1.10.312",
+  "branch": "rc/1.10.322-rc.1",
+  "baseMaster": "5086751130bab928939d63c7d73c194ea5eddd1c",
+  "baseTag": "v1.10.316",
   "tasks": [
-    399
+    375,
+    911
   ],
-  "taskRepository": "ControleOnline/api-platform-integration",
+  "taskRepository": "ControleOnline/api-community",
+  "taskRepositories": {
+    "375": "ControleOnline/api-platform-integration",
+    "911": "ControleOnline/api-community"
+  },
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "f8d320153e382356506660a15d1d657c5dbd172a",
-    "ControleOnline/api-platform-integration": "abef0e59a6f84a7d4897efb7213b7da54b0cc6a0",
-    "ControleOnline/api-platform-mcp": "d2a61cdb25cf4171885d517753ad4bbad9ea2ec3"
+    "ControleOnline/api-community": "14b17c3f1821e37d958cd74f1abdf0624211de40",
+    "ControleOnline/api-platform-integration": "fd18b2fe7ce3af2d6a708cf1c6b409f98a7c8f32"
+  },
+  "modules": {
+    "controleonline/integration": "1.0.97"
   },
   "validation": {
-    "rc1": "Bump controleonline/integration 1.0.95 -> 1.0.96 + controleonline/mcp 1.0.82 -> 1.0.83 sobre master 1.10.315: tools MCP mercadolivre_get_item_clips e mercadolivre_upload_item_clip (api-platform-integration#399; integration PRs #400/#401/#402 tag v1.0.96, mcp PRs #240/#241/#242 tag v1.0.83). PR dev #973: source-policy verde, baseline-checks com o mesmo conjunto de falhas pre-existentes do #969 (83 erros), nenhuma falha nova. So bump composer.json."
+    "rc1": "Liberada para produção pelo Luiz Kim em 19/12 (dono da rc/1.10.321-rc.1, que sai de staging e depois é recongelada sobre o novo master). #375: integration 1.0.97 (PUT/DELETE /notifications/push-token, GET /notifications/push-status); push confirmado em staging no aparelho do Kim em 19/12. #911 (cherry-pick de 49634fd7): manifest PWA com ícones 192x192 e maskable 512x512, par de ui-common#244 / app-community#2072 (app RC 1.10.285). Sem pacotes em versão rc."
   }
 }
