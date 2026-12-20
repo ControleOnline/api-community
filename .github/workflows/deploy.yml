@@ -409,7 +409,8 @@ jobs:
       #      relative to its own directory, so it is valid on the web host as long as it keeps
       #      the var/cache/prod depth. The job stops here if an absolute snapshot path leaks;
       #   3. upload into /.release/<dir> and /var/cache/prod.next while the live tree serves
-      #      traffic. /.release holds the release before the live one, so the upload is a delta;
+      #      traffic. /.release holds the release before the live one, so the upload is a delta
+      #      computed from sha256 manifests, never from mtimes (CON-1298);
       #   4. swap each directory and the cache by rename (milliseconds), then publish public/;
       #   5. move the old directories back to /.release for the next delta, keep one previous
       #      cache in /var/cache/prod.rollback and delete older caches.
@@ -461,10 +462,11 @@ jobs:
               if [ -d "$dir" ]; then DIRS="$DIRS $dir"; else rm -rf "${SNAP:?}/$dir"; fi
             done
 
-            # 1. Snapshot (mtimes preserved, so --only-newer keeps working).
+            # 1. Snapshot. Composer extracts packages with the archive mtimes, so a downgrade
+            # can bring older files of the same size (CON-1298): compare by checksum, never mtime.
             for dir in $DIRS public; do
               if command -v rsync >/dev/null; then
-                rsync -a --delete --exclude=.git "$dir/" "$SNAP/$dir/"
+                rsync -a --checksum --delete --exclude=.git "$dir/" "$SNAP/$dir/"
               else
                 rm -rf "${SNAP:?}/$dir"
                 cp -a "$dir" "$SNAP/$dir"
@@ -501,6 +503,25 @@ jobs:
             # makes it a real pattern: exists /.swap/src → "glob -a --exist /.swap/sr[c]".
             exists() { printf 'glob -a --exist %s[%s]' "${1%?}" "${1#"${1%?}"}"; }
 
+            # The delta never trusts mtimes (CON-1298). STATE keeps the sha256 manifest of what
+            # each web host directory holds: release.<dir> for /.release/<dir>, live.<dir> for
+            # /<dir> and live.public for /public_html. A manifest is removed before its
+            # directory is touched and written back only after success, so an interrupted run
+            # leaves "unknown", which means a clean upload. Files whose hash changed are deleted
+            # first, so the mirror (size-only compare) re-uploads them whatever their size/mtime.
+            STATE="$HOME/.cache/webhost-release/$DEPLOY_ENV.state"
+            mkdir -p "$STATE" "$LFTP_DIR/new" "$LFTP_DIR/prev"
+            manifest() { # <dir> [find exclusions...]
+              local root="$1"; shift
+              (cd "$root" && find . -path ./.git -prune -o "$@" -type f -print0 \
+                | xargs -0 -r sha256sum | LC_ALL=C sort -k2)
+            }
+            changed_paths() { # <old manifest> <new manifest>: paths, relative, whose content changed or is new
+              LC_ALL=C comm -13 <(LC_ALL=C sort "$1") <(LC_ALL=C sort "$2") | cut -c67- | sed 's#^\./##'
+            }
+            for dir in $DIRS; do manifest "$SNAP/$dir" > "$LFTP_DIR/new/$dir"; done
+            manifest "$SNAP/public" ! -path ./.htaccess ! -path './.well-known/*' > "$LFTP_DIR/new/public"
+
             # 3. Upload next to the live tree. Leftovers of an interrupted run are recovered
             # first: a directory stranded in /.swap goes back live, or back to /.release.
             {
@@ -512,10 +533,25 @@ jobs:
               done
               echo "$(exists /.swap) && rm -r -f /.swap"
               echo "$(exists /var/cache/prod.next) && rm -r -f /var/cache/prod.next"
-              echo "set cmd:fail-exit yes"
-              echo "mkdir -p -f /.release /.swap /var/cache /var/log"
+              echo "mkdir -p -f /.release /.swap /.trash /var/cache /var/log"
               for dir in $DIRS; do
-                echo "mirror --reverse --only-newer --delete --no-perms --exclude-glob .git/ $SNAP/$dir /.release/$dir"
+                base="$STATE/release.$dir"
+                if [ -f "$base" ]; then changed_paths "$base" "$LFTP_DIR/new/$dir" > "$LFTP_DIR/changed"; fi
+                if [ ! -f "$base" ] || grep -q '["\\]' "$LFTP_DIR/changed" \
+                  || [ "$(wc -l < "$LFTP_DIR/changed")" -gt 3000 ]; then
+                  # Unknown base or a large change set: start from an empty release directory.
+                  # The old one goes to /.trash, deleted by the bounded cleanup at the end.
+                  echo "Clean upload of $dir" >&2
+                  echo "$(exists "/.release/$dir") && mv /.release/$dir /.trash/$dir-$STAMP"
+                else
+                  echo "Delta upload of $dir: $(wc -l < "$LFTP_DIR/changed") changed files" >&2
+                  sed "s#.*#\"/.release/$dir/&\"#" "$LFTP_DIR/changed" | xargs -r -d '\n' -n 50 echo rm -f
+                fi
+                rm -f "$base"
+              done
+              echo "set cmd:fail-exit yes"
+              for dir in $DIRS; do
+                echo "mirror --reverse --ignore-time --delete --no-perms --exclude-glob .git/ $SNAP/$dir /.release/$dir"
               done
               echo "mirror --reverse --no-perms $SNAP/var/cache/prod /var/cache/prod.next"
             } > "$LFTP_DIR/upload.lftp"
@@ -525,6 +561,15 @@ jobs:
             # 4. Swap by rename. If a directory cannot take its place, the live one is restored.
             # If a request recreated var/cache/prod between the two renames, that cold copy
             # is moved aside and the warm one takes its place.
+            for dir in $DIRS; do
+              if [ -f "$STATE/live.$dir" ]; then mv "$STATE/live.$dir" "$LFTP_DIR/prev/$dir"; fi
+            done
+            if [ -f "$STATE/live.public" ]; then
+              changed_paths "$STATE/live.public" "$LFTP_DIR/new/public" > "$LFTP_DIR/changed"
+            else
+              cut -c67- "$LFTP_DIR/new/public" | sed 's#^\./##' > "$LFTP_DIR/changed"
+            fi
+            rm -f "$STATE/live.public"
             {
               lftp_header
               echo "put -O / $SNAP/composer.json $SNAP/composer.lock $SNAP/.env"
@@ -538,10 +583,17 @@ jobs:
               echo "mv /var/cache/prod.next /var/cache/prod || mv /var/cache/prod /var/cache/prod.race-$STAMP"
               echo "$(exists /var/cache/prod.next) && mv /var/cache/prod.next /var/cache/prod"
               echo "set cmd:fail-exit yes"
+              # public_html is live: changed files are overwritten in place (never deleted
+              # first), then the mirror adds what is missing and removes what left.
               # Its .htaccess stays: the one in this branch has ProxyPassReverse, refused by that Apache (#583).
-              echo "mirror --reverse --only-newer --delete --no-perms --exclude-glob .well-known/ --exclude-glob .htaccess $SNAP/public /public_html"
+              while IFS= read -r path; do
+                case "$path" in */*) echo "mkdir -p -f \"/public_html/${path%/*}\"" ;; esac
+                echo "put \"$SNAP/public/$path\" -o \"/public_html/$path\""
+              done < "$LFTP_DIR/changed"
+              echo "mirror --reverse --ignore-time --delete --no-perms --exclude-glob .well-known/ --exclude-glob .htaccess $SNAP/public /public_html"
             } > "$LFTP_DIR/swap.lftp"
             lftp -f "$LFTP_DIR/swap.lftp"
+            cp "$LFTP_DIR/new/public" "$STATE/live.public"
 
             # Every release directory must have left /.release and the warm container must be live.
             {
@@ -564,6 +616,11 @@ jobs:
               exit 1
             fi
             echo "Web host swapped: $SHA → $FTP_HOST (warm cache $CONTAINER_DIR)"
+            # The new release is live; the previous live tree becomes the next delta base.
+            for dir in $DIRS; do
+              cp "$LFTP_DIR/new/$dir" "$STATE/live.$dir"
+              if [ -f "$LFTP_DIR/prev/$dir" ]; then cp "$LFTP_DIR/prev/$dir" "$STATE/release.$dir"; fi
+            done
 
             # 5. Recycle the old directories as the next delta base and keep a single previous
             # cache. Deleting old caches over FTP is slow; it is bounded and resumes next deploy.
@@ -578,6 +635,7 @@ jobs:
               for pattern in 'prod.old-*' 'prod.race-*' '*.stale.*'; do
                 echo "glob -a --exist /var/cache/$pattern && glob -a rm -r -f /var/cache/$pattern"
               done
+              echo "glob -a --exist /.trash/* && glob -a rm -r -f /.trash/*"
               # lftp exits with the status of its last command: only a timeout reports failure.
               echo "echo Old caches removed"
             } > "$LFTP_DIR/cleanup.lftp"
