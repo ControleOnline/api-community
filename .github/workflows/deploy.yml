@@ -41,6 +41,7 @@ jobs:
       bootstrap: ${{ steps.set.outputs.bootstrap }}
       github_environment: ${{ steps.set.outputs.github_environment }}
       operation: ${{ steps.set.outputs.operation }}
+      health_url: ${{ steps.set.outputs.health_url }}
     steps:
       - name: Map branch → environment config
         id: set
@@ -62,18 +63,22 @@ jobs:
               REMOTE_PATH=/var/www/api-community-dev
               MESSENGER_DOMAIN=dd.controleonline.com
               AUTH_MODE=password; BOOTSTRAP=true; GH_ENV=dev
+              # dd.controleonline.com has no public DNS: the dev web host URL comes from a repo variable.
+              HEALTH_URL="${{ vars.DEV_HEALTH_URL }}"
               ;;
             staging)
               ENV=staging; BRANCH=staging
               REMOTE_PATH=/var/www/api-community
               MESSENGER_DOMAIN=s.controleonline.com
               AUTH_MODE=password; BOOTSTRAP=false; GH_ENV=staging
+              HEALTH_URL=https://s.controleonline.com/health
               ;;
             master)
               ENV=master; BRANCH=master
               REMOTE_PATH='~/sistemas/controleonline/api'
               MESSENGER_DOMAIN=api.controleonline.com
               AUTH_MODE=key; BOOTSTRAP=false; GH_ENV=production
+              HEALTH_URL=""
               ;;
             *)
               echo "Unsupported target: $REF (expected dev|staging|master)"
@@ -89,6 +94,7 @@ jobs:
             echo "bootstrap=$BOOTSTRAP"
             echo "github_environment=$GH_ENV"
             echo "operation=$OPERATION"
+            echo "health_url=$HEALTH_URL"
           } >> "$GITHUB_OUTPUT"
           echo "Configured: env=$ENV branch=$BRANCH path=$REMOTE_PATH auth=$AUTH_MODE operation=$OPERATION"
 
@@ -98,6 +104,13 @@ jobs:
     needs: configure
     runs-on: ubuntu-latest
     environment: ${{ needs.configure.outputs.github_environment }}
+    # dev and staging share the web hosting provider: one deploy at a time for both (#921).
+    # The workflow-level group already keeps at most one run per environment, so this
+    # group never holds more than one pending job and GitHub never drops a queued deploy.
+    # cancel-in-progress stays false: a cancelled run must never stop an upload or a swap.
+    concurrency:
+      group: deploy-host-${{ needs.configure.outputs.env == 'master' && 'production' || 'shared-web-host' }}
+      cancel-in-progress: false
     steps:
       - uses: actions/checkout@v5
 
@@ -389,11 +402,20 @@ jobs:
           APPEARANCE_SOURCE_SHA: ${{ github.sha }}
 
       # Staging and dev APIs are served by shared web hosts reachable only over FTP; the
-      # application server above keeps the cron and the websocket. It mirrors the deployed
-      # tree (changed files only) to the web host, then renames var/cache/prod so the next
-      # request rebuilds the Symfony cache. bin/cleanup-stale-cache.sh, scheduled daily on
-      # the web host, removes the renamed caches. Skipped while the FTP secrets are unset.
-      - name: Mirror to web host over FTP
+      # application server above keeps the cron and the websocket. Publishing must not take
+      # the API down (#921), so nothing is written over the live tree:
+      #   1. snapshot the deployed tree on the application server;
+      #   2. warm the Symfony prod cache in that snapshot. The compiled container uses paths
+      #      relative to its own directory, so it is valid on the web host as long as it keeps
+      #      the var/cache/prod depth. The job stops here if an absolute snapshot path leaks;
+      #   3. upload into /.release/<dir> and /var/cache/prod.next while the live tree serves
+      #      traffic. /.release holds the release before the live one, so the upload is a delta;
+      #   4. swap each directory and the cache by rename (milliseconds), then publish public/;
+      #   5. move the old directories back to /.release for the next delta, keep one previous
+      #      cache in /var/cache/prod.rollback and delete older caches.
+      # Rollback by hand: rename /<dir> <-> /.release/<dir> and /var/cache/prod <-> prod.rollback.
+      # Skipped while the FTP secrets are unset.
+      - name: Publish to web host over FTP (release dirs + rename swap)
         if: needs.configure.outputs.env != 'master' && needs.configure.outputs.operation == 'deploy'
         uses: appleboy/ssh-action@v1.2.0
         with:
@@ -401,44 +423,200 @@ jobs:
           username: ${{ needs.configure.outputs.env == 'dev' && secrets.DEV_USER || secrets.STAGING_USER }}
           password: ${{ needs.configure.outputs.env == 'dev' && secrets.DEV_PASS || secrets.STAGING_PASS }}
           port: 22
-          command_timeout: 60m
-          envs: REMOTE_PATH,FTP_HOST,FTP_USER,LFTP_PASSWORD
+          # The first run uploads the whole vendor/ into /.release; later runs upload deltas.
+          command_timeout: 120m
+          envs: REMOTE_PATH,DEPLOY_ENV,FTP_HOST,FTP_USER,LFTP_PASSWORD
           script: |
             set -eu
             if [ -z "${FTP_HOST}" ] || [ -z "${FTP_USER}" ] || [ -z "${LFTP_PASSWORD}" ]; then
               echo "Web host FTP secrets not set; mirror skipped"
               exit 0
             fi
+            export PATH="$HOME/bin:/usr/local/bin:/usr/bin:/bin:$PATH"
             command -v lftp >/dev/null || { echo "lftp is required on the application server" >&2; exit 1; }
             cd "$REMOTE_PATH"
             SHA="$(git rev-parse --short HEAD)"
-            # The web host keeps its own logs/, tmp/, .ssh/ and mail files: mirror only the
-            # application directories (with --delete inside them) and the root files.
-            # Its .htaccess stays: the one in this branch has ProxyPassReverse, refused by that Apache (#583).
-            {
+            STAMP="$SHA-$(date -u +%Y%m%d%H%M%S)"
+            SNAP="$HOME/.cache/webhost-release/$DEPLOY_ENV"
+            LFTP_DIR="$(mktemp -d)"
+            trap 'rm -rf "$LFTP_DIR"' EXIT
+
+            PHP_BIN=""
+            for candidate in "$(type -P ea-php85 || true)" "$(type -P php8.5 || true)" \
+              /opt/cpanel/ea-php85/root/usr/bin/php /opt/alt/php85/usr/bin/php \
+              /usr/local/bin/php85 "$(type -P php || true)"; do
+              if [ -n "$candidate" ] && [ -x "$candidate" ] \
+                && [ "$("$candidate" -r 'echo PHP_MAJOR_VERSION.".".PHP_MINOR_VERSION;' 2>/dev/null)" = "8.5" ]; then
+                PHP_BIN="$candidate"
+                break
+              fi
+            done
+            [ -n "$PHP_BIN" ] || { echo "PHP 8.5 CLI is required to warm the web host cache" >&2; exit 1; }
+
+            # The web host keeps its own logs/, tmp/, .ssh/ and mail files: publish only the
+            # application directories, public/ and the root files.
+            DIRS=""
+            mkdir -p "$SNAP"
+            for dir in bin config migrations src templates translations vendor; do
+              if [ -d "$dir" ]; then DIRS="$DIRS $dir"; else rm -rf "${SNAP:?}/$dir"; fi
+            done
+
+            # 1. Snapshot (mtimes preserved, so --only-newer keeps working).
+            for dir in $DIRS public; do
+              if command -v rsync >/dev/null; then
+                rsync -a --delete --exclude=.git "$dir/" "$SNAP/$dir/"
+              else
+                rm -rf "${SNAP:?}/$dir"
+                cp -a "$dir" "$SNAP/$dir"
+              fi
+            done
+            cp -p composer.json composer.lock .env "$SNAP/"
+            if [ -f .env.local ]; then cp -p .env.local "$SNAP/"; else rm -f "$SNAP/.env.local"; fi
+
+            # 2. Warm the cache before anything reaches the web host.
+            rm -rf "${SNAP:?}/var"
+            (cd "$SNAP" && "$PHP_BIN" bin/console cache:warmup --env=prod --no-debug)
+            CONTAINER_DIR="$(cd "$SNAP/var/cache/prod" && ls -d Container*/ 2>/dev/null | head -n 1 | tr -d /)"
+            if [ ! -f "$SNAP/var/cache/prod/App_KernelProdContainer.php" ] || [ -z "$CONTAINER_DIR" ]; then
+              echo "cache:warmup did not produce the prod container; web host left untouched" >&2
+              exit 1
+            fi
+            SNAP_JSON="$(printf '%s' "$SNAP" | sed 's#/#\\/#g')"
+            LEAKS="$(grep -rlF -e "$SNAP" -e "$SNAP_JSON" "$SNAP/var/cache/prod" || true)"
+            if [ -n "$LEAKS" ]; then
+              echo "Warmed cache embeds the application server path; it would break on the web host:" >&2
+              printf '%s\n' "$LEAKS" | head -n 20 >&2
+              echo "Web host left untouched" >&2
+              exit 1
+            fi
+            echo "Cache warmed: $CONTAINER_DIR ($(find "$SNAP/var/cache/prod" -type f | wc -l) files)"
+
+            lftp_header() {
               echo "set ftp:ssl-allow yes; set ssl:verify-certificate no"
               echo "set net:max-retries 3; set net:timeout 30; set cmd:fail-exit yes"
               echo "set mirror:parallel-transfer-count 8"
               echo "open --env-password -u $FTP_USER $FTP_HOST"
-              for dir in bin config migrations src templates translations vendor; do
-                [ -d "$dir" ] && echo "mirror --reverse --only-newer --delete --no-perms --exclude-glob .git/ $dir /$dir"
-              done
-              echo "mirror --reverse --only-newer --delete --no-perms --exclude-glob .well-known/ --exclude-glob .htaccess public /public_html"
-              echo "put -O / composer.json composer.lock .env"
-              [ -f .env.local ] && echo "put -O / .env.local"
-              echo "mkdir -p -f /var/cache /var/log"
-              # First load: there is no cache to invalidate yet.
+            }
+            # "glob --exist" is always true for a literal path; a one-character bracket
+            # makes it a real pattern: exists /.swap/src → "glob -a --exist /.swap/sr[c]".
+            exists() { printf 'glob -a --exist %s[%s]' "${1%?}" "${1#"${1%?}"}"; }
+
+            # 3. Upload next to the live tree. Leftovers of an interrupted run are recovered
+            # first: a directory stranded in /.swap goes back live, or back to /.release.
+            {
+              lftp_header
               echo "set cmd:fail-exit no"
-              echo "mv /var/cache/prod /var/cache/prod.old-$SHA || echo no Symfony cache to invalidate"
-            } > /tmp/ftp-mirror-$$.lftp
-            lftp -f /tmp/ftp-mirror-$$.lftp
-            rm -f /tmp/ftp-mirror-$$.lftp
-            echo "Web host mirrored: $SHA → $FTP_HOST (Symfony cache invalidated)"
+              for dir in $DIRS; do
+                echo "$(exists "/.swap/$dir") && mv /.swap/$dir /$dir"
+                echo "$(exists "/.swap/$dir") && mv /.swap/$dir /.release/$dir"
+              done
+              echo "$(exists /.swap) && rm -r -f /.swap"
+              echo "$(exists /var/cache/prod.next) && rm -r -f /var/cache/prod.next"
+              echo "set cmd:fail-exit yes"
+              echo "mkdir -p -f /.release /.swap /var/cache /var/log"
+              for dir in $DIRS; do
+                echo "mirror --reverse --only-newer --delete --no-perms --exclude-glob .git/ $SNAP/$dir /.release/$dir"
+              done
+              echo "mirror --reverse --no-perms $SNAP/var/cache/prod /var/cache/prod.next"
+            } > "$LFTP_DIR/upload.lftp"
+            echo "Uploading release $SHA to /.release and /var/cache/prod.next"
+            lftp -f "$LFTP_DIR/upload.lftp"
+
+            # 4. Swap by rename. If a directory cannot take its place, the live one is restored.
+            # If a request recreated var/cache/prod between the two renames, that cold copy
+            # is moved aside and the warm one takes its place.
+            {
+              lftp_header
+              echo "put -O / $SNAP/composer.json $SNAP/composer.lock $SNAP/.env"
+              [ -f "$SNAP/.env.local" ] && echo "put -O / $SNAP/.env.local"
+              echo "set cmd:fail-exit no"
+              for dir in $DIRS; do
+                echo "mv /$dir /.swap/$dir"
+                echo "mv /.release/$dir /$dir || mv /.swap/$dir /$dir"
+              done
+              echo "mv /var/cache/prod /var/cache/prod.old-$STAMP"
+              echo "mv /var/cache/prod.next /var/cache/prod || mv /var/cache/prod /var/cache/prod.race-$STAMP"
+              echo "$(exists /var/cache/prod.next) && mv /var/cache/prod.next /var/cache/prod"
+              echo "set cmd:fail-exit yes"
+              # Its .htaccess stays: the one in this branch has ProxyPassReverse, refused by that Apache (#583).
+              echo "mirror --reverse --only-newer --delete --no-perms --exclude-glob .well-known/ --exclude-glob .htaccess $SNAP/public /public_html"
+            } > "$LFTP_DIR/swap.lftp"
+            lftp -f "$LFTP_DIR/swap.lftp"
+
+            # Every release directory must have left /.release and the warm container must be live.
+            {
+              lftp_header
+              echo "cls -1 /.release/"
+              echo "echo ---cache---"
+              echo "cls -1 /var/cache/prod/"
+            } > "$LFTP_DIR/verify.lftp"
+            LISTING="$(lftp -f "$LFTP_DIR/verify.lftp" || true)"
+            NOT_SWAPPED=""
+            for dir in $DIRS; do
+              printf '%s\n' "$LISTING" | awk '/^---cache---$/ { exit } { print }' | grep -Eq "(^|/)$dir/?$" && NOT_SWAPPED="$NOT_SWAPPED $dir"
+            done
+            if [ -n "$NOT_SWAPPED" ]; then
+              echo "Swap incomplete, still in /.release:$NOT_SWAPPED" >&2
+              exit 1
+            fi
+            if ! printf '%s\n' "$LISTING" | awk 'seen { print } /^---cache---$/ { seen = 1 }' | grep -Eq "(^|/)$CONTAINER_DIR/?$"; then
+              echo "Warm cache $CONTAINER_DIR is not live in /var/cache/prod" >&2
+              exit 1
+            fi
+            echo "Web host swapped: $SHA → $FTP_HOST (warm cache $CONTAINER_DIR)"
+
+            # 5. Recycle the old directories as the next delta base and keep a single previous
+            # cache. Deleting old caches over FTP is slow; it is bounded and resumes next deploy.
+            {
+              lftp_header
+              echo "set cmd:fail-exit no"
+              for dir in $DIRS; do
+                echo "mv /.swap/$dir /.release/$dir"
+              done
+              echo "$(exists /var/cache/prod.rollback) && mv /var/cache/prod.rollback /var/cache/prod.old-rollback-$STAMP"
+              echo "mv /var/cache/prod.old-$STAMP /var/cache/prod.rollback"
+              for pattern in 'prod.old-*' 'prod.race-*' '*.stale.*'; do
+                echo "glob -a --exist /var/cache/$pattern && glob -a rm -r -f /var/cache/$pattern"
+              done
+              # lftp exits with the status of its last command: only a timeout reports failure.
+              echo "echo Old caches removed"
+            } > "$LFTP_DIR/cleanup.lftp"
+            timeout 15m lftp -f "$LFTP_DIR/cleanup.lftp" || echo "Old cache cleanup incomplete; it resumes on the next deploy"
+            rm -rf "${SNAP:?}/var"
         env:
           REMOTE_PATH: ${{ needs.configure.outputs.remote_path }}
+          DEPLOY_ENV: ${{ needs.configure.outputs.env }}
           FTP_HOST: ${{ needs.configure.outputs.env == 'dev' && secrets.DEV_FTP_HOST || secrets.STAGING_FTP_HOST }}
           FTP_USER: ${{ needs.configure.outputs.env == 'dev' && secrets.DEV_FTP_USER || secrets.STAGING_FTP_USER }}
           LFTP_PASSWORD: ${{ needs.configure.outputs.env == 'dev' && secrets.DEV_FTP_PASS || secrets.STAGING_FTP_PASS }}
+
+      # The deploy is red when it leaves the API down (#921): /health must answer 200 within
+      # 10 s three times in a row before the deadline.
+      - name: Health check after publish
+        if: needs.configure.outputs.env != 'master' && needs.configure.outputs.operation == 'deploy'
+        env:
+          HEALTH_URL: ${{ needs.configure.outputs.health_url }}
+        run: |
+          set -u
+          if [ -z "$HEALTH_URL" ]; then
+            echo "::warning::No health URL for this environment (repository variable DEV_HEALTH_URL for dev); health check skipped"
+            exit 0
+          fi
+          deadline=$((SECONDS + 300))
+          streak=0
+          while [ "$SECONDS" -lt "$deadline" ]; do
+            result="$(curl -s -o /dev/null -w '%{http_code} %{time_total}' --max-time 10 "$HEALTH_URL" || true)"
+            echo "$(date -u +%H:%M:%S) $HEALTH_URL → ${result:-no response}"
+            if [ "${result%% *}" = "200" ]; then
+              streak=$((streak + 1))
+              [ "$streak" -ge 3 ] && { echo "Health check passed"; exit 0; }
+            else
+              streak=0
+            fi
+            sleep 5
+          done
+          echo "::error::$HEALTH_URL did not answer 200 three times in a row within 5 minutes"
+          exit 1
 
   # ─── Step 3: tests ─────────────────────────────────────────────────────────
   tests:
