@@ -1,29 +1,26 @@
 {
-  "version": "1.10.324",
+  "version": "1.10.326",
   "rc": 1,
-  "branch": "rc/1.10.324-rc.1",
-  "baseMaster": "afe46bfdb72ba71a9730ade0b84d63ea6c5578da",
-  "baseTag": "v1.10.322",
+  "branch": "rc/1.10.326-rc.1",
+  "baseMaster": "139927bc5b9ef6ea34887184885524f63313a863",
+  "baseStaging": "103ead08abfb35163a90039f048810e71f7a33bb",
+  "baseTag": "v1.10.324",
   "tasks": [
-    535,
-    1209
+    55
   ],
-  "taskRepository": "ControleOnline/api-community",
-  "taskRepositories": {
-    "535": "ControleOnline/api-platform-multi-tenancy",
-    "1209": "ControleOnline/app-community"
-  },
+  "taskRepository": "ControleOnline/ui-ppc",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "afe46bfdb72ba71a9730ade0b84d63ea6c5578da",
-    "ControleOnline/api-platform-multi-tenancy": "06ef11d108f9d09d51db9360d580fc9323ac8313",
-    "ControleOnline/api-platform-integration": "2ba048d26c687e2ad99555e1f35bca6a4a987f03"
+    "ControleOnline/api-community": "7b8005f76ce3db9577910969eb13c6a036265b82",
+    "ControleOnline/api-platform-integration": "13eb049ea8c955ff6d40879bba61f351633db85c",
+    "ControleOnline/api-platform-mcp": "ba7a54b0a810eed54e0b5cb8e99b822bcd01565f"
   },
   "modules": {
-    "controleonline/multi-tenancy": "1.0.13-rc.1",
-    "controleonline/integration": "1.0.98-rc.1"
+    "controleonline/integration": "1.0.99-rc.1",
+    "controleonline/mcp": "1.0.86-rc.1"
   },
+  "preserves": "rc/1.10.325-rc.1",
   "validation": {
-    "rc1": "Composta sobre master 1.10.322 preservando a homologação vigente (rc/1.10.323-rc.1, #535: multi-tenancy 1.0.13-rc.1, mesmo pin) e somando app-community#1209: integration 1.0.97 -> 1.0.98-rc.1 (rc/1.0.98-rc.1 = master v1.0.97 + cherry-pick de 552a2fae + manifesto; Amazon OAuth state preso ao tenant autenticado, app_domain divergente -> 400). QA e Security aceitos nas duas tasks. Só bump composer.json."
+    "rc1": "On top of staging (rc/1.10.325-rc.1: api-community#518, app-community#1768, api-platform-mcp#166 preserved, mcp 1.0.86-rc.1). Only composer.json changes: controleonline/integration 1.0.98-rc.1 -> 1.0.99-rc.1 (integration rc/1.0.99-rc.1 = master v1.0.98 + cherry-pick d25d066e, migration Version20261220100000 with the 32 revised pt-BR display/routing texts of ui-ppc#55). Tag on Packagist. App side: app-community rc/1.10.287-rc.1. force_deploy: not used."
   }
 }
