@@ -1,26 +1,26 @@
 {
-  "version": "1.10.327",
+  "version": "1.10.328",
   "rc": 1,
-  "branch": "rc/1.10.327-rc.1",
+  "branch": "rc/1.10.328-rc.1",
   "baseMaster": "68fc199de496a8497e1db4644ae5fde516a31fb8",
-  "baseStaging": "875cd5e347effcf7f941c2b642523cbbcdf28560",
+  "baseStaging": "4a9fcca73ba34a647c8cc808507c27b028e481ea",
   "baseTag": "v1.10.326",
   "tasks": [
-    57
+    420
   ],
-  "taskRepository": "ControleOnline/ui-products",
+  "taskRepository": "ControleOnline/api-platform-integration",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "a5ecde3821e2bfdfb5cd9910c179b4e7e63783c8",
-    "ControleOnline/api-platform-integration": "21e42035114fb57d32453d70a656ba8c9c0b8d8a",
+    "ControleOnline/api-community": "b46a196d1027af1333503ba47700367a3e5483ba",
+    "ControleOnline/api-platform-integration": "b59f42456afaddad48f05e05153f73a264f965d0",
     "ControleOnline/api-platform-mcp": "ba7a54b0a810eed54e0b5cb8e99b822bcd01565f"
   },
   "modules": {
-    "controleonline/integration": "1.0.100-rc.1",
+    "controleonline/integration": "1.0.101-rc.1",
     "controleonline/mcp": "1.0.86-rc.1"
   },
-  "preserves": "rc/1.10.326-rc.1",
+  "preserves": "rc/1.10.327-rc.1 (staging: ui-products#57, not yet in master)",
   "validation": {
-    "rc1": "On top of staging (rc/1.10.326-rc.1, ui-ppc#55, preserved). Only composer.json changes: controleonline/integration 1.0.99-rc.1 -> 1.0.100-rc.1 (integration rc/1.0.100-rc.1 = master v1.0.99 + cherry-pick 6d78e02, migration Version20261220200000 with the pt-BR texts of the ui-products#57 automatic pricing screen). Tag on Packagist. App side: app-community RC pinning @controleonline/ui-products 1.0.56. force_deploy: not used."
+    "rc1": "On top of staging (rc/1.10.327-rc.1, ui-products#57, preserved). Only composer.json changes: controleonline/integration 1.0.100-rc.1 -> 1.0.101-rc.1 (integration rc/1.0.101-rc.1 = rc/1.0.100-rc.1 + cherry-pick 882b2d4, #420 ticket push to one app per phone; CI lint-and-unit green, PR #424). Tag on Packagist. Client side: ui-common 1.2.167 + app-community rc/1.10.292-rc.1 in staging. force_deploy: not used."
   }
 }
