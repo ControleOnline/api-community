@@ -1,14 +1,14 @@
 {
   "version": "1.10.330",
-  "rc": 12,
-  "branch": "rc/1.10.330-rc.12",
+  "rc": 13,
+  "branch": "rc/1.10.330-rc.13",
   "baseMaster": "68fc199de496a8497e1db4644ae5fde516a31fb8",
-  "baseStaging": "4b5278dcf9361ac6becd3c92f0f64d6dae0f29a1",
+  "baseStaging": "bf38bf889f88d7aae92693198ae72539993403f8",
   "baseTag": "v1.10.326",
   "tasks": [
-    59
+    2164
   ],
-  "taskRepository": "ControleOnline/ui-logistic",
+  "taskRepository": "ControleOnline/app-community",
   "frozen": true,
   "repositories": {
     "ControleOnline/api-community": "4b5278dcf9361ac6becd3c92f0f64d6dae0f29a1",
@@ -16,16 +16,18 @@
     "ControleOnline/api-platform-mcp": "46bcf86e01cfeb2444ea0ce81f47429413100a84",
     "ControleOnline/api-platform-products": "301a87def8e0a093ee3748042f56611849bfac60",
     "ControleOnline/api-platform-financial": "fd828a64d7776269213493dc6c7fb1fedce2b8ea",
-    "ControleOnline/api-platform-orders": "1b4ecb6c3987f912fe82f808bd8ae50ff18e22ef"
+    "ControleOnline/api-platform-orders": "1b4ecb6c3987f912fe82f808bd8ae50ff18e22ef",
+    "ControleOnline/api-platform-common": "9d165565dc9148e0f34be49e9f5cb5c2d0fb05df"
   },
   "modules": {
     "controleonline/integration": "1.0.103-rc.11",
     "controleonline/mcp": "1.0.87-rc.7",
     "controleonline/products": "1.0.18-rc.3",
     "controleonline/financial": "1.0.12-rc.1",
-    "controleonline/orders": "1.0.18-rc.1"
+    "controleonline/orders": "1.0.18-rc.1",
+    "controleonline/common": "1.0.42-rc.1"
   },
-  "preserves": "rc/1.10.330-rc.11 (staging: tasks 72,75,406,407,413,428,429,430,431, api-platform-products#75, api-platform-financial#46, app-community#1208)",
+  "preserves": "rc/1.10.330-rc.12 (staging: tasks 59,72,75,406,407,413,428,429,430,431)",
   "validation": {
     "rc4": "Sobre o staging (rc/1.10.330-rc.3 preservada). Só composer.json: controleonline/integration 1.0.103-rc.3 -> 1.0.103-rc.4, controleonline/mcp 1.0.87-rc.2 -> 1.0.87-rc.3 e controleonline/products 1.0.17 -> 1.0.18-rc.1 (concorrência do Mercado Livre: price_to_win, relatório de anúncios perdendo, tools MCP e política do preço mínimo; api-platform-integration#413, api-platform-products#72, ui-products#55; PRs api-platform-integration#446, api-platform-mcp#257, api-platform-products#74). force_deploy: não usado.",
     "rc5": "Sobre o staging (rc/1.10.330-rc.4 preservada). Só composer.json: controleonline/financial 1.0.11 -> 1.0.12-rc.1 (caixa, contas e resumos ignoram lançamentos com meta.cash_effect=false, condição para a api-platform-integration#407 ir a produção; api-platform-financial#46, PRs #47 e #48). force_deploy: não usado.",
@@ -34,7 +36,8 @@
     "rc9": "Sobre o staging (rc/1.10.330-rc.8 preservada). Só composer.json: controleonline/integration 1.0.103-rc.7 -> 1.0.103-rc.8 e controleonline/mcp 1.0.87-rc.5 -> 1.0.87-rc.6. A integration rc.8 = staging (rc.7) + cherry-pick -x da task #430 (Product Ads do Mercado Livre: anunciante, campanhas, anúncios, gasto/ROAS, pausar/ativar, orçamento com antes/depois; PR api-platform-integration#452); o mcp rc.6 = staging (rc.5) + tools de Product Ads (PR api-platform-mcp#262). lint-and-unit verde. force_deploy: não usado. A PR #1004 (rc.6) continua aberta, não foi tocada. O gate limita o manifesto a 5 tasks: `tasks` traz as desta cadeia (428, 429, 430) e `preservedTasks` as já presentes no staging.",
     "rc10": "Sobre o staging (rc/1.10.330-rc.9 preservada). Só composer.json: controleonline/integration 1.0.103-rc.8 -> 1.0.103-rc.10 e controleonline/mcp 1.0.87-rc.6 -> 1.0.87-rc.7. A integration rc.10 = staging (rc.8) + cherry-pick -x da task #431 (Full do Mercado Livre: estoque, operações, reposição, relatório, idade estimada, custo com tarifas informadas, sync manual com antes/depois; PR api-platform-integration#456, rc.9) + correção do fuso da janela de operações (PR #459, rc.10; a suíte completa do api-community pegou a falha da rc.9); o mcp rc.7 = staging (rc.6) + tools do Full (PR api-platform-mcp#264). lint-and-unit verde. force_deploy: não usado. A PR #1004 (rc.6) continua aberta, não foi tocada. O gate limita o manifesto a 5 tasks: `tasks` traz as desta cadeia (428, 429, 430, 431) e `preservedTasks` as já presentes no staging.",
     "rc11": "Sobre o staging (rc/1.10.330-rc.10 preservada). So composer.json: controleonline/products 1.0.18-rc.2 -> 1.0.18-rc.3 (Avise-me quando chegar usa a tabela integration + Messenger, sem tabela propria; remove product_stock_alert via migration Version20261222140000; api-platform-products#75, PRs #79/#80). force_deploy: nao usado. A PR #1004 (rc.6) continua aberta, nao foi tocada. Gate de 5 tasks: tasks mantem 428-431 e preservedTasks as ja presentes no staging (incl. 72 e 75).",
-    "rc12": "Sobre o staging (rc/1.10.330-rc.11 preservada). Só composer.json: controleonline/integration 1.0.103-rc.10 -> 1.0.103-rc.11 (API unificada de envios para fulfillment, ControleOnline/ui-logistic#59; PR api-platform-integration#461, RC #462). A integration rc.11 = staging (rc.10) + cherry-pick -x apenas da task. force_deploy: não usado. A PR #1004 não foi tocada. O gate limita o manifesto a 5 tasks: `tasks` traz a desta RC (59) e `preservedTasks` as já presentes no staging."
+    "rc12": "Sobre o staging (rc/1.10.330-rc.11 preservada). Só composer.json: controleonline/integration 1.0.103-rc.10 -> 1.0.103-rc.11 (API unificada de envios para fulfillment, ControleOnline/ui-logistic#59; PR api-platform-integration#461, RC #462). A integration rc.11 = staging (rc.10) + cherry-pick -x apenas da task. force_deploy: não usado. A PR #1004 não foi tocada. O gate limita o manifesto a 5 tasks: `tasks` traz a desta RC (59) e `preservedTasks` as já presentes no staging.",
+    "rc13": "Sobre o staging (rc/1.10.330-rc.12 preservada). Só composer.json: controleonline/common 1.0.40 -> 1.0.42-rc.1 (POST /print/raw: ESC/POS pronto entra no spool existente, sem tabela nova, e o tablet responsável é avisado por WebSocket; app-community#2164, PR api-platform-common#181, RC #182). A common rc = staging (1.0.41-rc.1) + cherry-pick -x apenas da task. PrintServiceRawTest 6/6. force_deploy: não usado. O gate limita o manifesto a 5 tasks: tasks traz a desta RC (2164) e preservedTasks as já presentes no staging."
   },
   "extraTasks": [
     "ControleOnline/api-platform-financial#46",
@@ -42,6 +45,7 @@
     "ControleOnline/app-community#1208"
   ],
   "preservedTasks": [
+    59,
     72,
     75,
     406,
