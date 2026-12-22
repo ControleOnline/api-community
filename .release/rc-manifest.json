@@ -1,15 +1,16 @@
 {
   "version": "1.10.330",
-  "rc": 5,
-  "branch": "rc/1.10.330-rc.5",
+  "rc": 7,
+  "branch": "rc/1.10.330-rc.7",
   "baseMaster": "68fc199de496a8497e1db4644ae5fde516a31fb8",
-  "baseStaging": "c44d00756958573383eec344c69e03ef485776ca",
+  "baseStaging": "9bfcd42d6cb59e20184fef5402dbdf957a8a2452",
   "baseTag": "v1.10.326",
   "tasks": [
     72,
     406,
     407,
-    413
+    413,
+    75
   ],
   "taskRepository": "ControleOnline/api-platform-integration",
   "frozen": true,
@@ -17,21 +18,25 @@
     "ControleOnline/api-community": "c44d00756958573383eec344c69e03ef485776ca",
     "ControleOnline/api-platform-integration": "d45fc22c127e9dd8ab014b348644a203479d36c0",
     "ControleOnline/api-platform-mcp": "8223a30cf6e886d70a8a0095bb00ffd23e7432ec",
-    "ControleOnline/api-platform-products": "d610a091a37b0950b7586a67de39e94ff806335f",
-    "ControleOnline/api-platform-financial": "fd828a64d7776269213493dc6c7fb1fedce2b8ea"
+    "ControleOnline/api-platform-products": "c10f0853d373645856dbdc1a94e7f5963a8cc8ee",
+    "ControleOnline/api-platform-financial": "fd828a64d7776269213493dc6c7fb1fedce2b8ea",
+    "ControleOnline/api-platform-orders": "1b4ecb6c3987f912fe82f808bd8ae50ff18e22ef"
   },
   "modules": {
     "controleonline/integration": "1.0.103-rc.4",
     "controleonline/mcp": "1.0.87-rc.3",
-    "controleonline/products": "1.0.18-rc.1",
-    "controleonline/financial": "1.0.12-rc.1"
+    "controleonline/products": "1.0.18-rc.2",
+    "controleonline/financial": "1.0.12-rc.1",
+    "controleonline/orders": "1.0.18-rc.1"
   },
-  "preserves": "rc/1.10.330-rc.4 (staging: api-platform-integration#406, #407, #413, api-platform-products#72)",
+  "preserves": "rc/1.10.330-rc.5 (staging: tasks 72,406,407,413)",
   "validation": {
     "rc4": "Sobre o staging (rc/1.10.330-rc.3 preservada). Só composer.json: controleonline/integration 1.0.103-rc.3 -> 1.0.103-rc.4, controleonline/mcp 1.0.87-rc.2 -> 1.0.87-rc.3 e controleonline/products 1.0.17 -> 1.0.18-rc.1 (concorrência do Mercado Livre: price_to_win, relatório de anúncios perdendo, tools MCP e política do preço mínimo; api-platform-integration#413, api-platform-products#72, ui-products#55; PRs api-platform-integration#446, api-platform-mcp#257, api-platform-products#74). force_deploy: não usado.",
-    "rc5": "Sobre o staging (rc/1.10.330-rc.4 preservada). Só composer.json: controleonline/financial 1.0.11 -> 1.0.12-rc.1 (caixa, contas e resumos ignoram lançamentos com meta.cash_effect=false, condição para a api-platform-integration#407 ir a produção; api-platform-financial#46, PRs #47 e #48). force_deploy: não usado."
+    "rc5": "Sobre o staging (rc/1.10.330-rc.4 preservada). Só composer.json: controleonline/financial 1.0.11 -> 1.0.12-rc.1 (caixa, contas e resumos ignoram lançamentos com meta.cash_effect=false, condição para a api-platform-integration#407 ir a produção; api-platform-financial#46, PRs #47 e #48). force_deploy: não usado.",
+    "rc7": "Sobre o staging (rc/1.10.330-rc.5 preservada). Só composer.json: controleonline/products 1.0.18-rc.1 -> 1.0.18-rc.2 e controleonline/orders 1.0.17 -> 1.0.18-rc.1 (regras de estoque da vitrine/cardápio: usar, vender e exibir sem estoque com exceção por produto, saldo vendável sem ML Full, Avise-me quando chegar; api-platform-products#75, PRs api-platform-products#76/#77 e api-platform-orders#75/#76). Migração Version20261222120000 do products. force_deploy: não usado."
   },
   "extraTasks": [
-    "ControleOnline/api-platform-financial#46"
+    "ControleOnline/api-platform-financial#46",
+    "ControleOnline/api-platform-products#75"
   ]
 }
