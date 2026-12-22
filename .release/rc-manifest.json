@@ -1,27 +1,26 @@
 {
-  "version": "1.10.328",
-  "rc": 2,
-  "branch": "rc/1.10.328-rc.2",
+  "version": "1.10.329",
+  "rc": 1,
+  "branch": "rc/1.10.329-rc.1",
   "baseMaster": "68fc199de496a8497e1db4644ae5fde516a31fb8",
-  "baseStaging": "4a9fcca73ba34a647c8cc808507c27b028e481ea",
+  "baseStaging": "388e156e67ce5e1755372d28a20af3782b010747",
   "baseTag": "v1.10.326",
   "tasks": [
-    420
+    427
   ],
   "taskRepository": "ControleOnline/api-platform-integration",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "352063cb4ab8e2b1de3ce80bad8299dea7b2076d",
-    "ControleOnline/api-platform-integration": "5f338bb412cd97ccc991ae15ff690d0d74847ebe",
-    "ControleOnline/api-platform-mcp": "ba7a54b0a810eed54e0b5cb8e99b822bcd01565f"
+    "ControleOnline/api-community": "388e156e67ce5e1755372d28a20af3782b010747",
+    "ControleOnline/api-platform-integration": "2e4489df0eecf166f983f4366c93cd72b10f7b42",
+    "ControleOnline/api-platform-mcp": "d95b3b0cf10f57a256597d39e039310a4bf6a5e3"
   },
   "modules": {
-    "controleonline/integration": "1.0.101-rc.2",
-    "controleonline/mcp": "1.0.86-rc.1"
+    "controleonline/integration": "1.0.102-rc.1",
+    "controleonline/mcp": "1.0.87-rc.1"
   },
-  "preserves": "rc/1.10.327-rc.1 (staging: ui-products#57, not yet in master)",
+  "preserves": "rc/1.10.328-rc.2 (staging: api-platform-integration#420, not yet in master)",
   "validation": {
-    "rc1": "On top of staging (rc/1.10.327-rc.1, ui-products#57, preserved). Only composer.json changes: controleonline/integration 1.0.100-rc.1 -> 1.0.101-rc.1 (integration rc/1.0.101-rc.1 = rc/1.0.100-rc.1 + cherry-pick 882b2d4, #420 ticket push to one app per phone; CI lint-and-unit green, PR #424). Tag on Packagist. Client side: ui-common 1.2.167 + app-community rc/1.10.292-rc.1 in staging. force_deploy: not used.",
-    "rc2": "rc.1 + composer.json controleonline/integration 1.0.101-rc.1 -> 1.0.101-rc.2 (test-only fix: PushTokenControllerTest expected push-status entries without phoneId; it was the only new failure of baseline-checks on PR #996, 22 -> 23 failures)."
+    "rc1": "Sobre o staging (rc/1.10.328-rc.2 preservada). Só composer.json: controleonline/integration 1.0.101-rc.2 -> 1.0.102-rc.1 (rc/1.0.102-rc.1 = staging + cherry-pick -x da task 427; CI lint-and-unit verde, PR #438) e controleonline/mcp 1.0.86-rc.1 -> 1.0.87-rc.1 (PR #253). Tags no Packagist. Preço mínimo/automação de preços do Mercado Livre (api-platform-integration#427). force_deploy: não usado."
   }
 }
