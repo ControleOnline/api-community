@@ -1,33 +1,33 @@
 {
   "version": "1.10.330",
-  "rc": 17,
-  "branch": "rc/1.10.330-rc.17",
+  "rc": 18,
+  "branch": "rc/1.10.330-rc.18",
   "baseMaster": "68fc199de496a8497e1db4644ae5fde516a31fb8",
-  "baseStaging": "26aa377fcc0a482b2e0d9d2d92b5419ca8cc9f0c",
+  "baseStaging": "8f3d491684a5bef29d9ed26137c7d80c49d66fab",
   "baseTag": "v1.10.326",
   "tasks": [
-    434
+    435
   ],
   "taskRepository": "ControleOnline/api-platform-integration",
   "frozen": true,
   "repositories": {
     "ControleOnline/api-community": "4b5278dcf9361ac6becd3c92f0f64d6dae0f29a1",
-    "ControleOnline/api-platform-integration": "66800469341bfec69e1145e02f4045ff19cb022c",
-    "ControleOnline/api-platform-mcp": "6896b8f27f3da9feabd0018473794d2103663518",
+    "ControleOnline/api-platform-integration": "88ee9b29396820792f7e221a86cfa13be2a19940",
+    "ControleOnline/api-platform-mcp": "fd99cbd455421542d700118e5fb75ec8cd11f110",
     "ControleOnline/api-platform-products": "512e9912b5879e5af87a784f788507616d8a4430",
     "ControleOnline/api-platform-financial": "fd828a64d7776269213493dc6c7fb1fedce2b8ea",
     "ControleOnline/api-platform-orders": "1b4ecb6c3987f912fe82f808bd8ae50ff18e22ef",
     "ControleOnline/api-platform-common": "9d165565dc9148e0f34be49e9f5cb5c2d0fb05df"
   },
   "modules": {
-    "controleonline/integration": "1.0.103-rc.14",
-    "controleonline/mcp": "1.0.87-rc.10",
+    "controleonline/integration": "1.0.103-rc.15",
+    "controleonline/mcp": "1.0.87-rc.11",
     "controleonline/products": "1.0.18-rc.4",
     "controleonline/financial": "1.0.12-rc.1",
     "controleonline/orders": "1.0.18-rc.1",
     "controleonline/common": "1.0.42-rc.1"
   },
-  "preserves": "rc/1.10.330-rc.16 (staging: tasks 59,72,75,406,407,413,428,429,430,431,432,433,2164)",
+  "preserves": "rc/1.10.330-rc.17 (staging: tasks 59,72,75,406,407,413,428,429,430,431,432,433,434,2164)",
   "validation": {
     "rc4": "Sobre o staging (rc/1.10.330-rc.3 preservada). Só composer.json: controleonline/integration 1.0.103-rc.3 -> 1.0.103-rc.4, controleonline/mcp 1.0.87-rc.2 -> 1.0.87-rc.3 e controleonline/products 1.0.17 -> 1.0.18-rc.1 (concorrência do Mercado Livre: price_to_win, relatório de anúncios perdendo, tools MCP e política do preço mínimo; api-platform-integration#413, api-platform-products#72, ui-products#55; PRs api-platform-integration#446, api-platform-mcp#257, api-platform-products#74). force_deploy: não usado.",
     "rc5": "Sobre o staging (rc/1.10.330-rc.4 preservada). Só composer.json: controleonline/financial 1.0.11 -> 1.0.12-rc.1 (caixa, contas e resumos ignoram lançamentos com meta.cash_effect=false, condição para a api-platform-integration#407 ir a produção; api-platform-financial#46, PRs #47 e #48). force_deploy: não usado.",
@@ -41,7 +41,8 @@
     "rc14": "Sobre o staging (rc/1.10.330-rc.13 preservada). Só composer.json: controleonline/products 1.0.18-rc.3 -> 1.0.18-rc.4 (Avise-me quando chegar envia e-mail pelo App\\Service\\EmailService, retry pelo IntegrationService em falha; api-platform-products#75, PRs #81/#82). A products rc.4 = staging (rc.3) + cherry-pick -x apenas da task. force_deploy: não usado. O gate limita o manifesto a 5 tasks: tasks traz a desta RC (75) e preservedTasks as já presentes no staging.",
     "rc15": "Sobre o staging (rc/1.10.330-rc.14 preservada). Só composer.json: controleonline/integration 1.0.103-rc.11 -> 1.0.103-rc.12 e controleonline/mcp 1.0.87-rc.7 -> 1.0.87-rc.8. A integration rc.12 = staging (rc.11) + cherry-pick -x apenas da task #432 (perguntas pré-venda e mensagens pós-venda do Mercado Livre: listar/responder perguntas, bloquear comprador, mensagens por pack com antes/depois; PR api-platform-integration#463, RC #464); o mcp rc.8 = staging (rc.7) + tools de perguntas e mensagens (PR api-platform-mcp#266, RC #267). lint-and-unit verde. force_deploy: não usado. O gate limita o manifesto a 5 tasks: tasks traz a desta RC (432) e preservedTasks as já presentes no staging.",
     "rc16": "Sobre o staging (rc/1.10.330-rc.15 preservada). Só composer.json: controleonline/integration 1.0.103-rc.12 -> 1.0.103-rc.13 e controleonline/mcp 1.0.87-rc.8 -> 1.0.87-rc.9. A integration rc.13 = staging (rc.12) + cherry-pick -x apenas da task #433 (reclamações e devoluções do Mercado Livre: listar, detalhe, mensagens, evidências, resoluções, devolução e escritas com antes/depois; PR api-platform-integration#465, RC #466); o mcp rc.9 = staging (rc.8) + tools de reclamações e devoluções (PR api-platform-mcp#268, RC #269). lint-and-unit verde. force_deploy: não usado. O gate limita o manifesto a 5 tasks: tasks traz a desta RC (433) e preservedTasks as já presentes no staging.",
-    "rc17": "Sobre o staging (rc/1.10.330-rc.16 preservada). Só composer.json: controleonline/integration 1.0.103-rc.13 -> 1.0.103-rc.14 e controleonline/mcp 1.0.87-rc.9 -> 1.0.87-rc.10. A integration rc.14 = staging (rc.13) + cherry-pick -x apenas da task #434 (pedidos, packs, pagamentos, envios/etiquetas, feedback e cobrança do Mercado Livre; PR api-platform-integration#467, RC #468); o mcp rc.10 = staging (rc.9) + tools de pedidos, envios e financeiro (PR api-platform-mcp#270, RC #271). lint-and-unit verde. force_deploy: não usado. O gate limita o manifesto a 5 tasks: tasks traz a desta RC (434) e preservedTasks as já presentes no staging."
+    "rc17": "Sobre o staging (rc/1.10.330-rc.16 preservada). Só composer.json: controleonline/integration 1.0.103-rc.13 -> 1.0.103-rc.14 e controleonline/mcp 1.0.87-rc.9 -> 1.0.87-rc.10. A integration rc.14 = staging (rc.13) + cherry-pick -x apenas da task #434 (pedidos, packs, pagamentos, envios/etiquetas, feedback e cobrança do Mercado Livre; PR api-platform-integration#467, RC #468); o mcp rc.10 = staging (rc.9) + tools de pedidos, envios e financeiro (PR api-platform-mcp#270, RC #271). lint-and-unit verde. force_deploy: não usado. O gate limita o manifesto a 5 tasks: tasks traz a desta RC (434) e preservedTasks as já presentes no staging.",
+    "rc18": "Sobre o staging (rc/1.10.330-rc.17 preservada). Só composer.json: controleonline/integration 1.0.103-rc.14 -> 1.0.103-rc.15 e controleonline/mcp 1.0.87-rc.10 -> 1.0.87-rc.11. A integration rc.14 = staging (rc.13) + cherry-pick -x apenas da task #435 (variações, fotos, atributos, qualidade, infrações/moderação, tipo de listagem, visitas e lote dos anúncios do Mercado Livre; PR api-platform-integration#469, RC #470); o mcp rc.10 = staging (rc.9) + tools de anúncios (variações, fotos, atributos, qualidade, infrações, tipo de listagem, visitas e lote) (PR api-platform-mcp#272, RC #273). lint-and-unit verde. force_deploy: não usado. O gate limita o manifesto a 5 tasks: tasks traz a desta RC (435) e preservedTasks as já presentes no staging."
   },
   "extraTasks": [
     "ControleOnline/api-platform-financial#46",
@@ -61,6 +62,7 @@
     431,
     432,
     433,
+    434,
     2164
   ]
 }
