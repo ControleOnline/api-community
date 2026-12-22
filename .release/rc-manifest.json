@@ -1,26 +1,26 @@
 {
-  "version": "1.10.329",
-  "rc": 1,
-  "branch": "rc/1.10.329-rc.1",
+  "version": "1.10.330",
+  "rc": 2,
+  "branch": "rc/1.10.330-rc.2",
   "baseMaster": "68fc199de496a8497e1db4644ae5fde516a31fb8",
-  "baseStaging": "388e156e67ce5e1755372d28a20af3782b010747",
+  "baseStaging": "3916585a2dce4e9f7c0041a0d2b1b72532122764",
   "baseTag": "v1.10.326",
   "tasks": [
-    427
+    406
   ],
   "taskRepository": "ControleOnline/api-platform-integration",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "388e156e67ce5e1755372d28a20af3782b010747",
-    "ControleOnline/api-platform-integration": "2e4489df0eecf166f983f4366c93cd72b10f7b42",
+    "ControleOnline/api-community": "3916585a2dce4e9f7c0041a0d2b1b72532122764",
+    "ControleOnline/api-platform-integration": "a88592c267044f72c1bc3a8879632a1a77ade9e2",
     "ControleOnline/api-platform-mcp": "d95b3b0cf10f57a256597d39e039310a4bf6a5e3"
   },
   "modules": {
-    "controleonline/integration": "1.0.102-rc.1",
+    "controleonline/integration": "1.0.103-rc.2",
     "controleonline/mcp": "1.0.87-rc.1"
   },
-  "preserves": "rc/1.10.328-rc.2 (staging: api-platform-integration#420, not yet in master)",
+  "preserves": "rc/1.10.329-rc.1 (staging: api-platform-integration#427)",
   "validation": {
-    "rc1": "Sobre o staging (rc/1.10.328-rc.2 preservada). Só composer.json: controleonline/integration 1.0.101-rc.2 -> 1.0.102-rc.1 (rc/1.0.102-rc.1 = staging + cherry-pick -x da task 427; CI lint-and-unit verde, PR #438) e controleonline/mcp 1.0.86-rc.1 -> 1.0.87-rc.1 (PR #253). Tags no Packagist. Preço mínimo/automação de preços do Mercado Livre (api-platform-integration#427). force_deploy: não usado."
+    "rc2": "Sobre o staging (rc/1.10.329-rc.1 preservada). Só composer.json: controleonline/integration 1.0.102-rc.1 -> 1.0.103-rc.2 (rc/1.0.103-rc.2 = staging + cherry-pick -x da task 406 e da correção do teste; lint-and-unit verde, PRs api-platform-integration#440 e #442). A rc.1 (1.10.330-rc.1, PR #999) foi descartada: a suíte do api-community pegou 1 falha nova num teste da própria task (22 -> 23), corrigida na integration. Full deixa de ser status do pedido do Mercado Livre; modalidade e depósito separados (api-platform-integration#406). force_deploy: não usado."
   }
 }
