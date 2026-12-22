@@ -1,27 +1,31 @@
 {
   "version": "1.10.330",
-  "rc": 3,
-  "branch": "rc/1.10.330-rc.3",
+  "rc": 4,
+  "branch": "rc/1.10.330-rc.4",
   "baseMaster": "68fc199de496a8497e1db4644ae5fde516a31fb8",
-  "baseStaging": "2b9923e2ceb6d9be1ea8c847ee76cc3847224517",
+  "baseStaging": "8dd09666b6c890e06466cb7c60e3a604be9698d1",
   "baseTag": "v1.10.326",
   "tasks": [
+    72,
     406,
-    407
+    407,
+    413
   ],
   "taskRepository": "ControleOnline/api-platform-integration",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "2b9923e2ceb6d9be1ea8c847ee76cc3847224517",
-    "ControleOnline/api-platform-integration": "22429b89661f435f5b1afa1cd6d074abb536a749",
-    "ControleOnline/api-platform-mcp": "3de5511aac88d062e00c3cb13e9b891e6b8f43fa"
+    "ControleOnline/api-community": "8dd09666b6c890e06466cb7c60e3a604be9698d1",
+    "ControleOnline/api-platform-integration": "d45fc22c127e9dd8ab014b348644a203479d36c0",
+    "ControleOnline/api-platform-mcp": "8223a30cf6e886d70a8a0095bb00ffd23e7432ec",
+    "ControleOnline/api-platform-products": "d610a091a37b0950b7586a67de39e94ff806335f"
   },
   "modules": {
-    "controleonline/integration": "1.0.103-rc.3",
-    "controleonline/mcp": "1.0.87-rc.2"
+    "controleonline/integration": "1.0.103-rc.4",
+    "controleonline/mcp": "1.0.87-rc.3",
+    "controleonline/products": "1.0.18-rc.1"
   },
-  "preserves": "rc/1.10.330-rc.2 (staging: api-platform-integration#406, #427)",
+  "preserves": "rc/1.10.330-rc.3 (staging: api-platform-integration#406, #407)",
   "validation": {
-    "rc3": "Sobre o staging (rc/1.10.330-rc.2 preservada). Só composer.json: controleonline/integration 1.0.103-rc.2 -> 1.0.103-rc.3 e controleonline/mcp 1.0.87-rc.1 -> 1.0.87-rc.2 (financeiro completo do pedido Mercado Livre: motoboy, CMV, embalagem e lucro real, api-platform-integration#407; PRs api-platform-integration#443/#444 e api-platform-mcp#254/#255, lint-and-unit verde). force_deploy: não usado."
+    "rc4": "Sobre o staging (rc/1.10.330-rc.3 preservada). Só composer.json: controleonline/integration 1.0.103-rc.3 -> 1.0.103-rc.4, controleonline/mcp 1.0.87-rc.2 -> 1.0.87-rc.3 e controleonline/products 1.0.17 -> 1.0.18-rc.1 (concorrência do Mercado Livre: price_to_win, relatório de anúncios perdendo, tools MCP e política do preço mínimo; api-platform-integration#413, api-platform-products#72, ui-products#55; PRs api-platform-integration#446, api-platform-mcp#257, api-platform-products#74). force_deploy: não usado."
   }
 }
