@@ -1,9 +1,9 @@
 {
   "version": "1.10.330",
-  "rc": 22,
-  "branch": "rc/1.10.330-rc.22",
+  "rc": 23,
+  "branch": "rc/1.10.330-rc.23",
   "baseMaster": "68fc199de496a8497e1db4644ae5fde516a31fb8",
-  "baseStaging": "306289672d835da42ffd79ed66c2575abe5337cf",
+  "baseStaging": "e38f0ce693b57614ee536083459570740b735dad",
   "baseTag": "v1.10.326",
   "tasks": [
     95
@@ -18,7 +18,7 @@
     "ControleOnline/api-platform-financial": "fd828a64d7776269213493dc6c7fb1fedce2b8ea",
     "ControleOnline/api-platform-orders": "1b4ecb6c3987f912fe82f808bd8ae50ff18e22ef",
     "ControleOnline/api-platform-common": "9d165565dc9148e0f34be49e9f5cb5c2d0fb05df",
-    "ControleOnline/api-platform-users": "98d66debf1461d0624737561a248cd0249df45b9"
+    "ControleOnline/api-platform-users": "b6778dfd3c9b9fa2b576bb44ca61e3d749d1fb99"
   },
   "modules": {
     "controleonline/integration": "1.0.103-rc.19",
@@ -27,9 +27,9 @@
     "controleonline/financial": "1.0.12-rc.1",
     "controleonline/orders": "1.0.18-rc.1",
     "controleonline/common": "1.0.42-rc.1",
-    "controleonline/users": "1.0.20"
+    "controleonline/users": "1.0.21"
   },
-  "preserves": "rc/1.10.330-rc.21 (staging: tasks 59,72,75,406,407,413,428,429,430,431,432,433,434,435,436,476,479,2164)",
+  "preserves": "rc/1.10.330-rc.22 (staging)",
   "validation": {
     "rc4": "Sobre o staging (rc/1.10.330-rc.3 preservada). Só composer.json: controleonline/integration 1.0.103-rc.3 -> 1.0.103-rc.4, controleonline/mcp 1.0.87-rc.2 -> 1.0.87-rc.3 e controleonline/products 1.0.17 -> 1.0.18-rc.1 (concorrência do Mercado Livre: price_to_win, relatório de anúncios perdendo, tools MCP e política do preço mínimo; api-platform-integration#413, api-platform-products#72, ui-products#55; PRs api-platform-integration#446, api-platform-mcp#257, api-platform-products#74). force_deploy: não usado.",
     "rc5": "Sobre o staging (rc/1.10.330-rc.4 preservada). Só composer.json: controleonline/financial 1.0.11 -> 1.0.12-rc.1 (caixa, contas e resumos ignoram lançamentos com meta.cash_effect=false, condição para a api-platform-integration#407 ir a produção; api-platform-financial#46, PRs #47 e #48). force_deploy: não usado.",
@@ -48,7 +48,8 @@
     "rc19": "Sobre o staging (rc/1.10.330-rc.18 preservada). Só composer.json: controleonline/integration 1.0.103-rc.15 -> 1.0.103-rc.17 e controleonline/mcp 1.0.87-rc.11 -> 1.0.87-rc.12. A integration rc.17 = staging (rc.15, mais a rc.16 já mesclada) + cherry-pick -x da task #436 (notificações/webhooks do Mercado Livre: idempotência, tópicos, reações no worker, caixa de entrada, retry e missed_feeds; PR api-platform-integration#471, RC #472) e da correção do teste WebhookCaptureServiceTest (PR #473, RC #474); o mcp rc.12 = staging (rc.11) + tools de notificações (PR api-platform-mcp#274, RC #275). lint-and-unit verde. force_deploy: não usado. O gate limita o manifesto a 5 tasks: tasks traz a desta RC (436) e preservedTasks as já presentes no staging.",
     "rc20": "Sobre o staging (rc/1.10.330-rc.19 preservada). Só composer.json: controleonline/integration 1.0.103-rc.17 -> 1.0.103-rc.18. A integration rc.18 = staging (rc.17) + cherry-pick -x apenas da task #476 (etiquetas do Mercado Livre direto na impressora térmica: POST .../shipments/labels com target=device rasteriza cada página no servidor com Ghostscript e enfileira um job ESC/POS com corte por etiqueta via /print/raw, par do ui-ppc#91 1.0.86; PR api-platform-integration#477, RC #478). A common 1.0.42-rc.1 (/print/raw) já está no staging; exige gs, ext-gd e proc_open no servidor. lint-and-unit verde. force_deploy: não usado. O gate limita o manifesto a 5 tasks: tasks traz a desta RC (476) e preservedTasks as já presentes no staging.",
     "rc21": "Sobre o staging (rc/1.10.330-rc.20 preservada). Só composer.json: controleonline/integration 1.0.103-rc.18 -> 1.0.103-rc.19. A integration rc.19 = staging (rc.18) + cherry-pick -x apenas da task #479 (impressao automatica da etiqueta de envio do ML no servidor, rotina mercadolivre_label_auto_print a cada 2 min + migration que agenda; Flex/agencia, uma por envio, marca printed_at). Depende de nada no app. force_deploy: nao usado.",
-    "rc22": "Sobre o staging (rc/1.10.330-rc.21 preservada). So composer.json: controleonline/users 1.0.19 -> 1.0.20 (alias de compatibilidade GET /oauth/autize -> 307 /oauth/authorize com a query string intacta, para conectores MCP salvos com o typo; api-platform-users#95, PRs #96/#97, api-platform-mcp#223). Seguranca: ^/oauth/ ja e PUBLIC_ACCESS no security.yaml, sem mudanca no api-community. force_deploy: nao usado."
+    "rc22": "Sobre o staging (rc/1.10.330-rc.21 preservada). So composer.json: controleonline/users 1.0.19 -> 1.0.20 (alias de compatibilidade GET /oauth/autize -> 307 /oauth/authorize com a query string intacta, para conectores MCP salvos com o typo; api-platform-users#95, PRs #96/#97, api-platform-mcp#223). Seguranca: ^/oauth/ ja e PUBLIC_ACCESS no security.yaml, sem mudanca no api-community. force_deploy: nao usado.",
+    "rc23": "Sobre o staging (rc/1.10.330-rc.22 preservada). So composer.json: controleonline/users 1.0.20 -> 1.0.21 (remove o alias /oauth/autize; decisao do dono; api-platform-users#95, PR #99, api-platform-mcp#223). force_deploy: nao usado."
   },
   "extraTasks": [
     "ControleOnline/api-platform-financial#46",
