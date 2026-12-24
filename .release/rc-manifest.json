@@ -1,9 +1,9 @@
 {
   "version": "1.10.334",
-  "rc": 1,
-  "branch": "rc/1.10.334-rc.1",
+  "rc": 2,
+  "branch": "rc/1.10.334-rc.2",
   "baseMaster": "b4b4fc8ba1bf9e294f3025b0f265da70b3ff6d1f",
-  "baseStaging": "916c4f0f2523bb323427502da021da33ec42dda6",
+  "baseStaging": "638d2e170897146e87cd3a3b8e2eb347b072aff0",
   "baseTag": "v1.10.333",
   "tasks": [
     84
@@ -18,7 +18,8 @@
     "ControleOnline/api-platform-financial": "fd828a64d7776269213493dc6c7fb1fedce2b8ea",
     "ControleOnline/api-platform-orders": "1b974fc016e34559f16d95e0471bd350ee27c4dd",
     "ControleOnline/api-platform-common": "9d165565dc9148e0f34be49e9f5cb5c2d0fb05df",
-    "ControleOnline/api-platform-users": "11375a12ae912eec8d92bc0360c9a75ef371874b"
+    "ControleOnline/api-platform-users": "11375a12ae912eec8d92bc0360c9a75ef371874b",
+    "ControleOnline/api-platform-queue": "34f579b67ee09511551ab4277d92f9dede8cd0ff"
   },
   "modules": {
     "controleonline/integration": "1.0.106-rc.1",
@@ -27,15 +28,19 @@
     "controleonline/financial": "1.0.12",
     "controleonline/orders": "1.0.18-rc.2",
     "controleonline/common": "1.0.42-rc.1",
-    "controleonline/users": "1.0.22"
+    "controleonline/users": "1.0.22",
+    "controleonline/queue": "1.0.9-rc.1"
   },
   "preserves": "v1.10.333 (master/produção)",
   "validation": {
-    "1.10.334-rc1": "Sobre o master v1.10.333. Só composer.json: products 1.0.18 -> 1.0.19-rc.1 (#84: contadores sales/purchases/transit pela aplicação, mín/máx do Full, compras estimadas diárias, GET /products/auto-manage/full-suggestion; PR #85, RC #86), orders 1.0.18-rc.1 -> 1.0.18-rc.2 (#77: filtros de depósito no GET /order_products; PR #78, RC #79), integration 1.0.105 -> 1.0.106-rc.1 (#500: mercadolivre:orders:backfill-inventory; PR #501, RC #502). Cada pacote = base + cherry-pick -x só da task. lint-and-unit/mysql verdes nos pacotes. force_deploy: não usado. Leva única do Bloco 1 do estoque do Jagunços (ordem do Kim 24/12 18:33; regra temporária de limpeza do board, abc#640)."
+    "1.10.334-rc1": "Sobre o master v1.10.333. Só composer.json: products 1.0.18 -> 1.0.19-rc.1 (#84: contadores sales/purchases/transit pela aplicação, mín/máx do Full, compras estimadas diárias, GET /products/auto-manage/full-suggestion; PR #85, RC #86), orders 1.0.18-rc.1 -> 1.0.18-rc.2 (#77: filtros de depósito no GET /order_products; PR #78, RC #79), integration 1.0.105 -> 1.0.106-rc.1 (#500: mercadolivre:orders:backfill-inventory; PR #501, RC #502). Cada pacote = base + cherry-pick -x só da task. lint-and-unit/mysql verdes nos pacotes. force_deploy: não usado. Leva única do Bloco 1 do estoque do Jagunços (ordem do Kim 24/12 18:33; regra temporária de limpeza do board, abc#640).",
+    "1.10.334-rc2": "Sobre staging rc.1 (638d2e1). Só composer.json: queue 1.0.8 -> 1.0.9-rc.1 (api-platform-queue#24 / app-community#2084: correção Security, /display_inventory_integrations só leitura + securityFilter por empresa; PRs #34/#35 dev, RC #36 staging). Pacote = master v1.0.8 + cherry-pick -x c4ae392/f18432c/5e56028. phpunit + source-policy verdes. force_deploy: não usado."
   },
   "extraTasks": [
     "ControleOnline/api-platform-orders#77",
-    "ControleOnline/api-platform-integration#500"
+    "ControleOnline/api-platform-integration#500",
+    "ControleOnline/api-platform-queue#24",
+    "ControleOnline/app-community#2084"
   ],
   "preservedTasks": [
     59,
