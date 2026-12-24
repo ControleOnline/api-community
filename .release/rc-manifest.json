@@ -1,35 +1,35 @@
 {
-  "version": "1.10.332",
+  "version": "1.10.333",
   "rc": 1,
-  "branch": "rc/1.10.332-rc.1",
-  "baseMaster": "a9817f3389a01d4e9bfa3406ad6a0dad5c55e4bf",
-  "baseStaging": "95028b44ccf19994f34cb8a934dce4e979c0c584",
-  "baseTag": "v1.10.331",
+  "branch": "rc/1.10.333-rc.1",
+  "baseMaster": "f1d9f3b40c7af264a9e8fdf8024bcc2ff233a5d3",
+  "baseStaging": "4d6d2fece4df0be408205cc423647e83a46a0e1e",
+  "baseTag": "v1.10.332",
   "tasks": [
-    407
+    230
   ],
-  "taskRepository": "ControleOnline/api-platform-integration",
+  "taskRepository": "ControleOnline/api-platform-mcp",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "4b5278dcf9361ac6becd3c92f0f64d6dae0f29a1",
-    "ControleOnline/api-platform-integration": "01fad74a5a0b975b31c1081dea2b1841e291b093",
-    "ControleOnline/api-platform-mcp": "8a25f3994e59063b9ba0a881bbd9af104fa52bb8",
+    "ControleOnline/api-community": "0dedc289ba20ad8bf78de3dffd455c2e21802e0c",
+    "ControleOnline/api-platform-integration": "fb32ed785812bf2fd0c0eb181d359f22ec79da03",
+    "ControleOnline/api-platform-mcp": "5231651cb113c3b285233e14f0f59f2e6b8986e3",
     "ControleOnline/api-platform-products": "512e9912b5879e5af87a784f788507616d8a4430",
-    "ControleOnline/api-platform-financial": "6333123c921eafbd595d322183d07fe900d0af32",
+    "ControleOnline/api-platform-financial": "fd828a64d7776269213493dc6c7fb1fedce2b8ea",
     "ControleOnline/api-platform-orders": "1b4ecb6c3987f912fe82f808bd8ae50ff18e22ef",
     "ControleOnline/api-platform-common": "9d165565dc9148e0f34be49e9f5cb5c2d0fb05df",
-    "ControleOnline/api-platform-users": "b6778dfd3c9b9fa2b576bb44ca61e3d749d1fb99"
+    "ControleOnline/api-platform-users": "11375a12ae912eec8d92bc0360c9a75ef371874b"
   },
   "modules": {
-    "controleonline/integration": "1.0.104",
-    "controleonline/mcp": "1.0.87-rc.12",
+    "controleonline/integration": "1.0.105",
+    "controleonline/mcp": "1.0.87-rc.15",
     "controleonline/products": "1.0.18",
     "controleonline/financial": "1.0.12",
     "controleonline/orders": "1.0.18-rc.1",
     "controleonline/common": "1.0.42-rc.1",
-    "controleonline/users": "1.0.21"
+    "controleonline/users": "1.0.22"
   },
-  "preserves": "rc/1.10.330-rc.23 (staging, homologado) — conteúdo congelado inteiro",
+  "preserves": "rc/1.10.330-rc.24 (staging)",
   "validation": {
     "rc4": "Sobre o staging (rc/1.10.330-rc.3 preservada). Só composer.json: controleonline/integration 1.0.103-rc.3 -> 1.0.103-rc.4, controleonline/mcp 1.0.87-rc.2 -> 1.0.87-rc.3 e controleonline/products 1.0.17 -> 1.0.18-rc.1 (concorrência do Mercado Livre: price_to_win, relatório de anúncios perdendo, tools MCP e política do preço mínimo; api-platform-integration#413, api-platform-products#72, ui-products#55; PRs api-platform-integration#446, api-platform-mcp#257, api-platform-products#74). force_deploy: não usado.",
     "rc5": "Sobre o staging (rc/1.10.330-rc.4 preservada). Só composer.json: controleonline/financial 1.0.11 -> 1.0.12-rc.1 (caixa, contas e resumos ignoram lançamentos com meta.cash_effect=false, condição para a api-platform-integration#407 ir a produção; api-platform-financial#46, PRs #47 e #48). force_deploy: não usado.",
@@ -50,7 +50,9 @@
     "rc21": "Sobre o staging (rc/1.10.330-rc.20 preservada). Só composer.json: controleonline/integration 1.0.103-rc.18 -> 1.0.103-rc.19. A integration rc.19 = staging (rc.18) + cherry-pick -x apenas da task #479 (impressao automatica da etiqueta de envio do ML no servidor, rotina mercadolivre_label_auto_print a cada 2 min + migration que agenda; Flex/agencia, uma por envio, marca printed_at). Depende de nada no app. force_deploy: nao usado.",
     "rc22": "Sobre o staging (rc/1.10.330-rc.21 preservada). So composer.json: controleonline/users 1.0.19 -> 1.0.20 (alias de compatibilidade GET /oauth/autize -> 307 /oauth/authorize com a query string intacta, para conectores MCP salvos com o typo; api-platform-users#95, PRs #96/#97, api-platform-mcp#223). Seguranca: ^/oauth/ ja e PUBLIC_ACCESS no security.yaml, sem mudanca no api-community. force_deploy: nao usado.",
     "rc23": "Sobre o staging (rc/1.10.330-rc.22 preservada). So composer.json: controleonline/users 1.0.20 -> 1.0.21 (remove o alias /oauth/autize; decisao do dono; api-platform-users#95, PR #99, api-platform-mcp#223). force_deploy: nao usado.",
-    "production": "Publicação única de produção do backend da coluna Deploy (agents-brain-community#595, regra 2026-12-23 20:12: tudo de uma vez). composer.json == staging rc/1.10.330-rc.23 exceto os pins integration 1.0.103-rc.19 -> 1.0.104 (tree idêntico ao staging rc.19; v1.0.103 já existia da rc.5), financial 1.0.12-rc.1 -> 1.0.12 (rc.1 congelada) e products 1.0.18-rc.4 -> 1.0.18 (sem diff de arquivos). common/mcp/orders seguem nos pins rc homologados (sem tag final)."
+    "rc24": "HOTFIX autorizado pelo CTO/Kim em 24/12 (api-community#921, comentario 2026-12-24T01:11Z), sem aguardar agent:qa:accepted/agent:security:accepted. Sobre o staging (rc/1.10.330-rc.23 preservada). So .github/workflows/deploy.yml: cherry-pick -x dos commits 6ea3e313 e c28933b2 da task-921 (PR #983, merge 363d2d9 em dev): publicacao staging/dev em diretorio de release + troca por rename com cache aquecido, sem mirror FTP sobre a arvore viva e sem decidir delta por mtime. Sem mudanca de composer.json nem de codigo PHP. force_deploy: nao usado.",
+    "1.10.333-rc1": "Sobre o staging (rc/1.10.330-rc.24 preservada, incl. hotfix api-community#921 no deploy.yml). Só composer.json: integration 1.0.103-rc.19 -> 1.0.105-rc.1 (master v1.0.104 + split do MercadoLivreClient, 2bfafb0), mcp 1.0.87-rc.12 -> 1.0.87-rc.15 (rc.12 + PHPUnit no CI e McpMercadoLivreWriteTools; rc.13/api-community#539 fora), users 1.0.21 -> 1.0.22-rc.1 (master + split do OAuthService, d264b30). QA-fix da api-platform-mcp#230 (PRs mcp#279, integration#497, users#100 em dev). Versão 1.10.333 porque master já está em v1.10.332. force_deploy: não usado.",
+    "1.10.333-production": "Produção (leva da limpeza do board, ordem do Luiz 24/12 18:19; agents-brain-community#640/#595). Conteúdo = staging homologado rc/1.10.333-rc.1 (916c4f0f) + merge do master v1.10.332, só com pins trocados para tags finais de tree idêntico à RC: users 1.0.22-rc.1 -> 1.0.22 (users#102), integration 1.0.105-rc.1 -> 1.0.105 (integration#499), financial 1.0.12-rc.1 -> 1.0.12 e products 1.0.18-rc.4 -> 1.0.18 (já em produção na v1.10.332). mcp segue 1.0.87-rc.15 (pin homologado). force_deploy: true (baseline PHPUnit vermelha, política temporária)."
   },
   "extraTasks": [
     "ControleOnline/api-platform-financial#46",
@@ -77,6 +79,7 @@
     436,
     476,
     479,
+    921,
     2164
   ]
 }
