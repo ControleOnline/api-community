@@ -1,24 +1,24 @@
 {
-  "version": "1.10.335",
+  "version": "1.10.336",
   "rc": 1,
-  "branch": "rc/1.10.335-rc.1",
+  "branch": "rc/1.10.336-rc.1",
   "baseMaster": "5c582dbf5869e2387c087f70514dc8951cebcd01",
-  "baseStaging": "8977736195c915ab7352e1c01064f0c04c78be50",
+  "baseStaging": "34a479e3a106a118ad8de618bad1b9f48daf1c59",
   "baseTag": "v1.10.334",
   "tasks": [
-    84
+    78
   ],
-  "taskRepository": "ControleOnline/api-platform-products",
+  "taskRepository": "ControleOnline/api-platform-users",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "25e101799db08d79c74e67ca5879f8ad7bc0001d",
+    "ControleOnline/api-community": "9a25fa88e56af8621da84705f14047aa73b0ccdc",
     "ControleOnline/api-platform-integration": "f42b922c1d95abd0dc921f8170278518f68c4a96",
     "ControleOnline/api-platform-mcp": "5231651cb113c3b285233e14f0f59f2e6b8986e3",
     "ControleOnline/api-platform-products": "a36930beae338774e7a2ab0e6c7bda0e6d0b7b3c",
     "ControleOnline/api-platform-financial": "fd828a64d7776269213493dc6c7fb1fedce2b8ea",
     "ControleOnline/api-platform-orders": "1b974fc016e34559f16d95e0471bd350ee27c4dd",
     "ControleOnline/api-platform-common": "9d165565dc9148e0f34be49e9f5cb5c2d0fb05df",
-    "ControleOnline/api-platform-users": "11375a12ae912eec8d92bc0360c9a75ef371874b",
+    "ControleOnline/api-platform-users": "9df700a38a5235d59091a45c462ceda1e95af439",
     "ControleOnline/api-platform-queue": "34f579b67ee09511551ab4277d92f9dede8cd0ff"
   },
   "modules": {
@@ -28,16 +28,17 @@
     "controleonline/financial": "1.0.12",
     "controleonline/orders": "1.0.18-rc.2",
     "controleonline/common": "1.0.42-rc.1",
-    "controleonline/users": "1.0.22",
+    "controleonline/users": "1.0.23-rc.1",
     "controleonline/queue": "1.0.9-rc.1"
   },
-  "preserves": "v1.10.334 (master tree == staging tree, rc/1.10.334-rc.2)",
+  "preserves": "rc/1.10.335-rc.1 (staging 34a479e: products 1.0.20-rc.1, api-platform-products#84) on top of v1.10.334",
   "validation": {
-    "rc1": "Sobre staging (== master v1.10.334), apenas o pin controleonline/products 1.0.19-rc.1 -> 1.0.20-rc.1 (retrabalho QA da #84, PR #89)."
+    "rc1": "Sobre staging (rc/1.10.335-rc.1), apenas o pin controleonline/users 1.0.22 -> 1.0.23-rc.1 (api-platform-users#78: grace window do refresh_token, WWW-Authenticate, split de teste; RC users rc/1.0.23-rc.1 @ 9df700a)."
   },
   "extraTasks": [
-    "ControleOnline/api-platform-orders#77",
     "ControleOnline/api-platform-integration#500",
+    "ControleOnline/api-platform-orders#77",
+    "ControleOnline/api-platform-products#84",
     "ControleOnline/api-platform-queue#24",
     "ControleOnline/app-community#2084"
   ],
