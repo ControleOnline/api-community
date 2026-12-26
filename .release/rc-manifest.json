@@ -1,22 +1,21 @@
 {
-  "version": "1.10.341",
+  "version": "1.10.342",
   "rc": 1,
-  "branch": "rc/1.10.341-rc.1",
-  "baseMaster": "362d88a5f1cb5afb903560cf4fc4f6184b1da814",
-  "baseTag": "v1.10.340",
+  "branch": "rc/1.10.342-rc.1",
+  "baseMaster": "5f7d75c46f445fd15de4f3161082f4fe61ea61a3",
+  "baseTag": "v1.10.341",
   "tasks": [
-    427
+    475
   ],
   "taskRepository": "ControleOnline/api-platform-integration",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "362d88a5f1cb5afb903560cf4fc4f6184b1da814",
-    "ControleOnline/api-platform-integration": "b00507cdba93cdaafe485551c3103582c1314d12"
+    "ControleOnline/api-community": "5f7d75c46f445fd15de4f3161082f4fe61ea61a3",
+    "ControleOnline/api-platform-integration": "392cdcae2565efb8a48fac8be56392aa585da098"
   },
   "modules": {
-    "controleonline/integration": "1.0.110"
+    "controleonline/integration": "1.0.111"
   },
-  "preserves": "rc/1.10.340-rc.1 (staging inteiro)",
-  "policy": "agents-brain-community#649 / CON-1546",
+  "policy": "agents-brain-community#649 / ordem Luiz 26/12 18:22 (bloco 2 Jagunços/ML)",
   "force_deploy": true
 }
