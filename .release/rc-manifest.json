@@ -1,28 +1,29 @@
 {
-  "version": "1.10.344",
+  "version": "1.10.345",
   "rc": 1,
-  "branch": "rc/1.10.344-rc.1",
-  "baseMaster": "882e1f3bcb5d6249cfd79380c781e5b64ca4a13f",
-  "baseTag": "v1.10.343",
+  "branch": "rc/1.10.345-rc.1",
+  "baseMaster": "2228d2e2aed1121f5a4861157086d2008210b35b",
+  "baseTag": "v1.10.344",
   "tasks": [
-    349,
-    422
+    534,
+    145
   ],
   "taskRepository": "ControleOnline/api-platform-integration",
   "relatedTasks": [
-    "ControleOnline/api-platform-products#71",
-    "ControleOnline/api-platform-products#72"
+    "ControleOnline/api-platform-products#75",
+    "ControleOnline/api-platform-products#25"
   ],
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "882e1f3bcb5d6249cfd79380c781e5b64ca4a13f",
-    "ControleOnline/api-platform-integration": "181a1eec59e44795903ea1f15a9fffc238baf30a",
-    "ControleOnline/api-platform-products": "87f87e36ed20000eb12a2f7f5f0bc3a451fbae21"
+    "ControleOnline/api-community": "2228d2e2aed1121f5a4861157086d2008210b35b",
+    "ControleOnline/api-platform-integration": "37d2eb2c5f79ec127cf670f9f9b9bf7c32de5e60",
+    "ControleOnline/api-platform-products": "00da0b4484f094e0db6435e44aa96039727797ab"
   },
   "modules": {
-    "controleonline/integration": "1.0.114",
-    "controleonline/products": "1.0.23"
+    "controleonline/integration": "1.0.115",
+    "controleonline/products": "1.0.24"
   },
-  "policy": "agents-brain-community#649 / ordem Luiz 26/12 18:22 (bloco 4 Jagunços/ML)",
+  "preserves": "integration 1.0.115 contém 1.0.112 (bloco 5), 1.0.113 (#147, bloco 2) e 1.0.114 (bloco 4); products 1.0.24 contém 1.0.22 (bloco 5) e 1.0.23 (bloco 4)",
+  "policy": "agents-brain-community#649 / ordem Luiz 26/12 18:22 (bloco 3 Jagunços/ML)",
   "force_deploy": true
 }
