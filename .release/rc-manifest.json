@@ -1,25 +1,18 @@
 {
-  "version": "1.10.337",
+  "version": "1.10.338",
   "rc": 1,
-  "branch": "rc/1.10.337-rc.1",
+  "branch": "rc/1.10.338-rc.1",
   "baseMaster": "5c582dbf5869e2387c087f70514dc8951cebcd01",
-  "baseStaging": "ead1bb1e95f06b6d9e29e6449ac6a43c5bb5b083",
-  "baseTag": "v1.10.334",
+  "baseStaging": "7957dce09d73586bd5a7e0605eb7962828c2d67e",
+  "baseTag": "v1.10.337-rc.1",
   "tasks": [
-    116
+    70
   ],
   "taskRepository": "ControleOnline/ui-ppc",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "319b93abc2629c871e0d45d334fed05781e49f5a",
-    "ControleOnline/api-platform-integration": "c6dbe87d32c05473ad92504bab460796285a1401",
-    "ControleOnline/api-platform-mcp": "5231651cb113c3b285233e14f0f59f2e6b8986e3",
-    "ControleOnline/api-platform-products": "a36930beae338774e7a2ab0e6c7bda0e6d0b7b3c",
-    "ControleOnline/api-platform-financial": "fd828a64d7776269213493dc6c7fb1fedce2b8ea",
-    "ControleOnline/api-platform-orders": "1b974fc016e34559f16d95e0471bd350ee27c4dd",
-    "ControleOnline/api-platform-common": "9d165565dc9148e0f34be49e9f5cb5c2d0fb05df",
-    "ControleOnline/api-platform-users": "9df700a38a5235d59091a45c462ceda1e95af439",
-    "ControleOnline/api-platform-queue": "34f579b67ee09511551ab4277d92f9dede8cd0ff"
+    "ControleOnline/api-community": "6757b2e04282ed1c1af7f8d7ff1326e4c461c86a",
+    "ControleOnline/api-platform-integration": "v1.0.108-rc.1"
   },
   "modules": {
     "controleonline/integration": "1.0.107-rc.1",
@@ -33,7 +26,7 @@
   },
   "preserves": "rc/1.10.336-rc.1 (api-platform-users#78) and earlier staging RCs",
   "validation": {
-    "rc1": "origin/staging (rc/1.10.336-rc.1) + composer pin controleonline/integration 1.0.107-rc.1 only (ui-ppc#116 package: picking lookup, label scan, pt-BR migrations)."
+    "rc1": "Base = staging (rc/1.10.337-rc.1, preserves ui-ppc#116) + composer pin controleonline/integration 1.0.108-rc.1 (migration Version20261225910000, ui-ppc#70)."
   },
   "extraTasks": [
     "ControleOnline/api-platform-integration#500",
@@ -46,6 +39,7 @@
     59,
     72,
     75,
+    116,
     406,
     407,
     413,
