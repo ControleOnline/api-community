@@ -1,25 +1,22 @@
 {
-  "version": "1.10.340",
+  "version": "1.10.341",
   "rc": 1,
-  "branch": "rc/1.10.340-rc.1",
-  "baseMaster": "5c582dbf5869e2387c087f70514dc8951cebcd01",
-  "baseStaging": "186f11bac7a5afc51c83c836ffe5558a508611b6",
-  "sourceSnapshot": "186f11bac7a5afc51c83c836ffe5558a508611b6",
+  "branch": "rc/1.10.341-rc.1",
+  "baseMaster": "362d88a5f1cb5afb903560cf4fc4f6184b1da814",
+  "baseTag": "v1.10.340",
   "tasks": [
-    2191
+    427
   ],
-  "coveredIssues": [
-    "ControleOnline/api-platform-users#78",
-    "ControleOnline/ui-ppc#116",
-    "ControleOnline/ui-ppc#70",
-    "ControleOnline/api-platform-products#84",
-    "ControleOnline/app-community#2191"
-  ],
-  "taskRepository": "ControleOnline/api-community",
+  "taskRepository": "ControleOnline/api-platform-integration",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "186f11bac7a5afc51c83c836ffe5558a508611b6"
+    "ControleOnline/api-community": "362d88a5f1cb5afb903560cf4fc4f6184b1da814",
+    "ControleOnline/api-platform-integration": "b00507cdba93cdaafe485551c3103582c1314d12"
   },
-  "policy": "agents-brain-community#649 / CON-1546: publicacao imediata (regra temporaria 22/12), homologacao dispensada (24/12), RC unico congelado com todo o staging (23/12)",
+  "modules": {
+    "controleonline/integration": "1.0.110"
+  },
+  "preserves": "rc/1.10.340-rc.1 (staging inteiro)",
+  "policy": "agents-brain-community#649 / CON-1546",
   "force_deploy": true
 }
