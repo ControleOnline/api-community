@@ -1,63 +1,25 @@
 {
-  "version": "1.10.339",
+  "version": "1.10.340",
   "rc": 1,
-  "branch": "rc/1.10.339-rc.1",
+  "branch": "rc/1.10.340-rc.1",
   "baseMaster": "5c582dbf5869e2387c087f70514dc8951cebcd01",
-  "baseStaging": "58cc8bb7b364e8240db1f96fde6bf5adf45ea5bd",
-  "baseTag": "v1.10.338-rc.1",
+  "baseStaging": "186f11bac7a5afc51c83c836ffe5558a508611b6",
+  "sourceSnapshot": "186f11bac7a5afc51c83c836ffe5558a508611b6",
   "tasks": [
     2191
   ],
-  "taskRepository": "ControleOnline/app-community",
+  "coveredIssues": [
+    "ControleOnline/api-platform-users#78",
+    "ControleOnline/ui-ppc#116",
+    "ControleOnline/ui-ppc#70",
+    "ControleOnline/api-platform-products#84",
+    "ControleOnline/app-community#2191"
+  ],
+  "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "47650a3d4003a64b93f166728315f64d81a9ca0e",
-    "ControleOnline/api-platform-common": "c36cb47a3035f1e4b4a7e92ae443ceb10de35d8b",
-    "ControleOnline/api-platform-integration": "8720d55155d683bbe43b1cdb70206dd6d2fd9a56"
+    "ControleOnline/api-community": "186f11bac7a5afc51c83c836ffe5558a508611b6"
   },
-  "modules": {
-    "controleonline/integration": "1.0.109-rc.1",
-    "controleonline/mcp": "1.0.87-rc.15",
-    "controleonline/products": "1.0.20-rc.1",
-    "controleonline/financial": "1.0.12",
-    "controleonline/orders": "1.0.18-rc.2",
-    "controleonline/common": "1.0.43-rc.1",
-    "controleonline/users": "1.0.23-rc.1",
-    "controleonline/queue": "1.0.9-rc.1"
-  },
-  "preserves": "rc/1.10.338-rc.1 (ui-ppc#70) and earlier staging RCs",
-  "validation": {
-    "rc1": "Base = staging (rc/1.10.338-rc.1) + composer pins controleonline/common 1.0.43-rc.1 (TranslateService pt-BR sentence keys, common#183/#185) and controleonline/integration 1.0.109-rc.1 (migration Version20261226070000), app-community#2191."
-  },
-  "extraTasks": [
-    "ControleOnline/api-platform-integration#500",
-    "ControleOnline/api-platform-orders#77",
-    "ControleOnline/api-platform-products#84",
-    "ControleOnline/api-platform-queue#24",
-    "ControleOnline/app-community#2084",
-    "ControleOnline/api-platform-integration#529"
-  ],
-  "preservedTasks": [
-    59,
-    70,
-    72,
-    75,
-    116,
-    406,
-    407,
-    413,
-    428,
-    429,
-    430,
-    431,
-    432,
-    433,
-    434,
-    435,
-    436,
-    476,
-    479,
-    921,
-    2164
-  ]
+  "policy": "agents-brain-community#649 / CON-1546: publicacao imediata (regra temporaria 22/12), homologacao dispensada (24/12), RC unico congelado com todo o staging (23/12)",
+  "force_deploy": true
 }
