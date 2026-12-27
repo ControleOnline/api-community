@@ -1,25 +1,23 @@
 {
-  "version": "1.10.346",
+  "version": "1.10.347",
   "rc": 1,
-  "branch": "rc/1.10.346-rc.1",
-  "baseMaster": "99d2009f3b8a489e2f9be592e175706da51c8c0d",
-  "baseTag": "v1.10.345",
+  "branch": "rc/1.10.347-rc.1",
+  "baseMaster": "8a254f46a4e1cadae0bdb18b076701e7cc6da7fa",
+  "baseTag": "v1.10.346",
   "tasks": [
-    534,
-    75
+    2090
   ],
-  "taskRepository": "ControleOnline/api-platform-integration",
+  "taskRepository": "ControleOnline/app-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "99d2009f3b8a489e2f9be592e175706da51c8c0d",
-    "ControleOnline/api-platform-integration": "d935e168b5cadb3fbfb74e127403f15b3f7203b2",
-    "ControleOnline/api-platform-products": "9b93db75f1de7f36580517557db1e50b3738ea92"
+    "ControleOnline/api-community": "8a254f46a4e1cadae0bdb18b076701e7cc6da7fa",
+    "ControleOnline/api-platform-integration": "a4a0ae00684a40d15638f4d28abf48ae9fd8b30e"
   },
   "modules": {
-    "controleonline/integration": "1.0.117",
-    "controleonline/products": "1.0.25"
+    "controleonline/integration": "1.0.118-rc.1"
   },
-  "preserves": "1.10.345 (bloco 3) com integration 1.0.117 (+ comando fulfillment:shipments) e products 1.0.25 (comando de vitrine por DBAL)",
-  "policy": "agents-brain-community#649 / ordem Luiz 26/12 18:22 (bloco 3 Jagunços/ML)",
-  "force_deploy": true
+  "preserves": "master 1.10.346 (integration 1.0.117, products 1.0.25), which supersedes staging 1.10.343",
+  "policy": "agents-brain-community#534 (Working + gates complete -> homologation)",
+  "force_deploy": true,
+  "baseStaging": "d75ec54cd7c2ba7f19b1cfdac5101551a8aeeb6d"
 }
