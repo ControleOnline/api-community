@@ -1,29 +1,25 @@
 {
-  "version": "1.10.345",
-  "rc": 2,
-  "branch": "rc/1.10.345-rc.2",
-  "baseMaster": "2228d2e2aed1121f5a4861157086d2008210b35b",
-  "baseTag": "v1.10.344",
+  "version": "1.10.346",
+  "rc": 1,
+  "branch": "rc/1.10.346-rc.1",
+  "baseMaster": "99d2009f3b8a489e2f9be592e175706da51c8c0d",
+  "baseTag": "v1.10.345",
   "tasks": [
     534,
-    145
+    75
   ],
   "taskRepository": "ControleOnline/api-platform-integration",
-  "relatedTasks": [
-    "ControleOnline/api-platform-products#75",
-    "ControleOnline/api-platform-products#25"
-  ],
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "2228d2e2aed1121f5a4861157086d2008210b35b",
-    "ControleOnline/api-platform-integration": "69fec8f17d14d9242580713503799f84fe855804",
-    "ControleOnline/api-platform-products": "00da0b4484f094e0db6435e44aa96039727797ab"
+    "ControleOnline/api-community": "99d2009f3b8a489e2f9be592e175706da51c8c0d",
+    "ControleOnline/api-platform-integration": "d935e168b5cadb3fbfb74e127403f15b3f7203b2",
+    "ControleOnline/api-platform-products": "9b93db75f1de7f36580517557db1e50b3738ea92"
   },
   "modules": {
-    "controleonline/integration": "1.0.116",
-    "controleonline/products": "1.0.24"
+    "controleonline/integration": "1.0.117",
+    "controleonline/products": "1.0.25"
   },
-  "preserves": "integration 1.0.116 contém 1.0.112 (bloco 5) e 1.0.114 (bloco 4); a 1.0.113 do bloco 2 (#147) ficou de fora porque quebra o boot do container (rc.1: baseline-checks em #1047); products 1.0.24 contém 1.0.22 (bloco 5) e 1.0.23 (bloco 4)",
+  "preserves": "1.10.345 (bloco 3) com integration 1.0.117 (+ comando fulfillment:shipments) e products 1.0.25 (comando de vitrine por DBAL)",
   "policy": "agents-brain-community#649 / ordem Luiz 26/12 18:22 (bloco 3 Jagunços/ML)",
   "force_deploy": true
 }
