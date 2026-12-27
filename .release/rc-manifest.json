@@ -1,27 +1,29 @@
 {
-  "version": "1.10.348",
+  "version": "1.10.349",
   "rc": 1,
-  "branch": "rc/1.10.348-rc.1",
+  "branch": "rc/1.10.349-rc.1",
   "baseMaster": "8a254f46a4e1cadae0bdb18b076701e7cc6da7fa",
   "baseTag": "v1.10.346",
   "tasks": [
-    2128
+    284
   ],
-  "taskRepository": "ControleOnline/app-community",
+  "taskRepository": "ControleOnline/api-platform-mcp",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "ca1bc9352d470c61608599029e75560a7aaac365",
-    "ControleOnline/api-platform-common": "5b568f661be0cb400c2ee2225624b52554b68c9f"
+    "ControleOnline/api-community": "a5f5fa8401e7fed2c4a118bbaf22c27586420cba",
+    "ControleOnline/api-platform-mcp": "886b2f22018ec67b94d2d2c32b80586d0b421823"
   },
   "modules": {
     "controleonline/common": "1.0.44-rc.1",
-    "controleonline/integration": "1.0.118-rc.1"
+    "controleonline/integration": "1.0.118-rc.1",
+    "controleonline/mcp": "1.0.87-rc.16"
   },
   "preservedTasks": [
-    2090
+    2090,
+    2128
   ],
-  "preserves": "staging rc/1.10.347-rc.1 (app-community#2090, integration 1.0.118-rc.1); only the common pin changes (1.0.43-rc.1 -> 1.0.44-rc.1, utf8mb4 migration for the log table)",
+  "preserves": "staging rc/1.10.348-rc.1 (app-community#2128, #2090); only the mcp pin changes (1.0.87-rc.15 -> 1.0.87-rc.16, api-platform-mcp#284 tenant company scope)",
   "policy": "agents-brain-community#534 (Working + gates complete -> homologation)",
   "force_deploy": false,
-  "baseStaging": "ca1bc9352d470c61608599029e75560a7aaac365"
+  "baseStaging": "a5f5fa8401e7fed2c4a118bbaf22c27586420cba"
 }
