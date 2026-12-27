@@ -1,30 +1,31 @@
 {
-  "version": "1.10.350",
+  "version": "1.10.351",
   "rc": 1,
-  "branch": "rc/1.10.350-rc.1",
+  "branch": "rc/1.10.351-rc.1",
   "baseMaster": "8a254f46a4e1cadae0bdb18b076701e7cc6da7fa",
   "baseTag": "v1.10.346",
   "tasks": [
-    2141
+    2182
   ],
   "taskRepository": "ControleOnline/app-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "07059e83fb29cb17a0f0c5060e97baaab9fccfdf",
-    "ControleOnline/api-platform-integration": "004288c69998a65948ad2c70f4c6faf902c89511"
+    "ControleOnline/api-community": "337ca696a579f5d9f324f5867484253bf397187f",
+    "ControleOnline/api-platform-integration": "54853dde3086e67798458d73d2d7a5f623a17587"
   },
   "modules": {
     "controleonline/common": "1.0.44-rc.1",
-    "controleonline/integration": "1.0.119-rc.1",
+    "controleonline/integration": "1.0.121-rc.2",
     "controleonline/mcp": "1.0.87-rc.16"
   },
   "preservedTasks": [
+    2141,
     2090,
     2128,
     284
   ],
-  "preserves": "staging rc/1.10.349-rc.1 (app-community#2128, #2090, api-platform-mcp#284); only the integration pin changes (1.0.118-rc.1 -> 1.0.119-rc.1, app-community#2141 product assistant endpoint + settings + pt-BR migrations)",
+  "preserves": "staging rc/1.10.350-rc.1 (app-community#2141, #2090, #2128, api-platform-mcp#284); only the integration pin changes (1.0.119-rc.1 -> 1.0.121-rc.2 = rc/1.0.121-rc.1 tip 54853dd, app-community#2182 ticket push once per phone)",
   "policy": "agents-brain-community#534 (Working + gates complete -> homologation)",
   "force_deploy": true,
-  "baseStaging": "07059e83fb29cb17a0f0c5060e97baaab9fccfdf"
+  "baseStaging": "337ca696a579f5d9f324f5867484253bf397187f"
 }
