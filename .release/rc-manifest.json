@@ -1,23 +1,24 @@
 {
-  "version": "1.10.352",
+  "version": "1.10.353",
   "rc": 1,
-  "branch": "rc/1.10.352-rc.1",
-  "baseMaster": "3348d2f94d55e6c768f8f49c978d3539079605e8",
-  "baseTag": "v1.10.346",
+  "branch": "rc/1.10.353-rc.1",
+  "baseMaster": "9e700933554e434ebef68f01682fc3f89024c572",
+  "baseStaging": "726c7a84a42adb8c537e444ba7dfc28a2746b8ed",
   "tasks": [
-    110
+    578
   ],
-  "taskRepository": "ControleOnline/api-platform-products",
+  "coveredIssues": [
+    "ControleOnline/ui-common#334"
+  ],
+  "taskRepository": "ControleOnline/api-platform-integration",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "3348d2f94d55e6c768f8f49c978d3539079605e8",
-    "ControleOnline/api-platform-products": "7841e98233e9ed49c11674d75bfbc6caee202036"
+    "ControleOnline/api-community": "726c7a84a42adb8c537e444ba7dfc28a2746b8ed",
+    "ControleOnline/api-platform-integration": "v1.0.122-rc.1"
   },
   "modules": {
-    "controleonline/products": "1.0.26"
+    "controleonline/integration": "1.0.122-rc.1"
   },
-  "preserves": "master rc/1.10.351-rc.1; só o pin products 1.0.25 -> 1.0.26 (comando products:inventory:report)",
-  "policy": "ordem Luiz 26/12 18:22 (bloco 9 Jagunços/ML)",
-  "force_deploy": true,
-  "baseStaging": "8be26fbd4f9b097663ff6fa534778c63cb174c25"
+  "preserves": "staging rc/1.10.352-rc.1 (products 1.0.26) + rc/1.10.351-rc.1; only the integration pin 1.0.121-rc.2 -> 1.0.122-rc.1 (migration Version20261227183000, pt-BR common/screen_error)",
+  "force_deploy": true
 }
