@@ -14,7 +14,7 @@
   "frozen": true,
   "repositories": {
     "ControleOnline/api-community": "726c7a84a42adb8c537e444ba7dfc28a2746b8ed",
-    "ControleOnline/api-platform-integration": "v1.0.122-rc.1"
+    "ControleOnline/api-platform-integration": "25792998bfc7aeadc805ac6bbef3cdec004e26c6"
   },
   "modules": {
     "controleonline/integration": "1.0.122-rc.1"
