@@ -1,29 +1,30 @@
 {
-  "version": "1.10.349",
+  "version": "1.10.350",
   "rc": 1,
-  "branch": "rc/1.10.349-rc.1",
+  "branch": "rc/1.10.350-rc.1",
   "baseMaster": "8a254f46a4e1cadae0bdb18b076701e7cc6da7fa",
   "baseTag": "v1.10.346",
   "tasks": [
-    284
+    2141
   ],
-  "taskRepository": "ControleOnline/api-platform-mcp",
+  "taskRepository": "ControleOnline/app-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "a5f5fa8401e7fed2c4a118bbaf22c27586420cba",
-    "ControleOnline/api-platform-mcp": "886b2f22018ec67b94d2d2c32b80586d0b421823"
+    "ControleOnline/api-community": "07059e83fb29cb17a0f0c5060e97baaab9fccfdf",
+    "ControleOnline/api-platform-integration": "004288c69998a65948ad2c70f4c6faf902c89511"
   },
   "modules": {
     "controleonline/common": "1.0.44-rc.1",
-    "controleonline/integration": "1.0.118-rc.1",
+    "controleonline/integration": "1.0.119-rc.1",
     "controleonline/mcp": "1.0.87-rc.16"
   },
   "preservedTasks": [
     2090,
-    2128
+    2128,
+    284
   ],
-  "preserves": "staging rc/1.10.348-rc.1 (app-community#2128, #2090); only the mcp pin changes (1.0.87-rc.15 -> 1.0.87-rc.16, api-platform-mcp#284 tenant company scope)",
+  "preserves": "staging rc/1.10.349-rc.1 (app-community#2128, #2090, api-platform-mcp#284); only the integration pin changes (1.0.118-rc.1 -> 1.0.119-rc.1, app-community#2141 product assistant endpoint + settings + pt-BR migrations)",
   "policy": "agents-brain-community#534 (Working + gates complete -> homologation)",
-  "force_deploy": false,
-  "baseStaging": "a5f5fa8401e7fed2c4a118bbaf22c27586420cba"
+  "force_deploy": true,
+  "baseStaging": "07059e83fb29cb17a0f0c5060e97baaab9fccfdf"
 }
