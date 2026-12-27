@@ -1,25 +1,31 @@
 {
-  "version": "1.10.346",
+  "version": "1.10.351",
   "rc": 1,
-  "branch": "rc/1.10.346-rc.1",
-  "baseMaster": "99d2009f3b8a489e2f9be592e175706da51c8c0d",
-  "baseTag": "v1.10.345",
+  "branch": "rc/1.10.351-rc.1",
+  "baseMaster": "8a254f46a4e1cadae0bdb18b076701e7cc6da7fa",
+  "baseTag": "v1.10.346",
   "tasks": [
-    534,
-    75
+    2182
   ],
-  "taskRepository": "ControleOnline/api-platform-integration",
+  "taskRepository": "ControleOnline/app-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "99d2009f3b8a489e2f9be592e175706da51c8c0d",
-    "ControleOnline/api-platform-integration": "d935e168b5cadb3fbfb74e127403f15b3f7203b2",
-    "ControleOnline/api-platform-products": "9b93db75f1de7f36580517557db1e50b3738ea92"
+    "ControleOnline/api-community": "337ca696a579f5d9f324f5867484253bf397187f",
+    "ControleOnline/api-platform-integration": "54853dde3086e67798458d73d2d7a5f623a17587"
   },
   "modules": {
-    "controleonline/integration": "1.0.117",
-    "controleonline/products": "1.0.25"
+    "controleonline/common": "1.0.44-rc.1",
+    "controleonline/integration": "1.0.121-rc.2",
+    "controleonline/mcp": "1.0.87-rc.16"
   },
-  "preserves": "1.10.345 (bloco 3) com integration 1.0.117 (+ comando fulfillment:shipments) e products 1.0.25 (comando de vitrine por DBAL)",
-  "policy": "agents-brain-community#649 / ordem Luiz 26/12 18:22 (bloco 3 Jagunços/ML)",
-  "force_deploy": true
+  "preservedTasks": [
+    2141,
+    2090,
+    2128,
+    284
+  ],
+  "preserves": "staging rc/1.10.350-rc.1 (app-community#2141, #2090, #2128, api-platform-mcp#284); only the integration pin changes (1.0.119-rc.1 -> 1.0.121-rc.2 = rc/1.0.121-rc.1 tip 54853dd, app-community#2182 ticket push once per phone)",
+  "policy": "agents-brain-community#534 (Working + gates complete -> homologation)",
+  "force_deploy": true,
+  "baseStaging": "337ca696a579f5d9f324f5867484253bf397187f"
 }
