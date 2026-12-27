@@ -1,31 +1,23 @@
 {
-  "version": "1.10.351",
+  "version": "1.10.352",
   "rc": 1,
-  "branch": "rc/1.10.351-rc.1",
-  "baseMaster": "8a254f46a4e1cadae0bdb18b076701e7cc6da7fa",
+  "branch": "rc/1.10.352-rc.1",
+  "baseMaster": "3348d2f94d55e6c768f8f49c978d3539079605e8",
   "baseTag": "v1.10.346",
   "tasks": [
-    2182
+    110
   ],
-  "taskRepository": "ControleOnline/app-community",
+  "taskRepository": "ControleOnline/api-platform-products",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "337ca696a579f5d9f324f5867484253bf397187f",
-    "ControleOnline/api-platform-integration": "54853dde3086e67798458d73d2d7a5f623a17587"
+    "ControleOnline/api-community": "3348d2f94d55e6c768f8f49c978d3539079605e8",
+    "ControleOnline/api-platform-products": "7841e98233e9ed49c11674d75bfbc6caee202036"
   },
   "modules": {
-    "controleonline/common": "1.0.44-rc.1",
-    "controleonline/integration": "1.0.121-rc.2",
-    "controleonline/mcp": "1.0.87-rc.16"
+    "controleonline/products": "1.0.26"
   },
-  "preservedTasks": [
-    2141,
-    2090,
-    2128,
-    284
-  ],
-  "preserves": "staging rc/1.10.350-rc.1 (app-community#2141, #2090, #2128, api-platform-mcp#284); only the integration pin changes (1.0.119-rc.1 -> 1.0.121-rc.2 = rc/1.0.121-rc.1 tip 54853dd, app-community#2182 ticket push once per phone)",
-  "policy": "agents-brain-community#534 (Working + gates complete -> homologation)",
+  "preserves": "master rc/1.10.351-rc.1; só o pin products 1.0.25 -> 1.0.26 (comando products:inventory:report)",
+  "policy": "ordem Luiz 26/12 18:22 (bloco 9 Jagunços/ML)",
   "force_deploy": true,
-  "baseStaging": "337ca696a579f5d9f324f5867484253bf397187f"
+  "baseStaging": "8be26fbd4f9b097663ff6fa534778c63cb174c25"
 }
