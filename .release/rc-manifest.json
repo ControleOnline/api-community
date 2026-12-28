@@ -1,27 +1,30 @@
 {
-  "version": "1.10.356",
+  "version": "1.10.357",
   "rc": 1,
-  "branch": "rc/1.10.356-rc.1",
-  "baseMaster": "343f790962deb2fe4f5ed066a4b3677cd0ba46c7",
-  "baseStaging": "dde8599cf269bf9c6c40f2f24d285c9215c764c0",
+  "branch": "rc/1.10.357-rc.1",
+  "baseMaster": "2feba55d3d9c3e9dedd7117315201efc2d0a4802",
   "tasks": [
-    584
+    196,
+    594,
+    589
   ],
   "coveredIssues": [
-    "ControleOnline/api-platform-integration#584",
-    "ControleOnline/app-community#2330"
+    "ControleOnline/api-platform-common#196",
+    "ControleOnline/api-platform-integration#594",
+    "ControleOnline/api-platform-integration#589",
+    "ControleOnline/app-community#2349"
   ],
   "taskRepository": "ControleOnline/api-platform-integration",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "343f790962deb2fe4f5ed066a4b3677cd0ba46c7",
-    "ControleOnline/api-platform-common": "33a55de21804fa78a90be07c405a9c922ab7159f",
-    "ControleOnline/api-platform-integration": "6866d858ef00b7382a6001d477d306921ecd16c1"
+    "ControleOnline/api-community": "2feba55d3d9c3e9dedd7117315201efc2d0a4802",
+    "ControleOnline/api-platform-common": "13c80a535a17a657620696308df1cf27ff7ee417",
+    "ControleOnline/api-platform-integration": "6bfbb520e4f03d079acf028a03190c631c04d5d9"
   },
   "modules": {
-    "controleonline/common": "1.0.45-rc.1",
-    "controleonline/integration": "1.0.124-rc.1"
+    "controleonline/common": "1.0.46-rc.1",
+    "controleonline/integration": "1.0.125-rc.1"
   },
-  "preserves": "master 1.10.355 (tree = staging; common 1.0.45-rc.1). Only integration 1.0.123-rc.1 -> 1.0.124-rc.1 (#584: POST labels com order_ids sincroniza só esses envios com o Mercado Livre). QA/Security/Design-UX aceitos em app-community#2330.",
+  "preserves": "master 1.10.356. Só common 1.0.45-rc.1 -> 1.0.46-rc.1 e integration 1.0.124-rc.1 -> 1.0.125-rc.1 (impressão assíncrona #594/#196, merge-duplicates --group #589). Merge autorizado pelo dono em 28/12.",
   "force_deploy": true
 }
