@@ -1,21 +1,29 @@
 {
-  "version": "1.10.354",
+  "version": "1.10.355",
   "rc": 1,
-  "branch": "rc/1.10.354-rc.1",
-  "baseMaster": "f90ca928ce8d0aed8af2a980ea33b6cba08c3ad3",
-  "baseStaging": "58ccc62fbe07a855c4f88cf24880684dc17dbca0",
+  "branch": "rc/1.10.355-rc.1",
+  "baseMaster": "165db1fac403169679e058983573d854ef3d61b7",
+  "baseStaging": "165db1fac403169679e058983573d854ef3d61b7",
   "tasks": [
-    87
+    192,
+    586
   ],
-  "taskRepository": "ControleOnline/api-platform-products",
+  "coveredIssues": [
+    "ControleOnline/api-platform-common#192",
+    "ControleOnline/api-platform-integration#586",
+    "ControleOnline/app-community#2339"
+  ],
+  "taskRepository": "ControleOnline/api-platform-integration",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "58ccc62fbe07a855c4f88cf24880684dc17dbca0",
-    "ControleOnline/api-platform-products": "2b44bdf4f9b0a23f854d8f93b43b7d84064be603"
+    "ControleOnline/api-community": "165db1fac403169679e058983573d854ef3d61b7",
+    "ControleOnline/api-platform-common": "33a55de21804fa78a90be07c405a9c922ab7159f",
+    "ControleOnline/api-platform-integration": "eb485ce9c431ca10628bd52ee41f271deb726401"
   },
   "modules": {
-    "controleonline/products": "1.0.27-rc.1"
+    "controleonline/common": "1.0.45-rc.1",
+    "controleonline/integration": "1.0.123-rc.1"
   },
-  "preserves": "staging rc/1.10.353-rc.1 (integration 1.0.122-rc.1) + rc/1.10.352-rc.1; only the products pin 1.0.26 -> 1.0.27-rc.1 (#87 stock balance movement listener + products:inventory:movements)",
+  "preserves": "master 1.10.354 (products 1.0.27-rc.1); only common 1.0.44-rc.1 -> 1.0.45-rc.1 and integration 1.0.122-rc.1 -> 1.0.123-rc.1 (print.spool acorda o aparelho pelo Firebase). QA/Security aceitos.",
   "force_deploy": true
 }
