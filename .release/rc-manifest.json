@@ -1,25 +1,29 @@
 {
-  "version": "1.10.358",
+  "version": "1.10.359",
   "rc": 1,
-  "branch": "rc/1.10.358-rc.1",
-  "baseMaster": "e52f866ceb94c0e62580ba3411f3966638fe5ddf",
+  "branch": "rc/1.10.359-rc.1",
+  "baseMaster": "25bdf0583c502418458477da9e1e58cd92dc5680",
   "tasks": [
-    607
+    352,
+    613,
+    22
   ],
   "coveredIssues": [
-    "ControleOnline/api-platform-integration#607"
+    "ControleOnline/api-platform-integration#352",
+    "ControleOnline/api-platform-integration#613",
+    "ControleOnline/ui-ppc#22"
   ],
   "taskRepository": "ControleOnline/api-platform-integration",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "e52f866ceb94c0e62580ba3411f3966638fe5ddf",
+    "ControleOnline/api-community": "25bdf0583c502418458477da9e1e58cd92dc5680",
     "ControleOnline/api-platform-common": "13c80a535a17a657620696308df1cf27ff7ee417",
-    "ControleOnline/api-platform-integration": "dd9d28a41f12f7031c5785242eff02a977a617de"
+    "ControleOnline/api-platform-integration": "e364aefbbcb310cb48819e8210e379cb42d12ae4"
   },
   "modules": {
     "controleonline/common": "1.0.46-rc.1",
-    "controleonline/integration": "1.0.126-rc.1"
+    "controleonline/integration": "1.0.127-rc.1"
   },
-  "preserves": "master 1.10.357. Só integration 1.0.125-rc.1 -> 1.0.126-rc.1 (#607: etiqueta repetida recusada no back-end).",
+  "preserves": "master 1.10.358. Só integration 1.0.126-rc.1 -> 1.0.127-rc.1 (Shopee/Amazon prontos em dry-run, lista do dia). Nada liga sozinho.",
   "force_deploy": true
 }
