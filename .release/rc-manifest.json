@@ -1,29 +1,23 @@
 {
-  "version": "1.10.360",
+  "version": "1.10.361",
   "rc": 1,
-  "branch": "rc/1.10.360-rc.1",
-  "baseMaster": "cb303329b24c150af42790a6f7c990ffd88096f6",
+  "branch": "rc/1.10.361-rc.1",
+  "baseMaster": "de81bd08e7eae5ad4ca8698e5759a09195cea137",
   "tasks": [
-    611,
-    620,
-    455
+    118
   ],
   "coveredIssues": [
-    "ControleOnline/api-platform-integration#611",
-    "ControleOnline/api-platform-integration#620",
-    "ControleOnline/api-platform-integration#455"
+    "ControleOnline/api-platform-products#118"
   ],
-  "taskRepository": "ControleOnline/api-platform-integration",
+  "taskRepository": "ControleOnline/api-platform-products",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "cb303329b24c150af42790a6f7c990ffd88096f6",
-    "ControleOnline/api-platform-common": "13c80a535a17a657620696308df1cf27ff7ee417",
-    "ControleOnline/api-platform-integration": "196edff8c4c83d55138a6ee7a9931add0fef82ab"
+    "ControleOnline/api-community": "de81bd08e7eae5ad4ca8698e5759a09195cea137",
+    "ControleOnline/api-platform-products": "0b4960fd50ca9e1533c5a061cd44b1a97144dae5"
   },
   "modules": {
-    "controleonline/common": "1.0.46-rc.1",
-    "controleonline/integration": "1.0.128-rc.1"
+    "controleonline/products": "1.0.28-rc.1"
   },
-  "preserves": "master 1.10.359. Só integration 1.0.127-rc.1 -> 1.0.128-rc.1 (NCM dry-run, Conectar Shopee/Amazon, OAuth via auth atrás de env).",
+  "preserves": "staging 1.10.360 (integration 1.0.128-rc.1 e demais pins). Só products 1.0.27-rc.1 -> 1.0.28-rc.1 (products:data:fix, #118).",
   "force_deploy": true
 }
