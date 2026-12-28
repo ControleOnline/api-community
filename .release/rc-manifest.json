@@ -1,24 +1,21 @@
 {
-  "version": "1.10.353",
+  "version": "1.10.354",
   "rc": 1,
-  "branch": "rc/1.10.353-rc.1",
-  "baseMaster": "9e700933554e434ebef68f01682fc3f89024c572",
-  "baseStaging": "726c7a84a42adb8c537e444ba7dfc28a2746b8ed",
+  "branch": "rc/1.10.354-rc.1",
+  "baseMaster": "f90ca928ce8d0aed8af2a980ea33b6cba08c3ad3",
+  "baseStaging": "58ccc62fbe07a855c4f88cf24880684dc17dbca0",
   "tasks": [
-    578
+    87
   ],
-  "coveredIssues": [
-    "ControleOnline/ui-common#334"
-  ],
-  "taskRepository": "ControleOnline/api-platform-integration",
+  "taskRepository": "ControleOnline/api-platform-products",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "726c7a84a42adb8c537e444ba7dfc28a2746b8ed",
-    "ControleOnline/api-platform-integration": "25792998bfc7aeadc805ac6bbef3cdec004e26c6"
+    "ControleOnline/api-community": "58ccc62fbe07a855c4f88cf24880684dc17dbca0",
+    "ControleOnline/api-platform-products": "2b44bdf4f9b0a23f854d8f93b43b7d84064be603"
   },
   "modules": {
-    "controleonline/integration": "1.0.122-rc.1"
+    "controleonline/products": "1.0.27-rc.1"
   },
-  "preserves": "staging rc/1.10.352-rc.1 (products 1.0.26) + rc/1.10.351-rc.1; only the integration pin 1.0.121-rc.2 -> 1.0.122-rc.1 (migration Version20261227183000, pt-BR common/screen_error)",
+  "preserves": "staging rc/1.10.353-rc.1 (integration 1.0.122-rc.1) + rc/1.10.352-rc.1; only the products pin 1.0.26 -> 1.0.27-rc.1 (#87 stock balance movement listener + products:inventory:movements)",
   "force_deploy": true
 }
