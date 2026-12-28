@@ -1,30 +1,25 @@
 {
-  "version": "1.10.357",
+  "version": "1.10.358",
   "rc": 1,
-  "branch": "rc/1.10.357-rc.1",
-  "baseMaster": "2feba55d3d9c3e9dedd7117315201efc2d0a4802",
+  "branch": "rc/1.10.358-rc.1",
+  "baseMaster": "e52f866ceb94c0e62580ba3411f3966638fe5ddf",
   "tasks": [
-    196,
-    594,
-    589
+    607
   ],
   "coveredIssues": [
-    "ControleOnline/api-platform-common#196",
-    "ControleOnline/api-platform-integration#594",
-    "ControleOnline/api-platform-integration#589",
-    "ControleOnline/app-community#2349"
+    "ControleOnline/api-platform-integration#607"
   ],
   "taskRepository": "ControleOnline/api-platform-integration",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "2feba55d3d9c3e9dedd7117315201efc2d0a4802",
+    "ControleOnline/api-community": "e52f866ceb94c0e62580ba3411f3966638fe5ddf",
     "ControleOnline/api-platform-common": "13c80a535a17a657620696308df1cf27ff7ee417",
-    "ControleOnline/api-platform-integration": "6bfbb520e4f03d079acf028a03190c631c04d5d9"
+    "ControleOnline/api-platform-integration": "dd9d28a41f12f7031c5785242eff02a977a617de"
   },
   "modules": {
     "controleonline/common": "1.0.46-rc.1",
-    "controleonline/integration": "1.0.125-rc.1"
+    "controleonline/integration": "1.0.126-rc.1"
   },
-  "preserves": "master 1.10.356. Só common 1.0.45-rc.1 -> 1.0.46-rc.1 e integration 1.0.124-rc.1 -> 1.0.125-rc.1 (impressão assíncrona #594/#196, merge-duplicates --group #589). Merge autorizado pelo dono em 28/12.",
+  "preserves": "master 1.10.357. Só integration 1.0.125-rc.1 -> 1.0.126-rc.1 (#607: etiqueta repetida recusada no back-end).",
   "force_deploy": true
 }
