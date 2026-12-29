@@ -1,17 +1,23 @@
 {
-  "version": "1.10.365",
+  "version": "1.10.366",
   "rc": 1,
-  "branch": "rc/1.10.365-rc.1",
-  "baseMaster": "b5c7e8611cbaee5532a25f4e33ebf0dedfb2f397",
-  "tasks": [200],
-  "coveredIssues": ["ControleOnline/api-platform-common#200"],
-  "taskRepository": "ControleOnline/api-platform-common",
+  "branch": "rc/1.10.366-rc.1",
+  "baseMaster": "9d7bbed196a83eb3640a847f33c68284e828c806",
+  "tasks": [
+    637
+  ],
+  "coveredIssues": [
+    "ControleOnline/api-platform-integration#637"
+  ],
+  "taskRepository": "ControleOnline/api-platform-integration",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "b5c7e8611cbaee5532a25f4e33ebf0dedfb2f397",
-    "ControleOnline/api-platform-common": "39c72d0d8f959802d2ae5230391e9640a3221bec"
+    "ControleOnline/api-community": "9d7bbed196a83eb3640a847f33c68284e828c806",
+    "ControleOnline/api-platform-integration": "5e5eadcc2ce216086f0df873701188b496b54d88"
   },
-  "modules": {"controleonline/common": "1.0.47-rc.1"},
-  "preserves": "master 1.10.364. Só common 1.0.46-rc.1 -> 1.0.47-rc.1 (claim atômico de spool + migration Version20261228120000 nos tenants). Urgente: etiqueta dupla (Kim, 28/12).",
+  "modules": {
+    "controleonline/integration": "1.0.129-rc.1"
+  },
+  "preserves": "master 1.10.365. Só integration 1.0.128-rc.1 -> 1.0.129-rc.1 (PR #638: etiqueta liberada e já marcada printed pelo ML imprime sozinha; caso 21:01 de 28/12).",
   "force_deploy": true
 }
