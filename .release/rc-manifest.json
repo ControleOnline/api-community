@@ -1,23 +1,26 @@
 {
-  "version": "1.10.367",
+  "version": "1.10.370",
   "rc": 1,
-  "branch": "rc/1.10.367-rc.1",
-  "baseMaster": "d8e4635c98f24a2e3f2c8ed4d352bddc7111ce51",
+  "branch": "rc/1.10.370-rc.1",
+  "baseMaster": "61b1239e70f65a75ffa2fc8fe42bf01bb50c4bd1",
+  "baseStaging": "16b88e53ccaf580968ea9aabce17ed9c045404e6",
   "tasks": [
-    196
+    630
   ],
   "coveredIssues": [
-    "ControleOnline/api-platform-common#196"
+    "ControleOnline/api-platform-integration#630",
+    "ControleOnline/ui-default#99"
   ],
-  "taskRepository": "ControleOnline/api-platform-common",
+  "taskRepository": "ControleOnline/api-platform-integration",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "d8e4635c98f24a2e3f2c8ed4d352bddc7111ce51",
-    "ControleOnline/api-platform-common": "ea24e2d8411588ae4856802e4168826cf3400823"
+    "ControleOnline/api-community": "16b88e53ccaf580968ea9aabce17ed9c045404e6",
+    "ControleOnline/api-platform-integration": "2739b0f51565f74c693ae7681cc2462586850c49"
   },
   "modules": {
+    "controleonline/integration": "1.0.132-rc.1",
     "controleonline/common": "1.0.48-rc.1"
   },
-  "preserves": "master 1.10.366 (integration 1.0.129-rc.1, common 1.0.47-rc.1). Só common 1.0.47-rc.1 -> 1.0.48-rc.1 (api-platform-common PR #203: refactor do PrintService em src/Service/Print/*, mesma API pública).",
+  "preserves": "staging 1.10.367 (common 1.0.48-rc.1, api-platform-common#196) + master 1.10.368 (integration 1.0.130 = bloco webhook já em produção, contido em 1.0.132-rc.1). Só muda o pin integration 1.0.129-rc.1 -> 1.0.132-rc.1 (migrations pt-BR Version20261229030000/Version20261229060000 de ui-default#99). 1.10.368/1.10.369 já reservados por RCs abertas.",
   "force_deploy": true
 }
