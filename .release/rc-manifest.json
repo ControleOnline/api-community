@@ -1,23 +1,18 @@
 {
-  "version": "1.10.372",
+  "version": "1.10.306",
   "rc": 1,
-  "branch": "rc/1.10.372-rc.1",
-  "baseMaster": "dc35b46752bfb36689207d64ac6ae3afe62a5307",
-  "tasks": [99],
-  "coveredIssues": [
-    "ControleOnline/ui-default#99"
+  "branch": "rc/1.10.306-rc.1",
+  "baseMaster": "7dcdbeaea460cae6d45384f55efd49f3b052c78d",
+  "baseTag": "v1.10.304",
+  "tasks": [
+    935
   ],
-  "taskRepository": "ControleOnline/ui-default",
+  "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "dc35b46752bfb36689207d64ac6ae3afe62a5307",
-    "ControleOnline/api-platform-integration": "2739b0f51565f74c693ae7681cc2462586850c49"
+    "ControleOnline/api-community": "ead763ddd2d8dca6d39f75ed394f949bfd014701"
   },
-  "modules": {
-    "controleonline/integration": "1.0.132-rc.1"
-  },
-  "supersedes": "rc/1.10.370-rc.1 (PR #1100 em staging; atras de master 1.10.371). Mesma mudanca homologada: so integration 1.0.131-rc.1 -> 1.0.132-rc.1 (mesmo tag v1.0.132-rc.1 que roda em staging).",
-  "preserves": "master 1.10.371 (common 1.0.48-rc.1).",
-  "force_deploy": true,
-  "approval": "Regra temporaria do Luiz 24/12 18:19 (agents-brain-community#639/#640), CON-1776"
+  "validation": {
+    "rc1": "Hotfix queue 1.0.8 migracao matriz seed orfao (#935). PR #947 dev."
+  }
 }
