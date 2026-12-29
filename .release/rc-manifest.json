@@ -1,20 +1,20 @@
 {
-  "version": "1.10.379",
+  "version": "1.10.380",
   "rc": 1,
-  "branch": "rc/1.10.379-rc.1",
-  "baseMaster": "0aa9444e533cd476150464a3d7ded6353bdb60af",
+  "branch": "rc/1.10.380-rc.1",
+  "baseMaster": "45bd7576c59c649401181dac75197c8f897767f0",
   "baseTag": "v1.10.372",
   "tasks": [
-    1114
+    1023
   ],
   "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "0aa9444e533cd476150464a3d7ded6353bdb60af"
+    "ControleOnline/api-community": "45bd7576c59c649401181dac75197c8f897767f0"
   },
   "composition": {
-    "task-1114": [
-      "c8dbe152ddf3af5c81219aae6d26800ebc64c8bb"
+    "integration": [
+      "1.0.137-rc.1"
     ]
   }
 }
