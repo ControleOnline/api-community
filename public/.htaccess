@@ -29,3 +29,7 @@
 
 AddType text/javascript .js
 AddType text/javascript .mjs
+<IfModule LiteSpeed>
+    # /docs (Swagger UI) precisa de ~260M; o padrao do servidor e 128M (#1097).
+    php_value memory_limit 512M
+</IfModule>
