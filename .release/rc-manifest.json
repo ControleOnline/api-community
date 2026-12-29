@@ -1,23 +1,23 @@
 {
-  "version": "1.10.363",
+  "version": "1.10.364",
   "rc": 1,
-  "branch": "rc/1.10.363-rc.1",
-  "baseMaster": "6f0a36ecc57c2f93e33a873a1fc37ab297927c8d",
+  "branch": "rc/1.10.364-rc.1",
+  "baseMaster": "d97a359ad3a3439966d3102f8e5e40f94bf46417",
   "tasks": [
-    108
+    118
   ],
   "coveredIssues": [
-    "ControleOnline/api-platform-users#108"
+    "ControleOnline/api-platform-products#118"
   ],
-  "taskRepository": "ControleOnline/api-platform-users",
+  "taskRepository": "ControleOnline/api-platform-products",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "6f0a36ecc57c2f93e33a873a1fc37ab297927c8d",
-    "ControleOnline/api-platform-users": "977935a2488de2bd9c1483aef0583dcac3982d6e"
+    "ControleOnline/api-community": "d97a359ad3a3439966d3102f8e5e40f94bf46417",
+    "ControleOnline/api-platform-products": "98749941bb6b70a1bfd1187c43e59261638a0cc7"
   },
   "modules": {
-    "controleonline/users": "1.0.24-rc.1"
+    "controleonline/products": "1.0.28-rc.1"
   },
-  "preserves": "master 1.10.360. Só users 1.0.23-rc.1 -> 1.0.24-rc.1 (consentimento OAuth MCP com company_ids, #108), o mesmo artefato homologado em staging 1.10.362-rc.1. products 1.0.28-rc.1 do staging fica fora (products#118 ainda em Working, Security pendente).",
+  "preserves": "master 1.10.363. Só products 1.0.27-rc.1 -> 1.0.28-rc.1 (contagem física de estoque, #118), o mesmo artefato homologado em staging 1.10.362-rc.1 (d498f20). Com isso master == staging em conteúdo.",
   "force_deploy": true
 }
