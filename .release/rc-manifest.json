@@ -1,23 +1,23 @@
 {
-  "version": "1.10.374",
+  "version": "1.10.375",
   "rc": 1,
-  "branch": "rc/1.10.374-rc.1",
-  "baseMaster": "b38340dc5e75ee5acc73f32c38c7ace23dda8b33",
+  "branch": "rc/1.10.375-rc.1",
+  "baseMaster": "ba9695690f870d3c2db2827b14469e1f985912d7",
   "tasks": [
-    660
+    666
   ],
   "coveredIssues": [
-    "ControleOnline/api-platform-integration#660"
+    "ControleOnline/api-platform-integration#666"
   ],
   "taskRepository": "ControleOnline/api-platform-integration",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-platform-integration": "d582f411bf0f328797a899ddcc75fe8d7df32156"
+    "ControleOnline/api-platform-integration": "28bb21ddfb4ae657f81903986fe08401f59000cc"
   },
   "modules": {
-    "controleonline/integration": "1.0.134-rc.1"
+    "controleonline/integration": "1.0.135-rc.1"
   },
-  "preserves": "master 1.10.373 (integration 1.0.133-rc.1 -> 1.0.134-rc.1, só #660: Embalados mantém envio ainda não coletado).",
+  "preserves": "master 1.10.374 (integration 1.0.134-rc.1 -> 1.0.135-rc.1, só #666: Reconferir na separação).",
   "force_deploy": true,
   "approval": "Regra temporaria do Luiz 24/12 18:19 (agents-brain-community#639/#640), CON-1776"
 }
