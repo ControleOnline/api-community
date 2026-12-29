@@ -1,25 +1,23 @@
 {
-  "version": "1.10.371",
+  "version": "1.10.372",
   "rc": 1,
-  "branch": "rc/1.10.371-rc.1",
-  "baseMaster": "75fec25112e50f3f7abbd0679f0d4844bc4cb88c",
-  "tasks": [
-    648
-  ],
+  "branch": "rc/1.10.372-rc.1",
+  "baseMaster": "dc35b46752bfb36689207d64ac6ae3afe62a5307",
+  "tasks": [99],
   "coveredIssues": [
-    "ControleOnline/api-platform-integration#648"
+    "ControleOnline/ui-default#99"
   ],
-  "taskRepository": "ControleOnline/api-platform-integration",
+  "taskRepository": "ControleOnline/ui-default",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "75fec25112e50f3f7abbd0679f0d4844bc4cb88c",
-    "ControleOnline/api-platform-integration": "a6e433ce34a4b9987092ae33cacc06bc402fe997"
+    "ControleOnline/api-community": "dc35b46752bfb36689207d64ac6ae3afe62a5307",
+    "ControleOnline/api-platform-integration": "2739b0f51565f74c693ae7681cc2462586850c49"
   },
   "modules": {
-    "controleonline/integration": "1.0.131-rc.1"
+    "controleonline/integration": "1.0.132-rc.1"
   },
-  "supersedes": "rc/1.10.367-rc.1 (PR #1092, conflito com master 1.10.368). Mesma mudanca homologada: so common 1.0.47-rc.1 -> 1.0.48-rc.1 (mesmo SHA ea24e2d em homologacao via 1.10.367).",
-  "preserves": "master 1.10.369. Só integration 1.0.130-rc.1 -> 1.0.131-rc.1 (URLs de webhook/callback do w via webhook.controleonline.com).",
+  "supersedes": "rc/1.10.370-rc.1 (PR #1100 em staging; atras de master 1.10.371). Mesma mudanca homologada: so integration 1.0.131-rc.1 -> 1.0.132-rc.1 (mesmo tag v1.0.132-rc.1 que roda em staging).",
+  "preserves": "master 1.10.371 (common 1.0.48-rc.1).",
   "force_deploy": true,
-  "approval": "Regra temporaria do Luiz 24/12 18:19 (agents-brain-community#639/#640), CON-1774"
+  "approval": "Regra temporaria do Luiz 24/12 18:19 (agents-brain-community#639/#640), CON-1776"
 }
