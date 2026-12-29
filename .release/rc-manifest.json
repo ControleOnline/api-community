@@ -1,26 +1,32 @@
 {
-  "version": "1.10.370",
+  "version": "1.10.376",
   "rc": 1,
-  "branch": "rc/1.10.370-rc.1",
-  "baseMaster": "61b1239e70f65a75ffa2fc8fe42bf01bb50c4bd1",
-  "baseStaging": "16b88e53ccaf580968ea9aabce17ed9c045404e6",
+  "branch": "rc/1.10.376-rc.1",
+  "baseMaster": "1d1b4dbbafa61c93eb81dd4b789268fe26cb6620",
+  "baseStaging": "1b317bf3ad0503f82aeabbdc18ab572f5300252d",
   "tasks": [
-    630
+    1064
   ],
   "coveredIssues": [
-    "ControleOnline/api-platform-integration#630",
-    "ControleOnline/ui-default#99"
+    "ControleOnline/api-community#1064",
+    "ControleOnline/api-auth#13"
   ],
-  "taskRepository": "ControleOnline/api-platform-integration",
+  "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "16b88e53ccaf580968ea9aabce17ed9c045404e6",
-    "ControleOnline/api-platform-integration": "2739b0f51565f74c693ae7681cc2462586850c49"
+    "ControleOnline/api-community": "6b9a0db1f48bd955512c12646504ec01a8290304",
+    "ControleOnline/api-auth": "d47ed540bd37ee888b5e51a7459a5f7031853f5c"
+  },
+  "composition": {
+    "task-1064": [
+      "594fe25138b54e4e346ee04f3b137fdfcbc0ca03",
+      "6b9a0db1f48bd955512c12646504ec01a8290304"
+    ]
   },
   "modules": {
     "controleonline/integration": "1.0.132-rc.1",
     "controleonline/common": "1.0.48-rc.1"
   },
-  "preserves": "staging 1.10.367 (common 1.0.48-rc.1, api-platform-common#196) + master 1.10.368 (integration 1.0.130 = bloco webhook já em produção, contido em 1.0.132-rc.1). Só muda o pin integration 1.0.129-rc.1 -> 1.0.132-rc.1 (migrations pt-BR Version20261229030000/Version20261229060000 de ui-default#99). 1.10.368/1.10.369 já reservados por RCs abertas.",
+  "preserves": "staging 1.10.370 (rc/1.10.370-rc.1: integration 1.0.132-rc.1, common 1.0.48-rc.1, users/products RCs). Adds only the #1064 SSO 4/5 commits (cherry-pick -x of 594fe251, 6b9a0db1); no composer pin change. Paired with api-auth rc/0.1.2-rc.1. 1.10.373-1.10.375 reserved by other open RCs.",
   "force_deploy": true
 }
