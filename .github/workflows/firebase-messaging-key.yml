@@ -1,0 +1,80 @@
+name: Rotate Firebase messaging key (OIDC)
+
+# Gera uma chave nova da conta firebase-adminsdk do projeto controleonline-messaging via
+# federação OIDC do GitHub (provedor github-api-community: só este repositório, só master),
+# grava FIREBASE_MESSAGING_SERVICE_ACCOUNT (base64) e FIREBASE_MESSAGING_DATABASE_URL no
+# .env.local da API de produção e apaga as chaves antigas. Nenhuma chave fica no GitHub.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  id-token: write
+
+concurrency:
+  group: firebase-messaging-key
+  cancel-in-progress: false
+
+env:
+  WIF_PROVIDER: projects/754724531718/locations/global/workloadIdentityPools/github-actions/providers/github-api-community
+  SA_EMAIL: firebase-adminsdk-fbsvc@controleonline-messaging.iam.gserviceaccount.com
+  GCP_PROJECT: controleonline-messaging
+  DATABASE_URL: https://controleonline-messaging-default-rtdb.firebaseio.com
+
+jobs:
+  rotate:
+    if: github.ref == 'refs/heads/master'
+    runs-on: ubuntu-latest
+    environment: production
+    timeout-minutes: 10
+    steps:
+      - uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: ${{ env.WIF_PROVIDER }}
+          project_id: ${{ env.GCP_PROJECT }}
+      - uses: google-github-actions/setup-gcloud@v2
+      - name: Gerar chave
+        run: |
+          set -eu
+          umask 077
+          gcloud iam service-accounts keys create "$RUNNER_TEMP/fb.json" --iam-account "$SA_EMAIL" --project "$GCP_PROJECT" --quiet
+          b64=$(base64 -w0 "$RUNNER_TEMP/fb.json")
+          echo "::add-mask::$b64"
+          echo "FB_SA_B64=$b64" >> "$GITHUB_ENV"
+          python3 -c 'import json,sys; d=json.load(open(sys.argv[1])); print("key_id:", d["private_key_id"][:8]+"…")' "$RUNNER_TEMP/fb.json"
+      - name: Gravar no .env.local da produção
+        uses: appleboy/ssh-action@v1.2.0
+        env:
+          FB_DB_URL: ${{ env.DATABASE_URL }}
+        with:
+          host: ${{ secrets.API_HOST }}
+          username: ${{ secrets.USER }}
+          key: ${{ secrets.CONTROLEONLINE }}
+          port: ${{ secrets.PORT }}
+          proxy_host: ${{ secrets.DEV_HOST }}
+          proxy_username: ${{ secrets.DEV_USER }}
+          proxy_password: ${{ secrets.DEV_PASS }}
+          proxy_port: 22
+          envs: FB_SA_B64,FB_DB_URL
+          script: |
+            set -eu
+            cd ~/sistemas/controleonline/api
+            f=.env.local
+            cp -p "$f" "$f.bak-firebase-messaging"
+            tmp=$(mktemp)
+            grep -v -E '^(FIREBASE_MESSAGING_SERVICE_ACCOUNT|FIREBASE_MESSAGING_DATABASE_URL)=' "$f" > "$tmp" || true
+            printf 'FIREBASE_MESSAGING_SERVICE_ACCOUNT=%s\nFIREBASE_MESSAGING_DATABASE_URL=%s\n' "$FB_SA_B64" "$FB_DB_URL" >> "$tmp"
+            cat "$tmp" > "$f"
+            rm -f "$tmp"
+            /opt/alt/php85/usr/bin/php bin/console cache:clear --env=prod --no-debug >/dev/null
+            echo "env atualizado: $(grep -c '^FIREBASE_MESSAGING_' "$f") linhas"
+      - name: Apagar chaves antigas
+        run: |
+          set -eu
+          new=$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1]))["private_key_id"])' "$RUNNER_TEMP/fb.json")
+          for k in $(gcloud iam service-accounts keys list --iam-account "$SA_EMAIL" --managed-by user --format 'value(name.basename())'); do
+            [ "$k" = "$new" ] || gcloud iam service-accounts keys delete "$k" --iam-account "$SA_EMAIL" --quiet
+          done
+      - name: Limpar
+        if: always()
+        run: rm -f "$RUNNER_TEMP/fb.json"
