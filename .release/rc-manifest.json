@@ -1,24 +1,23 @@
 {
-  "version": "1.10.362",
+  "version": "1.10.367",
   "rc": 1,
-  "branch": "rc/1.10.362-rc.1",
-  "baseMaster": "6f0a36ecc57c2f93e33a873a1fc37ab297927c8d",
-  "baseStaging": "fcf1da59f55f9ac243ef17411046590ee50aea53",
+  "branch": "rc/1.10.367-rc.1",
+  "baseMaster": "d8e4635c98f24a2e3f2c8ed4d352bddc7111ce51",
   "tasks": [
-    108
+    196
   ],
   "coveredIssues": [
-    "ControleOnline/api-platform-users#108"
+    "ControleOnline/api-platform-common#196"
   ],
-  "taskRepository": "ControleOnline/api-platform-users",
+  "taskRepository": "ControleOnline/api-platform-common",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "fcf1da59f55f9ac243ef17411046590ee50aea53",
-    "ControleOnline/api-platform-users": "977935a2488de2bd9c1483aef0583dcac3982d6e"
+    "ControleOnline/api-community": "d8e4635c98f24a2e3f2c8ed4d352bddc7111ce51",
+    "ControleOnline/api-platform-common": "ea24e2d8411588ae4856802e4168826cf3400823"
   },
   "modules": {
-    "controleonline/users": "1.0.24-rc.1"
+    "controleonline/common": "1.0.48-rc.1"
   },
-  "preserves": "staging 1.10.361 (products 1.0.28-rc.1, #118, e demais pins). Só users 1.0.23-rc.1 -> 1.0.24-rc.1 (consentimento OAuth MCP com company_ids, #108).",
+  "preserves": "master 1.10.366 (integration 1.0.129-rc.1, common 1.0.47-rc.1). Só common 1.0.47-rc.1 -> 1.0.48-rc.1 (api-platform-common PR #203: refactor do PrintService em src/Service/Print/*, mesma API pública).",
   "force_deploy": true
 }
