@@ -1,32 +1,20 @@
 {
-  "version": "1.10.376",
+  "version": "1.10.381",
   "rc": 1,
-  "branch": "rc/1.10.376-rc.1",
-  "baseMaster": "1d1b4dbbafa61c93eb81dd4b789268fe26cb6620",
-  "baseStaging": "1b317bf3ad0503f82aeabbdc18ab572f5300252d",
+  "branch": "rc/1.10.381-rc.1",
+  "baseMaster": "5c3837cfcff5d457df13d4fc1ed1154b08fc5736",
+  "baseTag": "v1.10.378",
   "tasks": [
-    1064
-  ],
-  "coveredIssues": [
-    "ControleOnline/api-community#1064",
-    "ControleOnline/api-auth#13"
+    1114
   ],
   "taskRepository": "ControleOnline/api-community",
   "frozen": true,
-  "repositories": {
-    "ControleOnline/api-community": "6b9a0db1f48bd955512c12646504ec01a8290304",
-    "ControleOnline/api-auth": "d47ed540bd37ee888b5e51a7459a5f7031853f5c"
-  },
-  "composition": {
-    "task-1064": [
-      "594fe25138b54e4e346ee04f3b137fdfcbc0ca03",
-      "6b9a0db1f48bd955512c12646504ec01a8290304"
+  "picks": {
+    "1114": [
+      "7058275737105ba7b4439282c312ef821473d0a7"
     ]
   },
-  "modules": {
-    "controleonline/integration": "1.0.132-rc.1",
-    "controleonline/common": "1.0.48-rc.1"
-  },
-  "preserves": "staging 1.10.370 (rc/1.10.370-rc.1: integration 1.0.132-rc.1, common 1.0.48-rc.1, users/products RCs). Adds only the #1064 SSO 4/5 commits (cherry-pick -x of 594fe251, 6b9a0db1); no composer pin change. Paired with api-auth rc/0.1.2-rc.1. 1.10.373-1.10.375 reserved by other open RCs.",
-  "force_deploy": true
+  "repositories": {
+    "ControleOnline/api-community": "5c3837cfcff5d457df13d4fc1ed1154b08fc5736"
+  }
 }
