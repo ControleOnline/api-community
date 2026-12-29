@@ -1,23 +1,23 @@
 {
-  "version": "1.10.372",
+  "version": "1.10.373",
   "rc": 1,
-  "branch": "rc/1.10.372-rc.1",
-  "baseMaster": "dc35b46752bfb36689207d64ac6ae3afe62a5307",
-  "tasks": [99],
-  "coveredIssues": [
-    "ControleOnline/ui-default#99"
+  "branch": "rc/1.10.373-rc.1",
+  "baseMaster": "e5a818d4a60e060c70cec8e65f5510af2a5fafe0",
+  "tasks": [
+    655
   ],
-  "taskRepository": "ControleOnline/ui-default",
+  "coveredIssues": [
+    "ControleOnline/api-platform-integration#655"
+  ],
+  "taskRepository": "ControleOnline/api-platform-integration",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "dc35b46752bfb36689207d64ac6ae3afe62a5307",
-    "ControleOnline/api-platform-integration": "2739b0f51565f74c693ae7681cc2462586850c49"
+    "ControleOnline/api-platform-integration": "80bf120554efc447cccbaf7a91a0cfabc9ae7313"
   },
   "modules": {
-    "controleonline/integration": "1.0.132-rc.1"
+    "controleonline/integration": "1.0.133-rc.1"
   },
-  "supersedes": "rc/1.10.370-rc.1 (PR #1100 em staging; atras de master 1.10.371). Mesma mudanca homologada: so integration 1.0.131-rc.1 -> 1.0.132-rc.1 (mesmo tag v1.0.132-rc.1 que roda em staging).",
-  "preserves": "master 1.10.371 (common 1.0.48-rc.1).",
+  "preserves": "master 1.10.372 (integration 1.0.132-rc.1 -> 1.0.133-rc.1, só #655).",
   "force_deploy": true,
   "approval": "Regra temporaria do Luiz 24/12 18:19 (agents-brain-community#639/#640), CON-1776"
 }
