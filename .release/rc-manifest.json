@@ -1,23 +1,17 @@
 {
-  "version": "1.10.364",
+  "version": "1.10.365",
   "rc": 1,
-  "branch": "rc/1.10.364-rc.1",
-  "baseMaster": "d97a359ad3a3439966d3102f8e5e40f94bf46417",
-  "tasks": [
-    118
-  ],
-  "coveredIssues": [
-    "ControleOnline/api-platform-products#118"
-  ],
-  "taskRepository": "ControleOnline/api-platform-products",
+  "branch": "rc/1.10.365-rc.1",
+  "baseMaster": "b5c7e8611cbaee5532a25f4e33ebf0dedfb2f397",
+  "tasks": [200],
+  "coveredIssues": ["ControleOnline/api-platform-common#200"],
+  "taskRepository": "ControleOnline/api-platform-common",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "d97a359ad3a3439966d3102f8e5e40f94bf46417",
-    "ControleOnline/api-platform-products": "98749941bb6b70a1bfd1187c43e59261638a0cc7"
+    "ControleOnline/api-community": "b5c7e8611cbaee5532a25f4e33ebf0dedfb2f397",
+    "ControleOnline/api-platform-common": "39c72d0d8f959802d2ae5230391e9640a3221bec"
   },
-  "modules": {
-    "controleonline/products": "1.0.28-rc.1"
-  },
-  "preserves": "master 1.10.363. Só products 1.0.27-rc.1 -> 1.0.28-rc.1 (contagem física de estoque, #118), o mesmo artefato homologado em staging 1.10.362-rc.1 (d498f20). Com isso master == staging em conteúdo.",
+  "modules": {"controleonline/common": "1.0.47-rc.1"},
+  "preserves": "master 1.10.364. Só common 1.0.46-rc.1 -> 1.0.47-rc.1 (claim atômico de spool + migration Version20261228120000 nos tenants). Urgente: etiqueta dupla (Kim, 28/12).",
   "force_deploy": true
 }
