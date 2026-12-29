@@ -1,34 +1,19 @@
 {
-  "version": "1.10.368",
+  "version": "1.10.369",
   "rc": 1,
-  "branch": "rc/1.10.368-rc.1",
-  "baseMaster": "d8e4635c98f24a2e3f2c8ed4d352bddc7111ce51",
-  "tasks": [
-    455,
-    486,
-    487
-  ],
-  "coveredIssues": [
-    "ControleOnline/api-platform-integration#455",
-    "ControleOnline/api-platform-integration#486",
-    "ControleOnline/api-platform-integration#487",
-    "ControleOnline/api-platform-integration#488",
-    "ControleOnline/api-platform-integration#489",
-    "ControleOnline/api-platform-integration#490",
-    "ControleOnline/api-platform-integration#491",
-    "ControleOnline/api-platform-integration#492",
-    "ControleOnline/api-platform-integration#493",
-    "ControleOnline/api-platform-integration#494"
-  ],
-  "taskRepository": "ControleOnline/api-platform-integration",
+  "branch": "rc/1.10.369-rc.1",
+  "baseMaster": "61b1239e70f65a75ffa2fc8fe42bf01bb50c4bd1",
+  "tasks": [196],
+  "coveredIssues": ["ControleOnline/api-platform-common#196"],
+  "taskRepository": "ControleOnline/api-platform-common",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "d8e4635c98f24a2e3f2c8ed4d352bddc7111ce51",
-    "ControleOnline/api-platform-integration": "de5d69da7de227d8ee51ab3e633857bfdba8e83d"
+    "ControleOnline/api-community": "61b1239e70f65a75ffa2fc8fe42bf01bb50c4bd1",
+    "ControleOnline/api-platform-common": "ea24e2d8411588ae4856802e4168826cf3400823"
   },
-  "modules": {
-    "controleonline/integration": "1.0.130-rc.1"
-  },
-  "preserves": "master 1.10.366 (1.10.367 é outro RC em homologação, common#196, não incluído). Só integration 1.0.129-rc.1 -> 1.0.130-rc.1 (bloco webhook; /webhook/internal/v1/batch responde 404 até WEBHOOK_WORKER_TOKEN e WEBHOOK_WORKER_ALLOWED_IPS existirem). Migration da consolidação central não roda no deploy (só tenants); tabela criada no primeiro uso.",
-  "force_deploy": true
+  "modules": {"controleonline/common": "1.0.48-rc.1"},
+  "supersedes": "rc/1.10.367-rc.1 (PR #1092, conflito com master 1.10.368). Mesma mudanca homologada: so common 1.0.47-rc.1 -> 1.0.48-rc.1 (mesmo SHA ea24e2d em homologacao via 1.10.367).",
+  "preserves": "master 1.10.368 (integration 1.0.130-rc.1, common 1.0.47-rc.1).",
+  "force_deploy": true,
+  "approval": "Regra temporaria do Luiz 24/12 18:19 (agents-brain-community#639/#640), CON-1774"
 }
