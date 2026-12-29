@@ -1,24 +1,26 @@
 {
   "version": "1.10.383",
-  "rc": 1,
-  "branch": "rc/1.10.383-rc.1",
+  "rc": 2,
+  "branch": "rc/1.10.383-rc.2",
   "baseMaster": "91d33b955f951bcaa1ad0c24983a626f2be1a9f0",
   "tasks": [
-    677
+    677,
+    681
   ],
   "coveredIssues": [
     "ControleOnline/api-platform-integration#677",
+    "ControleOnline/api-platform-integration#681",
     "ControleOnline/ui-ppc#200"
   ],
   "taskRepository": "ControleOnline/api-platform-integration",
   "frozen": true,
   "repositories": {
     "ControleOnline/api-community": "91d33b955f951bcaa1ad0c24983a626f2be1a9f0",
-    "ControleOnline/api-platform-integration": "d42f24df83f9002dbf94c863f482edf79bf8aa8e"
+    "ControleOnline/api-platform-integration": "bd4eb4cbab79dd64cf34185e76fd827f252388ee"
   },
   "modules": {
-    "controleonline/integration": "1.0.138-rc.1"
+    "controleonline/integration": "1.0.139-rc.1"
   },
-  "preserves": "master 1.10.382 (multi-tenancy 1.0.14-rc.1). Only change: integration 1.0.137-rc.1 -> 1.0.138-rc.1 (Embalados do Flex ja coletado, #677; frozen rc/1.0.138-rc.1).",
+  "preserves": "master 1.10.382 (multi-tenancy 1.0.14-rc.1). Only change: integration 1.0.137-rc.1 -> 1.0.139-rc.1 (#677 Embalados do Flex com pedido/etiqueta; #681 Embalados tira pacote que ja saiu; frozen rc/1.0.139-rc.1).",
   "force_deploy": true
 }
