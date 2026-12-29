@@ -1,23 +1,23 @@
 {
-  "version": "1.10.366",
+  "version": "1.10.367",
   "rc": 1,
-  "branch": "rc/1.10.366-rc.1",
-  "baseMaster": "9d7bbed196a83eb3640a847f33c68284e828c806",
+  "branch": "rc/1.10.367-rc.1",
+  "baseMaster": "d8e4635c98f24a2e3f2c8ed4d352bddc7111ce51",
   "tasks": [
-    637
+    196
   ],
   "coveredIssues": [
-    "ControleOnline/api-platform-integration#637"
+    "ControleOnline/api-platform-common#196"
   ],
-  "taskRepository": "ControleOnline/api-platform-integration",
+  "taskRepository": "ControleOnline/api-platform-common",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "9d7bbed196a83eb3640a847f33c68284e828c806",
-    "ControleOnline/api-platform-integration": "5e5eadcc2ce216086f0df873701188b496b54d88"
+    "ControleOnline/api-community": "d8e4635c98f24a2e3f2c8ed4d352bddc7111ce51",
+    "ControleOnline/api-platform-common": "ea24e2d8411588ae4856802e4168826cf3400823"
   },
   "modules": {
-    "controleonline/integration": "1.0.129-rc.1"
+    "controleonline/common": "1.0.48-rc.1"
   },
-  "preserves": "master 1.10.365. Só integration 1.0.128-rc.1 -> 1.0.129-rc.1 (PR #638: etiqueta liberada e já marcada printed pelo ML imprime sozinha; caso 21:01 de 28/12).",
+  "preserves": "master 1.10.366 (integration 1.0.129-rc.1, common 1.0.47-rc.1). Só common 1.0.47-rc.1 -> 1.0.48-rc.1 (api-platform-common PR #203: refactor do PrintService em src/Service/Print/*, mesma API pública).",
   "force_deploy": true
 }
