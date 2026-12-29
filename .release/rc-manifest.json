@@ -1,7 +1,7 @@
 {
-  "version": "1.10.367",
+  "version": "1.10.368",
   "rc": 1,
-  "branch": "rc/1.10.367-rc.1",
+  "branch": "rc/1.10.368-rc.1",
   "baseMaster": "d8e4635c98f24a2e3f2c8ed4d352bddc7111ce51",
   "tasks": [
     455,
@@ -29,6 +29,6 @@
   "modules": {
     "controleonline/integration": "1.0.130-rc.1"
   },
-  "preserves": "master 1.10.366. Só integration 1.0.129-rc.1 -> 1.0.130-rc.1 (bloco webhook; /webhook/internal/v1/batch responde 404 até WEBHOOK_WORKER_TOKEN e WEBHOOK_WORKER_ALLOWED_IPS existirem). Migration da consolidação central não roda no deploy (só tenants); tabela criada no primeiro uso.",
+  "preserves": "master 1.10.366 (1.10.367 é outro RC em homologação, common#196, não incluído). Só integration 1.0.129-rc.1 -> 1.0.130-rc.1 (bloco webhook; /webhook/internal/v1/batch responde 404 até WEBHOOK_WORKER_TOKEN e WEBHOOK_WORKER_ALLOWED_IPS existirem). Migration da consolidação central não roda no deploy (só tenants); tabela criada no primeiro uso.",
   "force_deploy": true
 }
