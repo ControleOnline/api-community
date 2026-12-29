@@ -1,24 +1,21 @@
 {
-  "version": "1.10.377",
+  "version": "1.10.378",
   "rc": 1,
-  "branch": "rc/1.10.377-rc.1",
-  "baseMaster": "1d1b4dbbafa61c93eb81dd4b789268fe26cb6620",
+  "branch": "rc/1.10.378-rc.1",
+  "baseMaster": "9c5f78481db4e99595901b51f159431978d0c9f8",
+  "baseTag": "v1.10.372",
   "tasks": [
-    1023
+    1064
   ],
-  "coveredIssues": [
-    "ControleOnline/api-community#1023"
-  ],
-  "taskRepository": "ControleOnline/api-platform-integration",
+  "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-platform-integration": "715c6d1b9b3472010333f5ef0539249156d9ff36"
+    "ControleOnline/api-community": "3e2e98e47d54d10d3637a165cde9be4e6f386e24"
   },
-  "modules": {
-    "controleonline/integration": "1.0.136-rc.1"
-  },
-  "preserves": "master 1.10.375 (integration 1.0.135-rc.1 -> 1.0.136-rc.1, só #659: Firebase RTDB em paralelo ao WS, flag desligada).",
-  "force_deploy": true,
-  "approval": "Regra temporaria do Luiz 24/12 18:19 (agents-brain-community#639/#640), CON-1776",
-  "note": "1.10.376 é o RC de SSO 4/5 (#1110) em staging; este vai direto ao master só com o bump do integration."
+  "composition": {
+    "task-1064": [
+      "594fe25138b54e4e346ee04f3b137fdfcbc0ca03",
+      "6b9a0db1f48bd955512c12646504ec01a8290304"
+    ]
+  }
 }
