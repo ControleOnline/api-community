@@ -1,26 +1,26 @@
 {
-  "version": "1.10.383",
-  "rc": 2,
-  "branch": "rc/1.10.383-rc.2",
-  "baseMaster": "91d33b955f951bcaa1ad0c24983a626f2be1a9f0",
+  "version": "1.10.384",
+  "rc": 1,
+  "branch": "rc/1.10.384-rc.1",
+  "baseMaster": "6ddee3e27fa1d88a2b7159f4232ff2609ee2bf49",
   "tasks": [
-    677,
-    681
+    66,
+    68,
+    71
   ],
   "coveredIssues": [
-    "ControleOnline/api-platform-integration#677",
-    "ControleOnline/api-platform-integration#681",
-    "ControleOnline/ui-ppc#200"
+    "ControleOnline/api-platform-accounting#66",
+    "ControleOnline/api-platform-accounting#68",
+    "ControleOnline/api-platform-accounting#71"
   ],
-  "taskRepository": "ControleOnline/api-platform-integration",
+  "taskRepository": "ControleOnline/api-platform-accounting",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "91d33b955f951bcaa1ad0c24983a626f2be1a9f0",
-    "ControleOnline/api-platform-integration": "bd4eb4cbab79dd64cf34185e76fd827f252388ee"
+    "ControleOnline/api-community": "6ddee3e27fa1d88a2b7159f4232ff2609ee2bf49",
+    "ControleOnline/api-platform-accounting": "f9eeba29de02f8c01bf7f026758fdff3989afb68"
   },
   "modules": {
-    "controleonline/integration": "1.0.139-rc.1"
+    "controleonline/accounting": "1.0.9-rc.1"
   },
-  "preserves": "master 1.10.382 (multi-tenancy 1.0.14-rc.1). Only change: integration 1.0.137-rc.1 -> 1.0.139-rc.1 (#677 Embalados do Flex com pedido/etiqueta; #681 Embalados tira pacote que ja saiu; frozen rc/1.0.139-rc.1).",
-  "force_deploy": true
+  "preserves": "master 1.10.383 (integration 1.0.139-rc.1). Only change: accounting 1.0.8 -> 1.0.9-rc.1 (#66 NF-e de compra via Distribuição DF-e; #68 itens/conciliação/pedido de compra; #71 pedido na data da NF-e com itens conciliados; frozen rc/1.0.9-rc.1). Migration: accounting Version20261229120000 (invoice_tax_item)."
 }
