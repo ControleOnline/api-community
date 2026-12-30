@@ -1,18 +1,17 @@
 {
-  "version": "1.10.388",
+  "version": "1.10.389",
   "rc": 1,
-  "branch": "rc/1.10.388-rc.1",
-  "baseMaster": "266d2b85b29beb21095473b815deeea713f9b9ec",
-  "tasks": [684, 294],
-  "coveredIssues": ["ControleOnline/api-platform-integration#684", "ControleOnline/api-platform-mcp#294"],
-  "taskRepository": "ControleOnline/api-platform-integration",
+  "branch": "rc/1.10.389-rc.1",
+  "baseMaster": "7b47f845e9f6e47eb195309271ae14d521f673c7",
+  "tasks": [2442],
+  "coveredIssues": ["ControleOnline/app-community#2442"],
+  "taskRepository": "ControleOnline/app-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "266d2b85b29beb21095473b815deeea713f9b9ec",
-    "ControleOnline/api-platform-integration": "e7c209b8a154ef248b41049b693dfe8a56e613a6",
-    "ControleOnline/api-platform-mcp": "c7ed619090a287fc05de43df6cd405ae3bd9223e"
+    "ControleOnline/api-community": "7b47f845e9f6e47eb195309271ae14d521f673c7",
+    "ControleOnline/api-platform-multi-tenancy": "3361d43d39efacd19902d42b65e661e4c0edd6d9"
   },
-  "modules": {"controleonline/integration": "1.0.143-rc.1", "controleonline/mcp": "1.0.88-rc.1"},
-  "preserves": "master 1.10.387. Só dois pins mudam: integration 1.0.142-rc.1 -> 1.0.143-rc.1 (#684) e mcp 1.0.87-rc.16 -> 1.0.88-rc.1 (#294).",
+  "modules": {"controleonline/multi-tenancy": "1.0.16-rc.1"},
+  "preserves": "master 1.10.388. Só um pin muda: multi-tenancy 1.0.15-rc.1 -> 1.0.16-rc.1 (tenancy em servidor já cadastrado, sem senha; On Act). Produção autorizada pelo Kim 30/12.",
   "force_deploy": true
 }
