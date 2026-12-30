@@ -18,6 +18,9 @@ security:
             lazy: true
             provider: app_user_provider
             custom_authenticators:
+                # Central SSO token from auth.controleonline.com (app-community#2331). Inert unless
+                # SSO_CENTRAL_ENABLED=1 and SSO_TOKEN_SECRET are set; the legacy API-KEY keeps working.
+                - ControleOnline\Security\CentralTokenAuthenticator
                 - ControleOnline\Security\OAuthAccessTokenAuthenticator
                 - ControleOnline\Security\TokenAuthenticator
             json_login:
