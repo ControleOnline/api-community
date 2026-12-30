@@ -1,26 +1,32 @@
 {
-  "version": "1.10.384",
+  "version": "1.10.385",
   "rc": 1,
-  "branch": "rc/1.10.384-rc.1",
-  "baseMaster": "6ddee3e27fa1d88a2b7159f4232ff2609ee2bf49",
+  "branch": "rc/1.10.385-rc.1",
+  "baseMaster": "ddbfa653a4c714ab4909ec456fb5467adb6d7d3f",
   "tasks": [
-    66,
-    68,
-    71
+    1131,
+    696,
+    67
   ],
   "coveredIssues": [
-    "ControleOnline/api-platform-accounting#66",
-    "ControleOnline/api-platform-accounting#68",
-    "ControleOnline/api-platform-accounting#71"
+    "ControleOnline/api-community#1131",
+    "ControleOnline/api-platform-integration#696",
+    "ControleOnline/api-platform-multi-tenancy#67"
   ],
-  "taskRepository": "ControleOnline/api-platform-accounting",
+  "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "6ddee3e27fa1d88a2b7159f4232ff2609ee2bf49",
-    "ControleOnline/api-platform-accounting": "f9eeba29de02f8c01bf7f026758fdff3989afb68"
+    "ControleOnline/api-community": "ddbfa653a4c714ab4909ec456fb5467adb6d7d3f",
+    "ControleOnline/api-platform-integration": "09aef83ddcaf17c69b1a568722686ea2329b6e97",
+    "ControleOnline/api-platform-multi-tenancy": "12aa607ff36842837e3eb3ef99dc7bcc051dff17"
   },
   "modules": {
-    "controleonline/accounting": "1.0.9-rc.1"
+    "controleonline/integration": "1.0.140-rc.1",
+    "controleonline/multi-tenancy": "1.0.15-rc.1",
+    "controleonline/websocket-server": "removed"
   },
-  "preserves": "master 1.10.383 (integration 1.0.139-rc.1). Only change: accounting 1.0.8 -> 1.0.9-rc.1 (#66 NF-e de compra via Distribuição DF-e; #68 itens/conciliação/pedido de compra; #71 pedido na data da NF-e com itens conciliados; frozen rc/1.0.9-rc.1). Migration: accounting Version20261229120000 (invoice_tax_item)."
+  "sources": {
+    "pr-1132": ["ba95fe2ad177ad76f39f30e443300f2a9eb17b6e"]
+  },
+  "preserves": "master 1.10.384. Desligamento do WebSocket, tudo pelo Firebase (Luiz Kim 29/12 22:20 BRT): integration 1.0.139-rc.1 -> 1.0.140-rc.1 (#696 WebsocketClient na integration; sem websocket-server a fila Websocket vai so para o Firebase); multi-tenancy 1.0.14-rc.1 -> 1.0.15-rc.1 (#67 migration desliga cron websocket:start); websocket-server removido; proxy ws://localhost:8080 removido do public/.htaccess."
 }
