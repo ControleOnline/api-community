@@ -1,28 +1,18 @@
 {
-  "version": "1.10.387",
+  "version": "1.10.388",
   "rc": 1,
-  "branch": "rc/1.10.387-rc.1",
-  "baseMaster": "11dc3f755a2c685845da5ee4a15e662e16327e36",
-  "tasks": [
-    611
-  ],
-  "coveredIssues": [
-    "ControleOnline/api-platform-integration#611"
-  ],
+  "branch": "rc/1.10.388-rc.1",
+  "baseMaster": "266d2b85b29beb21095473b815deeea713f9b9ec",
+  "tasks": [684, 294],
+  "coveredIssues": ["ControleOnline/api-platform-integration#684", "ControleOnline/api-platform-mcp#294"],
   "taskRepository": "ControleOnline/api-platform-integration",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "11dc3f755a2c685845da5ee4a15e662e16327e36",
-    "ControleOnline/api-platform-integration": "03939bffb54cbaf6373eff6d3fe05b0dbfa5d65b"
+    "ControleOnline/api-community": "266d2b85b29beb21095473b815deeea713f9b9ec",
+    "ControleOnline/api-platform-integration": "e7c209b8a154ef248b41049b693dfe8a56e613a6",
+    "ControleOnline/api-platform-mcp": "c7ed619090a287fc05de43df6cd405ae3bd9223e"
   },
-  "modules": {
-    "controleonline/integration": "1.0.142-rc.1"
-  },
-  "sources": {
-    "api-platform-integration-pr-705": [
-      "77b31cc8e84b5775d19cce1a049686c75a8d5e79"
-    ]
-  },
-  "preserves": "master 1.10.386. integration 1.0.141-rc.1 -> 1.0.142-rc.1 (#611/#705: comando products:ncm:review aprova o NCM e limpa ncm_review; rotina products_ncm_propagate desligada ate agendar). RC da integration homologada em staging (tree 5d4e38a) e publicada no master @68141d6. Publicacao horaria de In Review (CON-1834).",
+  "modules": {"controleonline/integration": "1.0.143-rc.1", "controleonline/mcp": "1.0.88-rc.1"},
+  "preserves": "master 1.10.387. Só dois pins mudam: integration 1.0.142-rc.1 -> 1.0.143-rc.1 (#684) e mcp 1.0.87-rc.16 -> 1.0.88-rc.1 (#294).",
   "force_deploy": true
 }
