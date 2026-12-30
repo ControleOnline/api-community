@@ -1,8 +1,8 @@
 {
-  "version": "1.10.386",
+  "version": "1.10.387",
   "rc": 1,
-  "branch": "rc/1.10.386-rc.1",
-  "baseMaster": "8377bd55b87b4cd4394d21e6f71ca2030f36b232",
+  "branch": "rc/1.10.387-rc.1",
+  "baseMaster": "11dc3f755a2c685845da5ee4a15e662e16327e36",
   "tasks": [
     611
   ],
@@ -12,17 +12,17 @@
   "taskRepository": "ControleOnline/api-platform-integration",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "8377bd55b87b4cd4394d21e6f71ca2030f36b232",
-    "ControleOnline/api-platform-integration": "987adb889cf7da5d63fff4346b7f5895816ecd42"
+    "ControleOnline/api-community": "11dc3f755a2c685845da5ee4a15e662e16327e36",
+    "ControleOnline/api-platform-integration": "03939bffb54cbaf6373eff6d3fe05b0dbfa5d65b"
   },
   "modules": {
-    "controleonline/integration": "1.0.141-rc.1"
+    "controleonline/integration": "1.0.142-rc.1"
   },
   "sources": {
-    "api-platform-integration-pr-702": [
-      "6891c49"
+    "api-platform-integration-pr-705": [
+      "77b31cc8e84b5775d19cce1a049686c75a8d5e79"
     ]
   },
-  "preserves": "master 1.10.385 (WebSocket off, Firebase). integration 1.0.140-rc.1 -> 1.0.141-rc.1 (#611/#702: NF-e automatica do ML usa o NCM do ERP quando o anuncio nao tem dados fiscais no ML; products:ncm:sync le a tabela files). Pedido 74623 do Jaguncos em invoice_pending, despachar ate 30/12 (Luiz Kim 29/12 21:50 BRT).",
+  "preserves": "master 1.10.386. integration 1.0.141-rc.1 -> 1.0.142-rc.1 (#611/#705: comando products:ncm:review aprova o NCM e limpa ncm_review; rotina products_ncm_propagate desligada ate agendar). RC da integration homologada em staging (tree 5d4e38a) e publicada no master @68141d6. Publicacao horaria de In Review (CON-1834).",
   "force_deploy": true
 }
