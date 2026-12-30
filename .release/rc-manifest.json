@@ -1,28 +1,18 @@
 {
-  "version": "1.10.386",
+  "version": "1.10.306",
   "rc": 1,
-  "branch": "rc/1.10.386-rc.1",
-  "baseMaster": "8377bd55b87b4cd4394d21e6f71ca2030f36b232",
+  "branch": "rc/1.10.306-rc.1",
+  "baseMaster": "7dcdbeaea460cae6d45384f55efd49f3b052c78d",
+  "baseTag": "v1.10.304",
   "tasks": [
-    611
+    935
   ],
-  "coveredIssues": [
-    "ControleOnline/api-platform-integration#611"
-  ],
-  "taskRepository": "ControleOnline/api-platform-integration",
+  "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "8377bd55b87b4cd4394d21e6f71ca2030f36b232",
-    "ControleOnline/api-platform-integration": "987adb889cf7da5d63fff4346b7f5895816ecd42"
+    "ControleOnline/api-community": "ead763ddd2d8dca6d39f75ed394f949bfd014701"
   },
-  "modules": {
-    "controleonline/integration": "1.0.141-rc.1"
-  },
-  "sources": {
-    "api-platform-integration-pr-702": [
-      "6891c49"
-    ]
-  },
-  "preserves": "master 1.10.385 (WebSocket off, Firebase). integration 1.0.140-rc.1 -> 1.0.141-rc.1 (#611/#702: NF-e automatica do ML usa o NCM do ERP quando o anuncio nao tem dados fiscais no ML; products:ncm:sync le a tabela files). Pedido 74623 do Jaguncos em invoice_pending, despachar ate 30/12 (Luiz Kim 29/12 21:50 BRT).",
-  "force_deploy": true
+  "validation": {
+    "rc1": "Hotfix queue 1.0.8 migracao matriz seed orfao (#935). PR #947 dev."
+  }
 }
