@@ -24,7 +24,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  WIF_PROVIDER: projects/576180805339/locations/global/workloadIdentityPools/github-actions/providers/github-api-community
+  WIF_PROVIDER: projects/754724531718/locations/global/workloadIdentityPools/github-actions/providers/github-api-community
   SA_EMAIL: firebase-adminsdk-fbsvc@controleonline-messaging.iam.gserviceaccount.com
   GCP_PROJECT: controleonline-messaging
   DATABASE_URL: https://controleonline-messaging-default-rtdb.firebaseio.com
