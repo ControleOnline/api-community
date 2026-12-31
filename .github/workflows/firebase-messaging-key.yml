@@ -4,8 +4,16 @@ name: Rotate Firebase messaging key (OIDC)
 # federação OIDC do GitHub (provedor github-api-community: só este repositório, só master),
 # grava FIREBASE_MESSAGING_SERVICE_ACCOUNT (base64) e FIREBASE_MESSAGING_DATABASE_URL no
 # .env.local da API de produção e apaga as chaves antigas. Nenhuma chave fica no GitHub.
+# Por padrão só confere o acesso (autentica e lista as chaves); girar a chave é uma escolha explícita.
 on:
   workflow_dispatch:
+    inputs:
+      operation:
+        description: "verificar = autentica e lista as chaves, sem trocar nada; girar = gera chave nova e apaga as antigas"
+        required: true
+        default: verificar
+        type: choice
+        options: [verificar, girar]
 
 permissions:
   contents: read
@@ -16,7 +24,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  WIF_PROVIDER: projects/754724531718/locations/global/workloadIdentityPools/github-actions/providers/github-api-community
+  WIF_PROVIDER: projects/576180805339/locations/global/workloadIdentityPools/github-actions/providers/github-api-community
   SA_EMAIL: firebase-adminsdk-fbsvc@controleonline-messaging.iam.gserviceaccount.com
   GCP_PROJECT: controleonline-messaging
   DATABASE_URL: https://controleonline-messaging-default-rtdb.firebaseio.com
@@ -53,8 +61,13 @@ jobs:
           workload_identity_provider: ${{ env.WIF_PROVIDER }}
           project_id: ${{ env.GCP_PROJECT }}
       - uses: google-github-actions/setup-gcloud@v2
+      - name: Conferir o acesso às chaves
+        run: |
+          set -eu
+          gcloud iam service-accounts keys list --iam-account "$SA_EMAIL" --managed-by user --format 'value(name.basename())' | cut -c1-8 | sed 's/$/…/'
       - name: Gerar chave
         id: key
+        if: inputs.operation == 'girar'
         run: |
           set -eu
           umask 077
@@ -65,6 +78,7 @@ jobs:
           python3 -c 'import json,sys; d=json.load(open(sys.argv[1])); print("key_id:", d["private_key_id"][:8]+"…")' "$RUNNER_TEMP/fb.json"
       - name: Gravar no .env.local da produção
         id: write
+        if: inputs.operation == 'girar'
         uses: appleboy/ssh-action@v1.2.0
         env:
           FB_DB_URL: ${{ env.DATABASE_URL }}
@@ -99,6 +113,7 @@ jobs:
             # failed run 52581655685 after the write; only restart the lsphp workers here.
             touch public/.lsphp_restart.txt 2>/dev/null || true
       - name: Apagar chaves antigas
+        if: inputs.operation == 'girar'
         run: |
           set -eu
           new=$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1]))["private_key_id"])' "$RUNNER_TEMP/fb.json")
