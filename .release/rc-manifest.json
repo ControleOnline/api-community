@@ -1,8 +1,8 @@
 {
-  "version": "1.10.393",
+  "version": "1.10.394",
   "rc": 1,
-  "branch": "rc/1.10.393-rc.1",
-  "baseMaster": "d8f980142242031e90cbb1a438fd7a4cb9c114f1",
+  "branch": "rc/1.10.394-rc.1",
+  "baseMaster": "7d3b872f5815abf7c8a1f46de3d8aec061c5a722",
   "tasks": [
     2442
   ],
@@ -20,5 +20,6 @@
       "7ab5c8e02870d28361212dd27b0caaa81e3db04b"
     ]
   },
-  "validation": "Mesmos commits da 1.10.391-rc.1, homologada em staging (#1153), refeitos sobre o master 1.10.392. Só acrescenta controleonline/health 1.0.0-rc.2, com três tabelas novas. Produção autorizada pelo solicitante em 31/12."
+  "validation": "accounting 1.0.12-rc.1: importação das NF-e de compra não duplica o vínculo do fornecedor quando a transportadora é o próprio fornecedor (api-platform-accounting#66, PR #90).",
+  "baseTag": "v1.10.393-rc.1"
 }
