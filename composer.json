@@ -17,7 +17,7 @@
         "controleonline/financial": "1.0.12",
         "controleonline/health": "1.0.0-rc.2",
         "controleonline/healthcheck-sdk": "1.1.1",
-        "controleonline/integration": "1.0.144-rc.1",
+        "controleonline/integration": "1.0.145-rc.1",
         "controleonline/logistic": "1.0.3",
         "controleonline/mcp": "1.0.89-rc.1",
         "controleonline/messages-sdk": "1.0.0",
