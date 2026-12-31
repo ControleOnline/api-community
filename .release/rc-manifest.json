@@ -1,8 +1,8 @@
 {
-  "version": "1.10.407",
+  "version": "1.10.408",
   "rc": 1,
-  "branch": "rc/1.10.407-rc.1",
-  "baseMaster": "355b374def81f14a65b772849569e986b7b7f9f0",
+  "branch": "rc/1.10.408-rc.1",
+  "baseMaster": "35b2a999b07c02c41ef194bbcdec5b4140100931",
   "tasks": [
     455
   ],
@@ -12,12 +12,12 @@
   "taskRepository": "ControleOnline/api-platform-integration",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "355b374def81f14a65b772849569e986b7b7f9f0"
+    "ControleOnline/api-community": "35b2a999b07c02c41ef194bbcdec5b4140100931"
   },
   "composition": {
     "task-455": [
-      "cabf92b24cc2440c0a4fbfe5639492feeafe319e"
+      "91c17641aa8fa6da523b509d4f93ad4663a4082c"
     ]
   },
-  "validation": "master + integration 1.0.152-rc.1. Sem migration e sem variavel nova."
+  "validation": "master + integration 1.0.153-rc.1. Sem migration e sem variavel nova."
 }
