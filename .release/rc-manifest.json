@@ -1,8 +1,8 @@
 {
-  "version": "1.10.395",
+  "version": "1.10.396",
   "rc": 1,
-  "branch": "rc/1.10.395-rc.1",
-  "baseMaster": "d1246b86f770f8371180f5aa2afa643178cab827",
+  "branch": "rc/1.10.396-rc.1",
+  "baseMaster": "29135e8e87f269a1e1222304d4d9bb9f725f4efd",
   "tasks": [
     2442
   ],
@@ -20,6 +20,6 @@
       "7ab5c8e02870d28361212dd27b0caaa81e3db04b"
     ]
   },
-  "validation": "accounting 1.0.13-rc.1: rotina da Distribuição DF-e por empresa (fiscal:dfe:sync --auto) e nova tentativa de Ciência (api-platform-accounting#66, PR #93).",
-  "baseTag": "v1.10.394-rc.1"
+  "validation": "accounting 1.0.14-rc.1: NF-e de compra com pedido recebido, cadastro completo do emitente e do transportador, dados da nota e comando fiscal:purchase-invoices:fix (api-platform-accounting#68, PR #96).",
+  "baseTag": "v1.10.395-rc.1"
 }
