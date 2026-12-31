@@ -1,8 +1,8 @@
 {
-  "version": "1.10.401",
+  "version": "1.10.400",
   "rc": 1,
-  "branch": "rc/1.10.401-rc.1",
-  "baseMaster": "6d1c0785a0e718e8578ce688ec6c9c0669710c70",
+  "branch": "rc/1.10.400-rc.1",
+  "baseMaster": "a6542551f844ef4d9644967b05698ff028e97542",
   "tasks": [
     455
   ],
@@ -19,5 +19,6 @@
       "ac62491a460af9b8dff00c2e0e09c33b6f14717a"
     ]
   },
-  "validation": "master + integration 1.0.146-rc.1. Sem migration. O endpoint do worker continua desligado ate ser configurado."
+  "validation": "accounting 1.0.17-rc.1: Compra da NF-e nasce em 'aguardando entrega' (fluxo oficial de compra, PR #105) e as duplicatas recebem forma de pagamento Boleto (PR #106), destravando a confirmação de itens de notas sem pedido.",
+  "baseTag": "v1.10.399-rc.1"
 }
