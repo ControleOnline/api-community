@@ -1,28 +1,24 @@
 {
-  "version": "1.10.392",
+  "version": "1.10.393",
   "rc": 1,
-  "branch": "rc/1.10.392-rc.1",
-  "baseMaster": "260d57d0339524751fec3fe63e54e2b6b74826a6",
+  "branch": "rc/1.10.393-rc.1",
+  "baseMaster": "d8f980142242031e90cbb1a438fd7a4cb9c114f1",
   "tasks": [
-    1149
+    2442
   ],
   "coveredIssues": [
-    "ControleOnline/api-platform-accounting#66",
-    "ControleOnline/api-platform-accounting#68",
-    "ControleOnline/api-platform-accounting#71",
-    "ControleOnline/api-platform-accounting#82",
-    "ControleOnline/api-platform-accounting#85",
-    "ControleOnline/api-community#1149"
+    "ControleOnline/app-community#2442"
   ],
-  "taskRepository": "ControleOnline/api-community",
+  "taskRepository": "ControleOnline/app-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "260d57d0339524751fec3fe63e54e2b6b74826a6"
+    "ControleOnline/api-community": "d8f980142242031e90cbb1a438fd7a4cb9c114f1"
   },
-  "sources": {
-    "task-1149": [
-      "9ac3f249"
+  "composition": {
+    "task-2442": [
+      "a91e9049c0ffd40655d66e49ca2eedb99faa5d73",
+      "7ab5c8e02870d28361212dd27b0caaa81e3db04b"
     ]
   },
-  "validation": "accounting 1.0.9-rc.1 -> 1.0.11-rc.1 (NF-e de compra); security.yaml libera GET /invoice_taxes/{id}/download-nf (a ação confere link assinado ou empresa do usuário); cherry-pick de #1150 (sobras do WebSocket). Publicação aprovada pelo Kim em 31/12. Migration nova: accounting Version20261231120000 (menu e textos)."
+  "validation": "Mesmos commits da 1.10.391-rc.1, homologada em staging (#1153), refeitos sobre o master 1.10.392. Só acrescenta controleonline/health 1.0.0-rc.2, com três tabelas novas. Produção autorizada pelo solicitante em 31/12."
 }
