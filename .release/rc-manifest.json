@@ -1,8 +1,8 @@
 {
-  "version": "1.10.404",
+  "version": "1.10.405",
   "rc": 1,
-  "branch": "rc/1.10.404-rc.1",
-  "baseMaster": "b2fec644e54e6c3ba76440094231a2625d079125",
+  "branch": "rc/1.10.405-rc.1",
+  "baseMaster": "3537da243677a04620984deb34a31e687cc876a3",
   "tasks": [
     455
   ],
@@ -12,12 +12,12 @@
   "taskRepository": "ControleOnline/api-platform-integration",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "b2fec644e54e6c3ba76440094231a2625d079125"
+    "ControleOnline/api-community": "3537da243677a04620984deb34a31e687cc876a3"
   },
   "composition": {
     "task-455": [
-      "07f200b6f9ca6442cfbdb96187ef6c861c435725"
+      "f9c8fc9ab6db36071a8320ace18c04eae0a503c7"
     ]
   },
-  "validation": "master + integration 1.0.150-rc.1 e o workflow da chave do messaging no pool novo. Sem migration e sem variavel nova."
+  "validation": "So o workflow da chave do messaging; nada da aplicacao muda. Merge com [skip-deploy]."
 }

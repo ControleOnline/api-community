@@ -64,7 +64,9 @@ jobs:
       - name: Conferir o acesso às chaves
         run: |
           set -eu
-          gcloud iam service-accounts keys list --iam-account "$SA_EMAIL" --managed-by user --format 'value(name.basename())' | cut -c1-8 | sed 's/$/…/'
+          keys=$(gcloud iam service-accounts keys list --iam-account "$SA_EMAIL" --managed-by user --format 'value(name.basename())' --quiet)
+          test -n "$keys"
+          printf '%s\n' "$keys" | cut -c1-8 | sed 's/^/chave ativa: /'
       - name: Gerar chave
         id: key
         if: inputs.operation == 'girar'
