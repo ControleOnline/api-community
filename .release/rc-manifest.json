@@ -1,8 +1,8 @@
 {
-  "version": "1.10.410",
+  "version": "1.10.411",
   "rc": 1,
-  "branch": "rc/1.10.410-rc.1",
-  "baseMaster": "e61e4c5f14b7a71756be9a7d7c1d8bdb29e387a8",
+  "branch": "rc/1.10.411-rc.1",
+  "baseMaster": "9468e5dcef2db0aab07e4654a3bdf7a5bb9a14fe",
   "tasks": [
     455
   ],
@@ -12,12 +12,12 @@
   "taskRepository": "ControleOnline/api-platform-integration",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "e61e4c5f14b7a71756be9a7d7c1d8bdb29e387a8"
+    "ControleOnline/api-community": "9468e5dcef2db0aab07e4654a3bdf7a5bb9a14fe"
   },
-  "sources": {
+  "composition": {
     "task-455": [
-      "d011aa6ef96a6c4c8b3371e2a63590fe7129fb82"
+      "891eda51bd82b8bcb13adf4308048b0a92e2b267"
     ]
   },
-  "validation": "só workflow; sem mudança na API"
+  "validation": "master + integration 1.0.156-rc.1 e common 1.0.50-rc.1. Sem migration. Producao autorizada pelo solicitante."
 }
