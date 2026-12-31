@@ -1,17 +1,23 @@
 {
-  "version": "1.10.389",
+  "version": "1.10.390",
   "rc": 1,
-  "branch": "rc/1.10.389-rc.1",
-  "baseMaster": "7b47f845e9f6e47eb195309271ae14d521f673c7",
-  "tasks": [2442],
-  "coveredIssues": ["ControleOnline/app-community#2442"],
-  "taskRepository": "ControleOnline/app-community",
+  "branch": "rc/1.10.390-rc.1",
+  "baseMaster": "3fbdfdac3cef9f2713add45b6b6defe9ac9c9fee",
+  "tasks": [
+    1144
+  ],
+  "coveredIssues": [
+    "ControleOnline/api-community#1144"
+  ],
+  "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "7b47f845e9f6e47eb195309271ae14d521f673c7",
-    "ControleOnline/api-platform-multi-tenancy": "3361d43d39efacd19902d42b65e661e4c0edd6d9"
+    "ControleOnline/api-community": "3fbdfdac3cef9f2713add45b6b6defe9ac9c9fee"
   },
-  "modules": {"controleonline/multi-tenancy": "1.0.16-rc.1"},
-  "preserves": "master 1.10.388. Só um pin muda: multi-tenancy 1.0.15-rc.1 -> 1.0.16-rc.1 (tenancy em servidor já cadastrado, sem senha; On Act). Produção autorizada pelo Kim 30/12.",
-  "force_deploy": true
+  "sources": {
+    "task-1144": [
+      "composer.json"
+    ]
+  },
+  "validation": "Só quatro pins mudam: common 1.0.49-rc.1, users 1.0.25-rc.1, integration 1.0.144-rc.1, mcp 1.0.89-rc.1. O acesso delegado do MCP só liga com OAUTH_EXTERNAL_RESOURCES no .env.local da API. Aguardando autorização de produção."
 }
