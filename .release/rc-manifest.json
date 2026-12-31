@@ -1,23 +1,23 @@
 {
-  "version": "1.10.402",
+  "version": "1.10.403",
   "rc": 1,
-  "branch": "rc/1.10.402-rc.1",
-  "baseMaster": "b42816187a4a11261dc1ec832ce258df66f3e50a",
+  "branch": "rc/1.10.403-rc.1",
+  "baseMaster": "0248525e7db1aa3c58eeede53e8e9053c3632fae",
   "tasks": [
-    455
+    1144
   ],
   "coveredIssues": [
-    "ControleOnline/api-platform-integration#455"
+    "ControleOnline/api-community#1144"
   ],
-  "taskRepository": "ControleOnline/api-platform-integration",
+  "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "b42816187a4a11261dc1ec832ce258df66f3e50a"
+    "ControleOnline/api-community": "0248525e7db1aa3c58eeede53e8e9053c3632fae"
   },
   "composition": {
-    "task-455": [
-      "855fe494977cac9e2f5b1699d8e1aa0b0aafddcc"
+    "task-1144": [
+      "09a78d48f964515de98ecfeb190e06659cb9205d"
     ]
   },
-  "validation": "master + integration 1.0.148-rc.1. Sem migration e sem variavel nova."
+  "validation": "master + integration 1.0.149-rc.1. Sem migration; a variavel nova ja esta em producao. Producao autorizada pelo solicitante."
 }
