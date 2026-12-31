@@ -18,6 +18,9 @@ security:
             lazy: true
             provider: app_user_provider
             custom_authenticators:
+                # Central SSO token from auth.controleonline.com (app-community#2331). Inert unless
+                # SSO_CENTRAL_ENABLED=1 and SSO_TOKEN_SECRET are set; the legacy API-KEY keeps working.
+                - ControleOnline\Security\CentralTokenAuthenticator
                 - ControleOnline\Security\OAuthAccessTokenAuthenticator
                 - ControleOnline\Security\TokenAuthenticator
             json_login:
@@ -41,6 +44,8 @@ security:
     access_control:
         - { path: ^/$, roles: PUBLIC_ACCESS }
         - { path: ^/health$, methods: [GET, HEAD], roles: PUBLIC_ACCESS }
+        # Public status page (app-community#2056): the controller filters by role (visitor = items C3PO marks public).
+        - { path: ^/monitor/status$, methods: [GET], roles: PUBLIC_ACCESS }
         - { path: ^/docs$, roles: PUBLIC_ACCESS }
         - { path: ^/token$, roles: PUBLIC_ACCESS }
         - { path: ^/public/contacts$, methods: [POST], roles: PUBLIC_ACCESS }
@@ -69,6 +74,8 @@ security:
         - { path: ^/[^/]+/files/.*$, roles: PUBLIC_ACCESS }
         - { path: ^/webhook/, roles: PUBLIC_ACCESS }
         - { path: ^/oauth/, roles: PUBLIC_ACCESS }
+        # Trello app (api-platform-mcp#166): authenticated by the signed OAuth state / X-Trello-Webhook signature.
+        - { path: ^/integrations/trello/(oauth/callback|webhook)$, roles: PUBLIC_ACCESS }
         - { path: ^/pix$, roles: PUBLIC_ACCESS }
         - { path: ^/bitcoin$, roles: PUBLIC_ACCESS }
         - { path: ^/debug$, roles: PUBLIC_ACCESS }
