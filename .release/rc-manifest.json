@@ -1,8 +1,8 @@
 {
-  "version": "1.10.406",
+  "version": "1.10.407",
   "rc": 1,
-  "branch": "rc/1.10.406-rc.1",
-  "baseMaster": "88757f684eb72f975e4f727d0866ccfb77f12c3d",
+  "branch": "rc/1.10.407-rc.1",
+  "baseMaster": "355b374def81f14a65b772849569e986b7b7f9f0",
   "tasks": [
     455
   ],
@@ -12,12 +12,12 @@
   "taskRepository": "ControleOnline/api-platform-integration",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "88757f684eb72f975e4f727d0866ccfb77f12c3d"
+    "ControleOnline/api-community": "355b374def81f14a65b772849569e986b7b7f9f0"
   },
   "composition": {
     "task-455": [
-      "f712aede324d5487ecc5264a20a1fcd7d126e5b2"
+      "cabf92b24cc2440c0a4fbfe5639492feeafe319e"
     ]
   },
-  "validation": "master + integration 1.0.151-rc.1 e products 1.0.30-rc.1. Sem migration. Corrige a entrada de pedidos do iFood. Producao autorizada pelo solicitante."
+  "validation": "master + integration 1.0.152-rc.1. Sem migration e sem variavel nova."
 }
