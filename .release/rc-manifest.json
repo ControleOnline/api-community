@@ -1,8 +1,8 @@
 {
-  "version": "1.10.394",
+  "version": "1.10.395",
   "rc": 1,
-  "branch": "rc/1.10.394-rc.1",
-  "baseMaster": "7d3b872f5815abf7c8a1f46de3d8aec061c5a722",
+  "branch": "rc/1.10.395-rc.1",
+  "baseMaster": "d1246b86f770f8371180f5aa2afa643178cab827",
   "tasks": [
     2442
   ],
@@ -20,6 +20,6 @@
       "7ab5c8e02870d28361212dd27b0caaa81e3db04b"
     ]
   },
-  "validation": "accounting 1.0.12-rc.1: importação das NF-e de compra não duplica o vínculo do fornecedor quando a transportadora é o próprio fornecedor (api-platform-accounting#66, PR #90).",
-  "baseTag": "v1.10.393-rc.1"
+  "validation": "accounting 1.0.13-rc.1: rotina da Distribuição DF-e por empresa (fiscal:dfe:sync --auto) e nova tentativa de Ciência (api-platform-accounting#66, PR #93).",
+  "baseTag": "v1.10.394-rc.1"
 }
