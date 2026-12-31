@@ -16,8 +16,9 @@
   },
   "composition": {
     "task-2442": [
-      "18a832f5e4f6ce730d0fd8894e1699b98f1e64b4"
+      "18a832f5e4f6ce730d0fd8894e1699b98f1e64b4",
+      "c8a22077651a11c6935aa1e2385a299cf2cd2209"
     ]
   },
-  "validation": "Só acrescenta controleonline/health 1.0.0-rc.1. Migration cria três tabelas novas, testada em MariaDB 10.11 (subida, repetição, volta). Produção autorizada pelo solicitante em 31/12."
+  "validation": "Só acrescenta controleonline/health 1.0.0-rc.2. Migration cria três tabelas novas, testada em MariaDB 10.11 (subida, repetição, volta). Produção autorizada pelo solicitante em 31/12."
 }
