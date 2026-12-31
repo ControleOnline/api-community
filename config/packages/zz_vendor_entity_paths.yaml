@@ -86,6 +86,12 @@ doctrine:
                 dir: "%kernel.project_dir%/vendor/controleonline/report/src/Entity"
                 prefix: 'ControleOnline\Entity'
                 alias: ControleOnlineReport
+            ControleOnlineHealth:
+                is_bundle: false
+                type: attribute
+                dir: "%kernel.project_dir%/vendor/controleonline/health/src/Entity"
+                prefix: 'ControleOnline\Entity'
+                alias: ControleOnlineHealth
             ControleOnlineMultiTenancy:
                 is_bundle: false
                 type: attribute
