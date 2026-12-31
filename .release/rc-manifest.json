@@ -1,23 +1,28 @@
 {
-  "version": "1.10.390",
+  "version": "1.10.391",
   "rc": 1,
-  "branch": "rc/1.10.390-rc.1",
-  "baseMaster": "3fbdfdac3cef9f2713add45b6b6defe9ac9c9fee",
+  "branch": "rc/1.10.391-rc.1",
+  "baseMaster": "260d57d0339524751fec3fe63e54e2b6b74826a6",
   "tasks": [
-    1144
+    1149
   ],
   "coveredIssues": [
-    "ControleOnline/api-community#1144"
+    "ControleOnline/api-platform-accounting#66",
+    "ControleOnline/api-platform-accounting#68",
+    "ControleOnline/api-platform-accounting#71",
+    "ControleOnline/api-platform-accounting#82",
+    "ControleOnline/api-platform-accounting#85",
+    "ControleOnline/api-community#1149"
   ],
   "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "3fbdfdac3cef9f2713add45b6b6defe9ac9c9fee"
+    "ControleOnline/api-community": "260d57d0339524751fec3fe63e54e2b6b74826a6"
   },
   "sources": {
-    "task-1144": [
-      "composer.json"
+    "task-1149": [
+      "9ac3f249"
     ]
   },
-  "validation": "Só quatro pins mudam: common 1.0.49-rc.1, users 1.0.25-rc.1, integration 1.0.144-rc.1, mcp 1.0.89-rc.1. O acesso delegado do MCP só liga com OAUTH_EXTERNAL_RESOURCES no .env.local da API. Aguardando autorização de produção."
+  "validation": "accounting 1.0.9-rc.1 -> 1.0.11-rc.1 (NF-e de compra); security.yaml libera GET /invoice_taxes/{id}/download-nf (a ação confere link assinado ou empresa do usuário); cherry-pick de #1150 (sobras do WebSocket). Publicação aprovada pelo Kim em 31/12. Migration nova: accounting Version20261231120000 (menu e textos)."
 }
