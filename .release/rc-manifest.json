@@ -1,8 +1,8 @@
 {
-  "version": "1.10.408",
+  "version": "1.10.409",
   "rc": 1,
-  "branch": "rc/1.10.408-rc.1",
-  "baseMaster": "35b2a999b07c02c41ef194bbcdec5b4140100931",
+  "branch": "rc/1.10.409-rc.1",
+  "baseMaster": "e858f32c4ba878080df1253a720dc33011797a34",
   "tasks": [
     455
   ],
@@ -19,5 +19,6 @@
       "91c17641aa8fa6da523b509d4f93ad4663a4082c"
     ]
   },
-  "validation": "master + integration 1.0.153-rc.1. Sem migration e sem variavel nova."
+  "validation": "Trava de código de barras por empresa (app-community#2343: products 1.0.31, integration 1.0.154) e item de NF-e como insumo (accounting 1.0.18, accounting#68). integration 1.0.154 leva também o que estava em dev (#455 webhook, #604 cotações, api-community#1144).",
+  "baseTag": "v1.10.408-rc.1"
 }
