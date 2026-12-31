@@ -1,8 +1,8 @@
 {
-  "version": "1.10.405",
+  "version": "1.10.406",
   "rc": 1,
-  "branch": "rc/1.10.405-rc.1",
-  "baseMaster": "3537da243677a04620984deb34a31e687cc876a3",
+  "branch": "rc/1.10.406-rc.1",
+  "baseMaster": "88757f684eb72f975e4f727d0866ccfb77f12c3d",
   "tasks": [
     455
   ],
@@ -12,12 +12,12 @@
   "taskRepository": "ControleOnline/api-platform-integration",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "3537da243677a04620984deb34a31e687cc876a3"
+    "ControleOnline/api-community": "88757f684eb72f975e4f727d0866ccfb77f12c3d"
   },
   "composition": {
     "task-455": [
-      "f9c8fc9ab6db36071a8320ace18c04eae0a503c7"
+      "f712aede324d5487ecc5264a20a1fcd7d126e5b2"
     ]
   },
-  "validation": "So o workflow da chave do messaging; nada da aplicacao muda. Merge com [skip-deploy]."
+  "validation": "master + integration 1.0.151-rc.1 e products 1.0.30-rc.1. Sem migration. Corrige a entrada de pedidos do iFood. Producao autorizada pelo solicitante."
 }
