@@ -1,8 +1,8 @@
 {
-  "version": "1.10.409",
+  "version": "1.10.410",
   "rc": 1,
-  "branch": "rc/1.10.409-rc.1",
-  "baseMaster": "e858f32c4ba878080df1253a720dc33011797a34",
+  "branch": "rc/1.10.410-rc.1",
+  "baseMaster": "e61e4c5f14b7a71756be9a7d7c1d8bdb29e387a8",
   "tasks": [
     455
   ],
@@ -12,13 +12,12 @@
   "taskRepository": "ControleOnline/api-platform-integration",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "35b2a999b07c02c41ef194bbcdec5b4140100931"
+    "ControleOnline/api-community": "e61e4c5f14b7a71756be9a7d7c1d8bdb29e387a8"
   },
-  "composition": {
+  "sources": {
     "task-455": [
-      "91c17641aa8fa6da523b509d4f93ad4663a4082c"
+      "d011aa6ef96a6c4c8b3371e2a63590fe7129fb82"
     ]
   },
-  "validation": "Trava de código de barras por empresa (app-community#2343: products 1.0.31, integration 1.0.154) e item de NF-e como insumo (accounting 1.0.18, accounting#68). integration 1.0.154 leva também o que estava em dev (#455 webhook, #604 cotações, api-community#1144).",
-  "baseTag": "v1.10.408-rc.1"
+  "validation": "só workflow; sem mudança na API"
 }
