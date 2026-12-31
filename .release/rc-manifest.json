@@ -1,23 +1,23 @@
 {
-  "version": "1.10.403",
+  "version": "1.10.404",
   "rc": 1,
-  "branch": "rc/1.10.403-rc.1",
-  "baseMaster": "0248525e7db1aa3c58eeede53e8e9053c3632fae",
+  "branch": "rc/1.10.404-rc.1",
+  "baseMaster": "b2fec644e54e6c3ba76440094231a2625d079125",
   "tasks": [
-    1144
+    455
   ],
   "coveredIssues": [
-    "ControleOnline/api-community#1144"
+    "ControleOnline/api-platform-integration#455"
   ],
-  "taskRepository": "ControleOnline/api-community",
+  "taskRepository": "ControleOnline/api-platform-integration",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "0248525e7db1aa3c58eeede53e8e9053c3632fae"
+    "ControleOnline/api-community": "b2fec644e54e6c3ba76440094231a2625d079125"
   },
   "composition": {
-    "task-1144": [
-      "09a78d48f964515de98ecfeb190e06659cb9205d"
+    "task-455": [
+      "07f200b6f9ca6442cfbdb96187ef6c861c435725"
     ]
   },
-  "validation": "master + integration 1.0.149-rc.1. Sem migration; a variavel nova ja esta em producao. Producao autorizada pelo solicitante."
+  "validation": "master + integration 1.0.150-rc.1 e o workflow da chave do messaging no pool novo. Sem migration e sem variavel nova."
 }
