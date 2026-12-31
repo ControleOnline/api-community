@@ -1,23 +1,23 @@
 {
-  "version": "1.10.400",
+  "version": "1.10.401",
   "rc": 1,
-  "branch": "rc/1.10.400-rc.1",
-  "baseMaster": "afedc8b7e00651a7590de2a7c2ba0dbc1cc081a6",
+  "branch": "rc/1.10.401-rc.1",
+  "baseMaster": "6d1c0785a0e718e8578ce688ec6c9c0669710c70",
   "tasks": [
-    1144
+    455
   ],
   "coveredIssues": [
-    "ControleOnline/api-community#1144"
+    "ControleOnline/api-platform-integration#455"
   ],
-  "taskRepository": "ControleOnline/api-community",
+  "taskRepository": "ControleOnline/api-platform-integration",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "afedc8b7e00651a7590de2a7c2ba0dbc1cc081a6"
+    "ControleOnline/api-community": "6d1c0785a0e718e8578ce688ec6c9c0669710c70"
   },
   "composition": {
-    "task-1144": [
-      "702377ecaede61836b91c124f3132b0fbf5e1681"
+    "task-455": [
+      "ac62491a460af9b8dff00c2e0e09c33b6f14717a"
     ]
   },
-  "validation": "master + integration 1.0.145-rc.1. Sem migration e sem variavel nova. Producao autorizada pelo solicitante."
+  "validation": "master + integration 1.0.146-rc.1. Sem migration. O endpoint do worker continua desligado ate ser configurado."
 }
