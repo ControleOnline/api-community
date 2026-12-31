@@ -1,8 +1,8 @@
 {
-  "version": "1.10.400",
+  "version": "1.10.402",
   "rc": 1,
-  "branch": "rc/1.10.400-rc.1",
-  "baseMaster": "a6542551f844ef4d9644967b05698ff028e97542",
+  "branch": "rc/1.10.402-rc.1",
+  "baseMaster": "b42816187a4a11261dc1ec832ce258df66f3e50a",
   "tasks": [
     455
   ],
@@ -12,13 +12,12 @@
   "taskRepository": "ControleOnline/api-platform-integration",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "6d1c0785a0e718e8578ce688ec6c9c0669710c70"
+    "ControleOnline/api-community": "b42816187a4a11261dc1ec832ce258df66f3e50a"
   },
   "composition": {
     "task-455": [
-      "ac62491a460af9b8dff00c2e0e09c33b6f14717a"
+      "855fe494977cac9e2f5b1699d8e1aa0b0aafddcc"
     ]
   },
-  "validation": "accounting 1.0.17-rc.1: Compra da NF-e nasce em 'aguardando entrega' (fluxo oficial de compra, PR #105) e as duplicatas recebem forma de pagamento Boleto (PR #106), destravando a confirmação de itens de notas sem pedido.",
-  "baseTag": "v1.10.399-rc.1"
+  "validation": "master + integration 1.0.148-rc.1. Sem migration e sem variavel nova."
 }
