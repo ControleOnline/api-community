@@ -1,8 +1,8 @@
 {
-  "version": "1.10.397",
+  "version": "1.10.398",
   "rc": 1,
-  "branch": "rc/1.10.397-rc.1",
-  "baseMaster": "8b741728817bcdbf6a498899f2422b3dabb75f4c",
+  "branch": "rc/1.10.398-rc.1",
+  "baseMaster": "7c0095dad58abdc4f52d83caf88d837664e994a7",
   "tasks": [
     2442
   ],
@@ -20,6 +20,6 @@
       "7ab5c8e02870d28361212dd27b0caaa81e3db04b"
     ]
   },
-  "validation": "accounting 1.0.15-rc.1: NF-e de compra: o pedido nasce aberto (aguardando entrega) e o estoque só entra na conferência do recebimento; o comando de correção não muda o status (api-platform-accounting#68, PR #99).",
-  "baseTag": "v1.10.396-rc.1"
+  "validation": "accounting 1.0.16-rc.1: NF-e de compra: configuração de download automático (ligado com certificado) e ciência automática (sim/não, padrão não); Confirmação da Operação ao pagar a fatura e Desconhecimento ao cancelar a compra, pela fila de integração (api-platform-accounting#66, PR #102).",
+  "baseTag": "v1.10.397-rc.1"
 }
