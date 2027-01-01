@@ -1,24 +1,24 @@
 {
-  "version": "1.10.415",
+  "version": "1.10.416",
   "rc": 1,
-  "branch": "rc/1.10.415-rc.1",
-  "baseMaster": "b86e5818d1e32415501315d6093de22b725f2434",
+  "branch": "rc/1.10.416-rc.1",
+  "baseMaster": "dd55128f4c63fd66549504495b254e89ab975ae7",
   "tasks": [
-    2498
+    1156
   ],
   "coveredIssues": [
-    "ControleOnline/app-community#2498"
+    "ControleOnline/api-community#1156"
   ],
-  "taskRepository": "ControleOnline/app-community",
+  "taskRepository": "ControleOnline/api-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "b86e5818d1e32415501315d6093de22b725f2434"
+    "ControleOnline/api-community": "dd55128f4c63fd66549504495b254e89ab975ae7"
   },
   "composition": {
-    "task-2498": [
-      "279c6d5eba624fb5d958d4a3927615780ac53f4c"
+    "task-1156": [
+      "c360042e1ccd3af86a7d75899a0e167c98f6c1df"
     ]
   },
-  "validation": "health rc.4 (agenda pessoal e leitura pela IA da pessoa), common 1.0.51, mcp 1.0.90. Sem mudanca de banco.",
-  "baseTag": "v1.10.414-rc.1"
+  "validation": "master + people 1.0.24-rc.1 (token do MCP preso as empresas do consentimento, sem rede comercial). Sem mudanca de banco. Execucao direta do Manager por ordem do Kim (CON-1814/CON-1848).",
+  "baseTag": "v1.10.415-rc.1"
 }
