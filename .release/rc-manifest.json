@@ -1,8 +1,8 @@
 {
-  "version": "1.10.411",
+  "version": "1.10.412",
   "rc": 1,
-  "branch": "rc/1.10.411-rc.1",
-  "baseMaster": "9468e5dcef2db0aab07e4654a3bdf7a5bb9a14fe",
+  "branch": "rc/1.10.412-rc.1",
+  "baseMaster": "06a8fac9160246b397db1cac16979d3341cefa12",
   "tasks": [
     455
   ],
@@ -19,5 +19,6 @@
       "891eda51bd82b8bcb13adf4308048b0a92e2b267"
     ]
   },
-  "validation": "master + integration 1.0.156-rc.1 e common 1.0.50-rc.1. Sem migration. Producao autorizada pelo solicitante."
+  "validation": "integration 1.0.157-rc.1: vários anúncios do Mercado Livre por produto (app-community#2343). Pedido direto do dono.",
+  "baseTag": "v1.10.411-rc.1"
 }
