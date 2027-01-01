@@ -402,7 +402,7 @@ jobs:
           APPEARANCE_SOURCE_SHA: ${{ github.sha }}
 
       # Staging and dev APIs are served by shared web hosts reachable only over FTP; the
-      # application server above keeps the cron and the websocket. Publishing must not take
+      # application server above keeps the cron. Publishing must not take
       # the API down (#921), so nothing is written over the live tree:
       #   1. snapshot the deployed tree on the application server;
       #   2. warm the Symfony prod cache in that snapshot. The compiled container uses paths
