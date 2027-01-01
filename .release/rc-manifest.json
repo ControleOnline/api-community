@@ -1,24 +1,24 @@
 {
-  "version": "1.10.413",
+  "version": "1.10.414",
   "rc": 1,
-  "branch": "rc/1.10.413-rc.1",
-  "baseMaster": "471746b24e400c5920372dd3a783cb98917fd82f",
+  "branch": "rc/1.10.414-rc.1",
+  "baseMaster": "82a5f62d80ba501e2e1359739ca35189fb265a7b",
   "tasks": [
-    455
+    2492
   ],
   "coveredIssues": [
-    "ControleOnline/api-platform-integration#455"
+    "ControleOnline/app-community#2492"
   ],
-  "taskRepository": "ControleOnline/api-platform-integration",
+  "taskRepository": "ControleOnline/app-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "9468e5dcef2db0aab07e4654a3bdf7a5bb9a14fe"
+    "ControleOnline/api-community": "82a5f62d80ba501e2e1359739ca35189fb265a7b"
   },
   "composition": {
-    "task-455": [
-      "891eda51bd82b8bcb13adf4308048b0a92e2b267"
+    "task-2492": [
+      "796a80a1a7e01dc3f3cf2030bca3f61cca6bff59"
     ]
   },
-  "validation": "integration 1.0.158-rc.1: move-to-main --products (app-community#2343). Pedido direto do dono.",
-  "baseTag": "v1.10.412-rc.1"
+  "validation": "master + health 1.0.0-rc.3 (so HealthTotals, sem migration). Producao autorizada pelo dono.",
+  "baseTag": "v1.10.413-rc.1"
 }
