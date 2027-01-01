@@ -1,28 +1,30 @@
 {
-  "version": "1.10.418",
+  "version": "1.10.419",
   "rc": 1,
-  "branch": "rc/1.10.418-rc.1",
+  "branch": "rc/1.10.419-rc.1",
   "baseMaster": "b5934010e8a493be0440735cf85a67524aa5335d",
-  "baseStaging": "4748565d9a2622437415abe44af355f6caac4dcd",
+  "baseStaging": "37c2dfec46cacc1eb58ac94e35d9776d69c2ba0f",
   "tasks": [
-    402
+    26
   ],
   "coveredIssues": [
-    "ControleOnline/ui-common#402"
+    "ControleOnline/api-platform-products#26"
   ],
-  "taskRepository": "ControleOnline/ui-common",
+  "taskRepository": "ControleOnline/api-platform-products",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "4748565d9a2622437415abe44af355f6caac4dcd",
-    "ControleOnline/api-platform-integration": "35defeb8dd89c1e56c915ae9e488c70d9ce5b975"
+    "ControleOnline/api-community": "37c2dfec46cacc1eb58ac94e35d9776d69c2ba0f",
+    "ControleOnline/api-platform-integration": "35defeb8dd89c1e56c915ae9e488c70d9ce5b975",
+    "ControleOnline/api-platform-products": "63fe111c064b34d045b8fa52dd6a47a6d9ec6b1d"
   },
   "composition": {
-    "integration": "1.0.160-rc.1 -> 1.0.162-rc.1"
+    "products": "1.0.31-rc.1 -> 1.0.32-rc.1"
   },
-  "validation": "origin/staging (= master, RC 1.10.417-rc.1 #492/#494 preservada) + pin controleonline/integration 1.0.162-rc.1 (migrations de traducao configs/print_server da ui-common#402, aceitas pelo DBA: Version20270101170000 e Version20270101183000). Sem outra mudanca.",
-  "baseTag": "v1.10.417-rc.1",
+  "validation": "origin/staging (RC 1.10.418-rc.1 ui-common#402 preserved) + pin controleonline/products 1.0.32-rc.1 (api-platform-products#26, no migration). No other change.",
+  "baseTag": "v1.10.418-rc.1",
   "force_deploy": true,
   "preservedTasks": [
+    402,
     492,
     494
   ]
