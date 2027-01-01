@@ -1,24 +1,25 @@
 {
-  "version": "1.10.415",
+  "version": "1.10.417",
   "rc": 1,
-  "branch": "rc/1.10.415-rc.1",
-  "baseMaster": "b86e5818d1e32415501315d6093de22b725f2434",
+  "branch": "rc/1.10.417-rc.1",
+  "baseMaster": "dd55128f4c63fd66549504495b254e89ab975ae7",
   "tasks": [
-    2498
+    492,
+    494
   ],
   "coveredIssues": [
-    "ControleOnline/app-community#2498"
+    "ControleOnline/api-platform-integration#492",
+    "ControleOnline/api-platform-integration#494"
   ],
-  "taskRepository": "ControleOnline/app-community",
+  "taskRepository": "ControleOnline/api-platform-integration",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "b86e5818d1e32415501315d6093de22b725f2434"
+    "ControleOnline/api-community": "dd55128f4c63fd66549504495b254e89ab975ae7",
+    "ControleOnline/api-platform-integration": "5b30a8d6c32f235fe239a576acb903f96a1f329c"
   },
   "composition": {
-    "task-2498": [
-      "279c6d5eba624fb5d958d4a3927615780ac53f4c"
-    ]
+    "integration": "1.0.158-rc.1 -> 1.0.160-rc.1"
   },
-  "validation": "health rc.4 (agenda pessoal e leitura pela IA da pessoa), common 1.0.51, mcp 1.0.90. Sem mudanca de banco.",
-  "baseTag": "v1.10.414-rc.1"
+  "validation": "master + integration 1.0.160-rc.1 (webhooks GitHub #492 e Clicksign #494 fail-closed: 503 sem segredo, 401 sem assinatura). Sem mudanca de banco. Staging (1.10.391-rc.1, health rc.2) superado por master (health rc.4).",
+  "baseTag": "v1.10.416-rc.1"
 }
