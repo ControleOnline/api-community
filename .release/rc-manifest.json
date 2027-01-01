@@ -1,24 +1,25 @@
 {
-  "version": "1.10.391",
+  "version": "1.10.417",
   "rc": 1,
-  "branch": "rc/1.10.391-rc.1",
-  "baseMaster": "260d57d0339524751fec3fe63e54e2b6b74826a6",
+  "branch": "rc/1.10.417-rc.1",
+  "baseMaster": "dd55128f4c63fd66549504495b254e89ab975ae7",
   "tasks": [
-    2442
+    492,
+    494
   ],
   "coveredIssues": [
-    "ControleOnline/app-community#2442"
+    "ControleOnline/api-platform-integration#492",
+    "ControleOnline/api-platform-integration#494"
   ],
-  "taskRepository": "ControleOnline/app-community",
+  "taskRepository": "ControleOnline/api-platform-integration",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "260d57d0339524751fec3fe63e54e2b6b74826a6"
+    "ControleOnline/api-community": "dd55128f4c63fd66549504495b254e89ab975ae7",
+    "ControleOnline/api-platform-integration": "5b30a8d6c32f235fe239a576acb903f96a1f329c"
   },
   "composition": {
-    "task-2442": [
-      "18a832f5e4f6ce730d0fd8894e1699b98f1e64b4",
-      "c8a22077651a11c6935aa1e2385a299cf2cd2209"
-    ]
+    "integration": "1.0.158-rc.1 -> 1.0.160-rc.1"
   },
-  "validation": "Só acrescenta controleonline/health 1.0.0-rc.2. Migration cria três tabelas novas, testada em MariaDB 10.11 (subida, repetição, volta). Produção autorizada pelo solicitante em 31/12."
+  "validation": "master + integration 1.0.160-rc.1 (webhooks GitHub #492 e Clicksign #494 fail-closed: 503 sem segredo, 401 sem assinatura). Sem mudanca de banco. Staging (1.10.391-rc.1, health rc.2) superado por master (health rc.4).",
+  "baseTag": "v1.10.416-rc.1"
 }

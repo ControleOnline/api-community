@@ -60,6 +60,8 @@ security:
         - { path: ^/languages$, roles: PUBLIC_ACCESS }
         - { path: ^/timezones$, roles: PUBLIC_ACCESS }
         - { path: ^/people/company/default$, roles: PUBLIC_ACCESS }
+        # Fiscal document download: the action itself checks a signed link or the user's company (api-platform-accounting#85).
+        - { path: ^/invoice_taxes/\d+/download-nf$, methods: [GET, HEAD], roles: PUBLIC_ACCESS }
         - { path: ^/shop/franchises$, roles: PUBLIC_ACCESS }
         - { path: ^/shop/categories$, roles: PUBLIC_ACCESS }
         - { path: ^/shop/categories/.*$, roles: PUBLIC_ACCESS }
