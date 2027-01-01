@@ -1,25 +1,29 @@
 {
-  "version": "1.10.417",
+  "version": "1.10.418",
   "rc": 1,
-  "branch": "rc/1.10.417-rc.1",
-  "baseMaster": "dd55128f4c63fd66549504495b254e89ab975ae7",
+  "branch": "rc/1.10.418-rc.1",
+  "baseMaster": "b5934010e8a493be0440735cf85a67524aa5335d",
+  "baseStaging": "4748565d9a2622437415abe44af355f6caac4dcd",
   "tasks": [
-    492,
-    494
+    402
   ],
   "coveredIssues": [
-    "ControleOnline/api-platform-integration#492",
-    "ControleOnline/api-platform-integration#494"
+    "ControleOnline/ui-common#402"
   ],
-  "taskRepository": "ControleOnline/api-platform-integration",
+  "taskRepository": "ControleOnline/ui-common",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "dd55128f4c63fd66549504495b254e89ab975ae7",
-    "ControleOnline/api-platform-integration": "5b30a8d6c32f235fe239a576acb903f96a1f329c"
+    "ControleOnline/api-community": "4748565d9a2622437415abe44af355f6caac4dcd",
+    "ControleOnline/api-platform-integration": "35defeb8dd89c1e56c915ae9e488c70d9ce5b975"
   },
   "composition": {
-    "integration": "1.0.158-rc.1 -> 1.0.160-rc.1"
+    "integration": "1.0.160-rc.1 -> 1.0.162-rc.1"
   },
-  "validation": "master + integration 1.0.160-rc.1 (webhooks GitHub #492 e Clicksign #494 fail-closed: 503 sem segredo, 401 sem assinatura). Sem mudanca de banco. Staging (1.10.391-rc.1, health rc.2) superado por master (health rc.4).",
-  "baseTag": "v1.10.416-rc.1"
+  "validation": "origin/staging (= master, RC 1.10.417-rc.1 #492/#494 preservada) + pin controleonline/integration 1.0.162-rc.1 (migrations de traducao configs/print_server da ui-common#402, aceitas pelo DBA: Version20270101170000 e Version20270101183000). Sem outra mudanca.",
+  "baseTag": "v1.10.417-rc.1",
+  "force_deploy": true,
+  "preservedTasks": [
+    492,
+    494
+  ]
 }
