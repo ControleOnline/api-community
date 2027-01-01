@@ -1,24 +1,24 @@
 {
-  "version": "1.10.414",
+  "version": "1.10.415",
   "rc": 1,
-  "branch": "rc/1.10.414-rc.1",
-  "baseMaster": "82a5f62d80ba501e2e1359739ca35189fb265a7b",
+  "branch": "rc/1.10.415-rc.1",
+  "baseMaster": "b86e5818d1e32415501315d6093de22b725f2434",
   "tasks": [
-    2492
+    2498
   ],
   "coveredIssues": [
-    "ControleOnline/app-community#2492"
+    "ControleOnline/app-community#2498"
   ],
   "taskRepository": "ControleOnline/app-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "82a5f62d80ba501e2e1359739ca35189fb265a7b"
+    "ControleOnline/api-community": "b86e5818d1e32415501315d6093de22b725f2434"
   },
   "composition": {
-    "task-2492": [
-      "796a80a1a7e01dc3f3cf2030bca3f61cca6bff59"
+    "task-2498": [
+      "279c6d5eba624fb5d958d4a3927615780ac53f4c"
     ]
   },
-  "validation": "master + health 1.0.0-rc.3 (so HealthTotals, sem migration). Producao autorizada pelo dono.",
-  "baseTag": "v1.10.413-rc.1"
+  "validation": "health rc.4 (agenda pessoal e leitura pela IA da pessoa), common 1.0.51, mcp 1.0.90. Sem mudanca de banco.",
+  "baseTag": "v1.10.414-rc.1"
 }
