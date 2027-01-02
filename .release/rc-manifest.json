@@ -1,32 +1,37 @@
 {
-  "version": "1.10.420",
-  "rc": 1,
-  "branch": "rc/1.10.420-rc.1",
-  "baseMaster": "b5934010e8a493be0440735cf85a67524aa5335d",
-  "baseStaging": "36a9ffb2df178280dea3ae93ffa003f3cc75de27",
+  "version": "1.10.421",
+  "rc": 2,
+  "branch": "rc/1.10.421-rc.2",
+  "baseMaster": "3f46d726ffcba2bd9a68c19b3a4a0bc2530e3fe8",
+  "baseStaging": "e38a3e25fd8b055afaf698e31656cf86c8742349",
   "tasks": [
-    664
+    604
   ],
   "coveredIssues": [
-    "ControleOnline/api-platform-integration#664"
+    "ControleOnline/api-platform-integration#604"
   ],
   "taskRepository": "ControleOnline/api-platform-integration",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "36a9ffb2df178280dea3ae93ffa003f3cc75de27",
-    "ControleOnline/api-platform-integration": "d71ba0076000bf2bef1c7aec8310f589df30e6e3",
+    "ControleOnline/api-community": "e38a3e25fd8b055afaf698e31656cf86c8742349",
+    "ControleOnline/api-platform-integration": "17c3daaa14c8e2671f410c4d4f33094a7a8424e3",
     "ControleOnline/api-platform-products": "63fe111c064b34d045b8fa52dd6a47a6d9ec6b1d"
   },
   "composition": {
-    "integration": "1.0.162-rc.1 -> 1.0.163-rc.1"
+    "integration": "1.0.163-rc.1 -> 1.0.165-rc.2"
   },
-  "validation": "origin/staging (RC 1.10.419-rc.1 products#26 preserved) + pin controleonline/integration 1.0.163-rc.1 (api-platform-integration#664, no migration). No other change.",
-  "baseTag": "v1.10.419-rc.1",
+  "validation": "origin/staging + pin controleonline/integration 1.0.165-rc.2 (api-platform-integration#604, no migration). Replaces rc/1.10.421-rc.1 (integration rc.1 went stale when integration rc/1.0.164-rc.1 #352 reached integration master/staging). integration 1.0.165-rc.2 is built on integration master 4cb58ad, so it also carries #352 (already released in integration by the CTO, PR #779/#780) to api staging.",
+  "baseTag": "v1.10.420-rc.1",
   "force_deploy": true,
   "preservedTasks": [
+    664,
     26,
     402,
     492,
     494
+  ],
+  "supersedes": "rc/1.10.421-rc.1",
+  "carriedIssues": [
+    "ControleOnline/api-platform-integration#352"
   ]
 }
