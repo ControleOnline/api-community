@@ -1,30 +1,30 @@
 {
-  "version": "1.10.423",
+  "version": "1.10.424",
   "rc": 1,
-  "branch": "rc/1.10.423-rc.1",
-  "baseMaster": "4296b6c88e869d808104b59e145fdc56313c7fed",
-  "baseStaging": "12bfd8e1efb3ca471f9ee66a67ece49113758a51",
+  "branch": "rc/1.10.424-rc.1",
+  "baseMaster": "1a3671cbe60bcc7369d3729d9a1955b0d3de238f",
+  "baseStaging": "469c7f465506a5bc7c7fb6e20df39ee7472aeac0",
   "tasks": [
-    2253,
-    21
+    767
   ],
   "coveredIssues": [
-    "ControleOnline/app-community#2253",
-    "ControleOnline/api-platform-report#21"
+    "ControleOnline/api-platform-integration#767"
   ],
-  "taskRepository": "ControleOnline/app-community",
+  "taskRepository": "ControleOnline/api-platform-integration",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "12bfd8e1efb3ca471f9ee66a67ece49113758a51",
-    "ControleOnline/api-platform-report": "82a1628ead1269db9ff5f5295bc69bc95f9206ba"
+    "ControleOnline/api-community": "469c7f465506a5bc7c7fb6e20df39ee7472aeac0",
+    "ControleOnline/api-platform-integration": "4f87dcd746763bf2959f6032d13674b3daea6243"
   },
   "composition": {
-    "report": "1.0.3 -> 1.0.5-rc.2"
+    "integration": "1.0.165-rc.2 -> 1.0.166-rc.1"
   },
-  "validation": "origin/staging (rc/1.10.421-rc.2, integration#604 preserved) + pin controleonline/report 1.0.5-rc.2 (api-platform-report#21 summary filters + app-community#2253 daily series/compare/error codes). Integration migration 816493b (#559, app-community#2253 pt-BR texts) is already in the staging integration pin 1.0.165-rc.2. No other change.",
-  "baseTag": "v1.10.421-rc.2",
+  "validation": "origin/staging (tree == master, rc/1.10.423-rc.1) + pin controleonline/integration 1.0.166-rc.1 (api-platform-integration#767: Full burn by age, burn deadline routine migration Version20270102100000, promotions). No other change.",
+  "baseTag": "v1.10.423-rc.1",
   "force_deploy": true,
   "preservedTasks": [
+    2253,
+    21,
     664,
     26,
     402,
