@@ -1,32 +1,33 @@
 {
-  "version": "1.10.420",
+  "version": "1.10.422",
   "rc": 1,
-  "branch": "rc/1.10.420-rc.1",
-  "baseMaster": "b5934010e8a493be0440735cf85a67524aa5335d",
-  "baseStaging": "36a9ffb2df178280dea3ae93ffa003f3cc75de27",
+  "branch": "rc/1.10.422-rc.1",
+  "baseMaster": "3f46d726ffcba2bd9a68c19b3a4a0bc2530e3fe8",
+  "baseStaging": "e38a3e25fd8b055afaf698e31656cf86c8742349",
   "tasks": [
-    664
+    352
   ],
   "coveredIssues": [
-    "ControleOnline/api-platform-integration#664"
+    "ControleOnline/api-platform-integration#352"
   ],
   "taskRepository": "ControleOnline/api-platform-integration",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "36a9ffb2df178280dea3ae93ffa003f3cc75de27",
-    "ControleOnline/api-platform-integration": "d71ba0076000bf2bef1c7aec8310f589df30e6e3",
+    "ControleOnline/api-community": "e38a3e25fd8b055afaf698e31656cf86c8742349",
+    "ControleOnline/api-platform-integration": "41d0058d293790ae270b6c84fed7e72af33aab3d",
     "ControleOnline/api-platform-products": "63fe111c064b34d045b8fa52dd6a47a6d9ec6b1d"
   },
   "composition": {
-    "integration": "1.0.162-rc.1 -> 1.0.163-rc.1"
+    "integration": "1.0.163-rc.1 -> 1.0.164-rc.1"
   },
-  "validation": "origin/staging (RC 1.10.419-rc.1 products#26 preserved) + pin controleonline/integration 1.0.163-rc.1 (api-platform-integration#664, no migration). No other change.",
-  "baseTag": "v1.10.419-rc.1",
+  "validation": "origin/staging (RC 1.10.420-rc.1 integration#664 preserved) + pin controleonline/integration 1.0.164-rc.1 (api-platform-integration#352: Shopee SKU link #762 + OAUTH_SHOPEE_REDIRECT_BASE #773, no migration). No other change.",
+  "baseTag": "v1.10.420-rc.1",
   "force_deploy": true,
   "preservedTasks": [
     26,
     402,
     492,
-    494
+    494,
+    664
   ]
 }
