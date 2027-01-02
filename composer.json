@@ -26,7 +26,7 @@
         "controleonline/people": "1.0.23",
         "controleonline/products": "1.0.32-rc.1",
         "controleonline/queue": "1.0.9-rc.1",
-        "controleonline/report": "1.0.3",
+        "controleonline/report": "1.0.5-rc.2",
         "controleonline/smoke-tests-playground": "1.0.3",
         "controleonline/spc-sdk": "1.0.0",
         "controleonline/tasks": "1.0.25",
