@@ -1,28 +1,29 @@
 {
-  "version": "1.10.424",
+  "version": "1.10.425",
   "rc": 1,
-  "branch": "rc/1.10.424-rc.1",
-  "baseMaster": "1a3671cbe60bcc7369d3729d9a1955b0d3de238f",
-  "baseStaging": "469c7f465506a5bc7c7fb6e20df39ee7472aeac0",
+  "branch": "rc/1.10.425-rc.1",
+  "baseMaster": "b97d26606ed9e9e0a7e7dceb553a26bd47706ed2",
+  "baseStaging": "7dd6fad5fcb230cb67f667f2a4c9fae83c680000",
   "tasks": [
-    767
+    78
   ],
   "coveredIssues": [
-    "ControleOnline/api-platform-integration#767"
+    "ControleOnline/api-platform-multi-tenancy#78"
   ],
-  "taskRepository": "ControleOnline/api-platform-integration",
+  "taskRepository": "ControleOnline/api-platform-multi-tenancy",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "469c7f465506a5bc7c7fb6e20df39ee7472aeac0",
-    "ControleOnline/api-platform-integration": "4f87dcd746763bf2959f6032d13674b3daea6243"
+    "ControleOnline/api-community": "b97d26606ed9e9e0a7e7dceb553a26bd47706ed2",
+    "ControleOnline/api-platform-multi-tenancy": "15722125cfb5075c1ff151a32cd23fcf3cb4599e"
   },
   "composition": {
-    "integration": "1.0.165-rc.2 -> 1.0.166-rc.1"
+    "multi-tenancy": "1.0.16-rc.1 -> 1.0.18-rc.1"
   },
-  "validation": "origin/staging (tree == master, rc/1.10.423-rc.1) + pin controleonline/integration 1.0.166-rc.1 (api-platform-integration#767: Full burn by age, burn deadline routine migration Version20270102100000, promotions). No other change.",
-  "baseTag": "v1.10.423-rc.1",
+  "validation": "origin/master (tree == staging, rc/1.10.424-rc.1) + pin controleonline/multi-tenancy 1.0.18-rc.1 (api-platform-multi-tenancy#78: Shopee OAuth return no longer answers 404 Tenant not found; 1.0.17-rc.1 adds TENANCY_LOCALHOST_HOST, no-op when unset). No other change.",
+  "baseTag": "v1.10.424-rc.1",
   "force_deploy": true,
   "preservedTasks": [
+    767,
     2253,
     21,
     664,
