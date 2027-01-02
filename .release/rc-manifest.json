@@ -1,37 +1,35 @@
 {
-  "version": "1.10.421",
-  "rc": 2,
-  "branch": "rc/1.10.421-rc.2",
-  "baseMaster": "3f46d726ffcba2bd9a68c19b3a4a0bc2530e3fe8",
-  "baseStaging": "e38a3e25fd8b055afaf698e31656cf86c8742349",
+  "version": "1.10.423",
+  "rc": 1,
+  "branch": "rc/1.10.423-rc.1",
+  "baseMaster": "4296b6c88e869d808104b59e145fdc56313c7fed",
+  "baseStaging": "12bfd8e1efb3ca471f9ee66a67ece49113758a51",
   "tasks": [
-    604
+    2253,
+    21
   ],
   "coveredIssues": [
-    "ControleOnline/api-platform-integration#604"
+    "ControleOnline/app-community#2253",
+    "ControleOnline/api-platform-report#21"
   ],
-  "taskRepository": "ControleOnline/api-platform-integration",
+  "taskRepository": "ControleOnline/app-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/api-community": "e38a3e25fd8b055afaf698e31656cf86c8742349",
-    "ControleOnline/api-platform-integration": "17c3daaa14c8e2671f410c4d4f33094a7a8424e3",
-    "ControleOnline/api-platform-products": "63fe111c064b34d045b8fa52dd6a47a6d9ec6b1d"
+    "ControleOnline/api-community": "12bfd8e1efb3ca471f9ee66a67ece49113758a51",
+    "ControleOnline/api-platform-report": "82a1628ead1269db9ff5f5295bc69bc95f9206ba"
   },
   "composition": {
-    "integration": "1.0.163-rc.1 -> 1.0.165-rc.2"
+    "report": "1.0.3 -> 1.0.5-rc.2"
   },
-  "validation": "origin/staging + pin controleonline/integration 1.0.165-rc.2 (api-platform-integration#604, no migration). Replaces rc/1.10.421-rc.1 (integration rc.1 went stale when integration rc/1.0.164-rc.1 #352 reached integration master/staging). integration 1.0.165-rc.2 is built on integration master 4cb58ad, so it also carries #352 (already released in integration by the CTO, PR #779/#780) to api staging.",
-  "baseTag": "v1.10.420-rc.1",
+  "validation": "origin/staging (rc/1.10.421-rc.2, integration#604 preserved) + pin controleonline/report 1.0.5-rc.2 (api-platform-report#21 summary filters + app-community#2253 daily series/compare/error codes). Integration migration 816493b (#559, app-community#2253 pt-BR texts) is already in the staging integration pin 1.0.165-rc.2. No other change.",
+  "baseTag": "v1.10.421-rc.2",
   "force_deploy": true,
   "preservedTasks": [
     664,
     26,
     402,
     492,
-    494
-  ],
-  "supersedes": "rc/1.10.421-rc.1",
-  "carriedIssues": [
-    "ControleOnline/api-platform-integration#352"
+    494,
+    604
   ]
 }
